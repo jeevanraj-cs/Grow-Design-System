@@ -1,0 +1,477 @@
+{
+  "icon-button": {
+    "$description": "Icon Button — Square icon-only button. Size is the width and height in px. GENERATED from Figma Grow - DS page \"Button\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "size-28": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=28",
+            "figma": "Size=28"
+          }
+        }
+      },
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-1-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=28",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-1,5"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=28",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.16}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=28",
+            "layer": ">icon",
+            "field": "height",
+            "figma": "icon-size/16px"
+          }
+        }
+      }
+    },
+    "size-32": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=32",
+            "figma": "Size=32"
+          }
+        }
+      },
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=32",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-2"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=32",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.16}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=32",
+            "layer": ">icon",
+            "field": "height",
+            "figma": "icon-size/16px"
+          }
+        }
+      }
+    },
+    "size-36": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 36,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=36",
+            "figma": "Size=36"
+          }
+        }
+      },
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-2-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=36",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-2,5"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=36",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.16}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=36",
+            "layer": ">icon",
+            "field": "height",
+            "figma": "icon-size/16px"
+          }
+        }
+      }
+    },
+    "size-40": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 40,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=40",
+            "figma": "Size=40"
+          }
+        }
+      },
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-2-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=40",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-2,5"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=40",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.20}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=40",
+            "layer": ">icon",
+            "field": "height",
+            "figma": "icon-size/20px"
+          }
+        }
+      }
+    },
+    "size-44": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 44,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=44",
+            "figma": "Size=44"
+          }
+        }
+      },
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=44",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-3"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=44",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.20}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=44",
+            "layer": ">icon",
+            "field": "height",
+            "figma": "icon-size/20px"
+          }
+        }
+      }
+    },
+    "size-48": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 48,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=48",
+            "figma": "Size=48"
+          }
+        }
+      },
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=48",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "icon-size/12px"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=48",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.24}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=48",
+            "layer": ">icon",
+            "field": "height",
+            "figma": "icon-size/24px"
+          }
+        }
+      }
+    },
+    "size-56": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 56,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=56",
+            "figma": "Size=56"
+          }
+        }
+      },
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=56",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-4"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=56",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.24}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=56",
+            "layer": ">icon",
+            "field": "height",
+            "figma": "icon-size/24px"
+          }
+        }
+      }
+    },
+    "size-64": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 64,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=64",
+            "figma": "Size=64"
+          }
+        }
+      },
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-4-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=64",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-4, 5"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=64",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.28}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Icon Button Base — Updated",
+            "node": "4073:1304",
+            "variant": "Size=64",
+            "layer": ">icon",
+            "field": "height",
+            "figma": "icon-size/28px"
+          }
+        }
+      }
+    }
+  }
+}

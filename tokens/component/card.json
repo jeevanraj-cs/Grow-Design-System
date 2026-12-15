@@ -1,0 +1,165 @@
+{
+  "card": {
+    "$description": "Card GENERATED from Figma Grow - DS page \"Card\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "info": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Info Card",
+            "node": "1156:9086",
+            "variant": "State=Default",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-lg"
+          }
+        }
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": "{border-width.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Info Card",
+            "node": "1156:9086",
+            "variant": "State=Default",
+            "layer": "(variant)",
+            "field": "strokeWeight",
+            "figma": 1
+          }
+        }
+      },
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Info Card",
+            "node": "1156:9086",
+            "variant": "State=Default",
+            "layer": ">Content",
+            "field": "paddingTop",
+            "figma": "gap/gap-3"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Info Card",
+            "node": "1156:9086",
+            "variant": "State=Default",
+            "layer": ">Content",
+            "field": "paddingRight",
+            "figma": "gap/gap-4"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Info Card",
+            "node": "1156:9086",
+            "variant": "State=Default",
+            "layer": ">Content",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      }
+    },
+    "callout": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Callout Card",
+            "node": "1841:13462",
+            "variant": "Type=Image Right, State=Default",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "gap/gap-3"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Callout Card",
+            "node": "1841:13462",
+            "variant": "Type=Image Right, State=Default",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "gap/gap-4"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Callout Card",
+            "node": "1841:13462",
+            "variant": "Type=Image Right, State=Default",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-5"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Callout Card",
+            "node": "1841:13462",
+            "variant": "Type=Image Right, State=Default",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-lg"
+          }
+        }
+      },
+      "content-gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Callout Card",
+            "node": "1841:13462",
+            "variant": "Type=Image Right, State=Default",
+            "layer": ">Frame>Content",
+            "field": "itemSpacing",
+            "figma": 8
+          }
+        }
+      }
+    },
+    "tags": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.1-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Chip",
+            "node": "1842:18645",
+            "variant": "State=Default",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-1,5"
+          }
+        }
+      }
+    }
+  }
+}

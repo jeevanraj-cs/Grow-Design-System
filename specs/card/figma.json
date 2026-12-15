@@ -1,0 +1,88 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "card",
+  "title": "Card",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Card"
+  },
+  "sets": [
+    {
+      "name": "Info Card",
+      "node": "1156:9086",
+      "variants": 4,
+      "properties": {
+        "Buttons": "BOOLEAN",
+        "Utility Bar": "BOOLEAN",
+        "Chip": "BOOLEAN",
+        "Status Indicator": "BOOLEAN",
+        "Title Text": "TEXT",
+        "Description": "TEXT",
+        "Link Icon": "BOOLEAN",
+        "Content": "SLOT",
+        "Card - Indicators": "SLOT",
+        "Card - Indicators2": "SLOT",
+        "Card - Indicators3": "SLOT",
+        "State": [
+          "Focus",
+          "Default",
+          "Hover",
+          "Disabled"
+        ]
+      }
+    },
+    {
+      "name": "Callout Card",
+      "node": "1841:13462",
+      "variants": 8,
+      "properties": {
+        "Banner Image": "BOOLEAN",
+        "Chip": "BOOLEAN",
+        "Buttons": "BOOLEAN",
+        "Type": [
+          "Image Right",
+          "Image Left"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Focus",
+          "Disabled"
+        ]
+      }
+    },
+    {
+      "name": "Chip",
+      "node": "1842:18645",
+      "variants": 2,
+      "properties": {
+        "Chip 2": "BOOLEAN",
+        "Chip 3": "BOOLEAN",
+        "Card - Tags": "SLOT",
+        "State": [
+          "Default",
+          "Disabled"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "info": {
+      "radius": "{radius.lg}",
+      "border-width": "{border-width.1}",
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-4}",
+      "gap": "{gap.2}"
+    },
+    "callout": {
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-4}",
+      "gap": "{gap.5}",
+      "radius": "{radius.lg}",
+      "content-gap": "{gap.2}"
+    },
+    "tags": {
+      "gap": "{gap.1-5}"
+    }
+  }
+}

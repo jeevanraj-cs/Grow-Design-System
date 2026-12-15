@@ -12,3 +12,4 @@ Short records of decisions that shape the Grow Design System. Add a new numbered
 | [0006](0006-dependency-policy.md) | Pinned, wrapped third-party dependencies | Accepted |
 | [0007](0007-runtime-theming.md) | Product × theme switched at runtime by attributes | Accepted |
 | [0008](0008-tooling-defaults.md) | Vue 3 + Vite, pnpm, GitHub Packages, Flutter mobile + web | Accepted (defaults, revisit) |
+| [0009](0009-token-build.md) | Dependency-free token build (CSS, JS/TS, JSON, Dart) | Accepted |

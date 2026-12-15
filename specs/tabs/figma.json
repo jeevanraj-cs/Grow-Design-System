@@ -1,0 +1,123 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "tabs",
+  "title": "Tabs",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Tabs"
+  },
+  "sets": [
+    {
+      "name": "Filled Tab: Size, Shape",
+      "node": "3717:3119",
+      "variants": 8,
+      "properties": {
+        "HasBadge": "BOOLEAN",
+        "HasIcon": "BOOLEAN",
+        "Tab Title": "TEXT",
+        "Tab.Type": [
+          "Cornered",
+          "Rounded"
+        ],
+        "Size": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    {
+      "name": "Stroked Tab: Size",
+      "node": "3782:2984",
+      "variants": 4,
+      "properties": {
+        "HasBadge": "BOOLEAN",
+        "HasIcon": "BOOLEAN",
+        "Tab Title": "TEXT",
+        "Size": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    {
+      "name": "Tab Molecule",
+      "node": "3782:3219",
+      "variants": 3,
+      "properties": {
+        "Tabs - List": "SLOT",
+        "State": [
+          "Toned Rect",
+          "Toned Round",
+          "Filled Stroke"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "filled-s": {
+      "padding-y": "{padding.p-0-5}",
+      "padding-x": "{padding.p-2}",
+      "gap": "{gap.2}",
+      "radius": "{radius.rounded}",
+      "icon-size": "{icon-size.14}"
+    },
+    "filled-m": {
+      "padding-y": "{padding.p-1}",
+      "padding-x": "{padding.p-2}",
+      "gap": "{gap.2}",
+      "radius": "{radius.rounded}",
+      "icon-size": "{icon-size.16}"
+    },
+    "filled-l": {
+      "padding-y": "{padding.p-1}",
+      "padding-x": "{padding.p-3}",
+      "gap": "{gap.2}",
+      "radius": "{radius.rounded}",
+      "icon-size": "{icon-size.16}"
+    },
+    "filled-xl": {
+      "padding-y": "{padding.p-1}",
+      "padding-x": "{padding.p-3}",
+      "gap": "{gap.2}",
+      "radius": "{radius.rounded}",
+      "icon-size": "{icon-size.20}"
+    },
+    "filled-rounded": {
+      "radius": "{radius.full}"
+    },
+    "stroked-s": {
+      "padding-y": "{padding.p-2}",
+      "padding-x": "{padding.p-2}",
+      "gap": "{gap.2}",
+      "icon-size": "{icon-size.14}"
+    },
+    "stroked-m": {
+      "padding-y": "{padding.p-2-5}",
+      "padding-x": "{padding.p-2}",
+      "gap": "{gap.2}",
+      "icon-size": "{icon-size.16}"
+    },
+    "stroked-l": {
+      "padding-y": "{padding.p-2-5}",
+      "padding-x": "{padding.p-3}",
+      "gap": "{gap.2}",
+      "icon-size": "{icon-size.16}"
+    },
+    "stroked-xl": {
+      "padding-y": "{padding.p-2-5}",
+      "padding-x": "{padding.p-3}",
+      "gap": "{gap.2}",
+      "icon-size": "{icon-size.20}"
+    },
+    "list": {
+      "padding": "{padding.p-1-5}",
+      "gap": "{gap.1-5}",
+      "radius": "{radius.lg}",
+      "border-width": "{border-width.1}"
+    }
+  }
+}

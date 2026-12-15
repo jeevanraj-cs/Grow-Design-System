@@ -11,13 +11,14 @@ Tokens, styles and components for Grow products (FlowStax, FinStax, HelpStax, La
 | [specs/](specs/) | Component specs |
 
 ## Status
-**Phase 0 — Foundations.** Token import and contrast check work; packages are skeletons.
+**Phase 1 — Tokens.** Figma import, generated hover ramps, CSS / JS / Dart outputs, runtime product × theme switching and the contrast check work. Component packages are still skeletons. Component layout (padding, gap, radius, sizes) for 32 components is generated from Figma too. Run `npm run preview` to open the component library. Start with the guide in `docs/guide/` (introduction, quickstart, rules); see `CHANGELOG.md` and `LICENSE.md`.
 
 ## Updating tokens from Figma
 1. In Figma, open **Grow - Colors**, run *Plugins → Development → Grow Token Export*, download `grow-colors.raw.json`.
 2. Same in **Grow - DS** → `grow-ds.raw.json`.
 3. Put both files in `tokens/figma-export/`.
 4. Run `npm run tokens` and review the diff and `reports/contrast-report.md`.
+5. Run `npm run preview` to check the result in every product × theme.
 
 ## Requirements
 - Node ≥ 20

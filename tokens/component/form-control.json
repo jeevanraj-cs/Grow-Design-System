@@ -1,0 +1,21 @@
+{
+  "form-control": {
+    "$description": "Form Control (label row) GENERATED from Figma Grow - DS page \"Form Control\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "base": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Template",
+            "node": "188:262",
+            "variant": "Icon=Checkbox",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 12
+          }
+        }
+      }
+    }
+  }
+}

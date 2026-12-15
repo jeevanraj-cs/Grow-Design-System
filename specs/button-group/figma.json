@@ -1,0 +1,34 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "button-group",
+  "title": "Button Group",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Button Group"
+  },
+  "sets": [
+    {
+      "name": "Button Group",
+      "node": "4055:4271",
+      "variants": 8,
+      "properties": {
+        "Button Group Slot": "SLOT",
+        "Size": [
+          "28",
+          "32",
+          "36",
+          "40",
+          "44",
+          "48",
+          "56",
+          "64"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "base": {
+      "radius": "{radius.rounded}"
+    }
+  }
+}

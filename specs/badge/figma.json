@@ -1,0 +1,71 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "badge",
+  "title": "Badge",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Badges"
+  },
+  "sets": [
+    {
+      "name": "Badge : Shape,Size,State",
+      "node": "3204:10115",
+      "variants": 16,
+      "properties": {
+        "Has Left Icon": "BOOLEAN",
+        "Has Right Icon": "BOOLEAN",
+        "Label": "TEXT",
+        "icon-left": "INSTANCE_SWAP",
+        "icon-right": "INSTANCE_SWAP",
+        "Show Count": "BOOLEAN",
+        "Shape": [
+          "Rectangle",
+          "rounded"
+        ],
+        "Size": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "State": [
+          "Default",
+          "Focused"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "size-s": {
+      "padding-y": "{padding.p-0-5}",
+      "padding-x": "{padding.p-1-5}",
+      "gap": "{gap.1}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.10}"
+    },
+    "size-m": {
+      "padding-y": "{padding.p-1}",
+      "padding-x": "{padding.p-2}",
+      "gap": "{gap.1}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.10}"
+    },
+    "size-l": {
+      "padding-y": "{padding.p-1-5}",
+      "padding-x": "{padding.p-4}",
+      "gap": "{gap.1}",
+      "radius": "{radius.lg}",
+      "icon-size": "{icon-size.12}"
+    },
+    "size-xl": {
+      "padding-y": "{padding.p-2}",
+      "padding-x": "{padding.p-5}",
+      "gap": "{gap.1}",
+      "radius": "{radius.lg}",
+      "icon-size": "{icon-size.16}"
+    },
+    "rounded": {
+      "radius": "{radius.full}"
+    }
+  }
+}

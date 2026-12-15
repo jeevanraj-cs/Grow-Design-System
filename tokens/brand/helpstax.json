@@ -118,111 +118,166 @@
       "primary": {
         "50": {
           "$type": "color",
-          "$value": "#ded9ff",
+          "$value": "#e8e5ff",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "brand.primary.50"
+            },
             "com.figma": {
               "collection": "helpstax",
-              "variable": "brand-colors-hover/brand-primary-hover/50"
+              "variable": "brand-colors-hover/brand-primary-hover/50",
+              "value": "#ded9ff"
             }
           }
         },
         "100": {
           "$type": "color",
-          "$value": "#c7beff",
+          "$value": "#d1caff",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "brand.primary.100"
+            },
             "com.figma": {
               "collection": "helpstax",
-              "variable": "brand-colors-hover/brand-primary-hover/100"
+              "variable": "brand-colors-hover/brand-primary-hover/100",
+              "value": "#c7beff"
             }
           }
         },
         "200": {
           "$type": "color",
-          "$value": "#ac9dff",
+          "$value": "#baafff",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "brand.primary.200"
+            },
             "com.figma": {
               "collection": "helpstax",
-              "variable": "brand-colors-hover/brand-primary-hover/200"
+              "variable": "brand-colors-hover/brand-primary-hover/200",
+              "value": "#ac9dff"
             }
           }
         },
         "300": {
           "$type": "color",
-          "$value": "#9582ff",
+          "$value": "#a394ff",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "brand.primary.300"
+            },
             "com.figma": {
               "collection": "helpstax",
-              "variable": "brand-colors-hover/brand-primary-hover/300"
+              "variable": "brand-colors-hover/brand-primary-hover/300",
+              "value": "#9582ff"
             }
           }
         },
         "400": {
           "$type": "color",
-          "$value": "#7963ff",
+          "$value": "#8d7aff",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "brand.primary.400"
+            },
             "com.figma": {
               "collection": "helpstax",
-              "variable": "brand-colors-hover/brand-primary-hover/400"
+              "variable": "brand-colors-hover/brand-primary-hover/400",
+              "value": "#7963ff"
             }
           }
         },
         "500": {
           "$type": "color",
-          "$value": "#7159ff",
+          "$value": "#7460f1",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "brand.primary.500"
+            },
             "com.figma": {
               "collection": "helpstax",
-              "variable": "brand-colors-hover/brand-primary-hover/500"
+              "variable": "brand-colors-hover/brand-primary-hover/500",
+              "value": "#7159ff"
             }
           }
         },
         "600": {
           "$type": "color",
-          "$value": "#735fe6",
+          "$value": "#5a46d7",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "brand.primary.600"
+            },
             "com.figma": {
               "collection": "helpstax",
-              "variable": "brand-colors-hover/brand-primary-hover/600"
+              "variable": "brand-colors-hover/brand-primary-hover/600",
+              "value": "#735fe6"
             }
           }
         },
         "700": {
           "$type": "color",
-          "$value": "#6451d1",
+          "$value": "#5a46d7",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "brand.primary.700"
+            },
             "com.figma": {
               "collection": "helpstax",
-              "variable": "brand-colors-hover/brand-primary-hover/700"
+              "variable": "brand-colors-hover/brand-primary-hover/700",
+              "value": "#6451d1"
             }
           }
         },
         "800": {
           "$type": "color",
-          "$value": "#3a23c7",
+          "$value": "#412dbe",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "brand.primary.800"
+            },
             "com.figma": {
               "collection": "helpstax",
-              "variable": "brand-colors-hover/brand-primary-hover/800"
+              "variable": "brand-colors-hover/brand-primary-hover/800",
+              "value": "#3a23c7"
             }
           }
         },
         "900": {
           "$type": "color",
-          "$value": "#270cc2",
+          "$value": "#2916a6",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "brand.primary.900"
+            },
             "com.figma": {
               "collection": "helpstax",
-              "variable": "brand-colors-hover/brand-primary-hover/900"
+              "variable": "brand-colors-hover/brand-primary-hover/900",
+              "value": "#270cc2"
             }
           }
         },
         "950": {
           "$type": "color",
-          "$value": "#1800a8",
+          "$value": "#18048d",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "brand.primary.950"
+            },
             "com.figma": {
               "collection": "helpstax",
-              "variable": "brand-colors-hover/brand-primary-hover/950"
+              "variable": "brand-colors-hover/brand-primary-hover/950",
+              "value": "#1800a8"
             }
           }
         }

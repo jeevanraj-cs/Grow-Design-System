@@ -1,0 +1,58 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "checkbox",
+  "title": "Checkbox",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Form Control"
+  },
+  "sets": [
+    {
+      "name": "Form Control - Items",
+      "node": "188:391",
+      "variants": 28,
+      "properties": {
+        "Type": [
+          "Checkbox",
+          "Radio",
+          "Switch"
+        ],
+        "Size": [
+          "24",
+          "20"
+        ],
+        "State": [
+          "Default",
+          "Active",
+          "Focus",
+          "Disabled",
+          "Intermediate"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "size-20": {
+      "size": {
+        "value": 20,
+        "unit": "px"
+      },
+      "radius": "{radius.rounded}",
+      "border-width": {
+        "value": 1.5,
+        "unit": "px"
+      }
+    },
+    "size-24": {
+      "size": {
+        "value": 24,
+        "unit": "px"
+      },
+      "radius": "{radius.rounded}",
+      "border-width": {
+        "value": 1.5,
+        "unit": "px"
+      }
+    }
+  }
+}

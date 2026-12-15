@@ -1,0 +1,43 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "dialog",
+  "title": "Modal / Dialog",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Modal / Dialog"
+  },
+  "sets": [
+    {
+      "name": "Modal Component",
+      "node": "1168:5595",
+      "variants": 1,
+      "properties": {}
+    }
+  ],
+  "tokens": {
+    "base": {
+      "radius": "{radius.xl}",
+      "width": {
+        "value": 674,
+        "unit": "px"
+      }
+    },
+    "header": {
+      "padding-top": "{padding.p-4}",
+      "padding-right": "{padding.p-4}",
+      "padding-bottom": "{padding.p-4}",
+      "padding-left": "{padding.p-6}",
+      "gap": "{gap.8}"
+    },
+    "body": {
+      "padding-y": "{padding.p-10}",
+      "padding-x": "{padding.p-8}",
+      "gap": "{gap.8}"
+    },
+    "footer": {
+      "padding-y": "{padding.p-4}",
+      "padding-x": "{padding.p-6}",
+      "gap": "{gap.3}"
+    }
+  }
+}

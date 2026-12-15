@@ -1,0 +1,64 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "table",
+  "title": "Data Table",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Data Tables"
+  },
+  "sets": [
+    {
+      "name": "Table Items",
+      "node": "876:1447",
+      "variants": 16,
+      "properties": {
+        "Type": [
+          "List Item",
+          "Actions"
+        ],
+        "State": [
+          "Hover",
+          "Pressed",
+          "Focused",
+          "Selected",
+          "Default"
+        ],
+        "Stroked": [
+          "True",
+          "False"
+        ]
+      }
+    },
+    {
+      "name": "Table Header",
+      "node": "876:2313",
+      "variants": 2,
+      "properties": {
+        "Has Sorting": "BOOLEAN",
+        "Checkbox": "BOOLEAN",
+        "Leading Icon": "BOOLEAN",
+        "Column Title": "BOOLEAN",
+        "Type": [
+          "Title",
+          "Blank"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "row": {
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-4}",
+      "gap": "{gap.2}",
+      "height": {
+        "value": 60,
+        "unit": "px"
+      }
+    },
+    "header": {
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-4}",
+      "gap": "{gap.2}"
+    }
+  }
+}

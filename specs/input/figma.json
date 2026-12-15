@@ -1,0 +1,121 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "input",
+  "title": "Input Field",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Input Fields"
+  },
+  "sets": [
+    {
+      "name": "Free Text Size",
+      "node": "3677:6724",
+      "variants": 4,
+      "properties": {
+        "Show Label": "BOOLEAN",
+        "Show Mandatory": "BOOLEAN",
+        "Show (Optional)": "BOOLEAN",
+        "Show Info Icon": "BOOLEAN",
+        "Show Units": "BOOLEAN",
+        "Placeholder": "TEXT",
+        "Units": "TEXT",
+        "Show Icon": "BOOLEAN",
+        "Dropdown Text": "TEXT",
+        "Char Limit": "TEXT",
+        "Show Char Limit": "BOOLEAN",
+        "Size": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "size-s": {
+      "height": {
+        "value": 36,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-1-5}",
+      "padding-x": "{padding.p-3}",
+      "radius": "{radius.md}",
+      "border-width": "{border-width.1}",
+      "min-width": {
+        "value": 240,
+        "unit": "px"
+      },
+      "width": {
+        "value": 280,
+        "unit": "px"
+      },
+      "label-gap": "{gap.2}",
+      "hint-gap": "{gap.1}",
+      "hint-icon-size": "{icon-size.12}"
+    },
+    "size-m": {
+      "height": {
+        "value": 40,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-2}",
+      "padding-x": "{padding.p-3-5}",
+      "radius": "{radius.md}",
+      "border-width": "{border-width.1}",
+      "min-width": {
+        "value": 240,
+        "unit": "px"
+      },
+      "width": {
+        "value": 320,
+        "unit": "px"
+      },
+      "label-gap": "{gap.2}",
+      "hint-gap": "{gap.1}",
+      "hint-icon-size": "{icon-size.14}"
+    },
+    "size-l": {
+      "height": {
+        "value": 48,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-4}",
+      "radius": "{radius.lg}",
+      "border-width": "{border-width.1}",
+      "min-width": {
+        "value": 240,
+        "unit": "px"
+      },
+      "width": {
+        "value": 360,
+        "unit": "px"
+      },
+      "label-gap": "{gap.2}",
+      "hint-gap": "{gap.1}",
+      "hint-icon-size": "{icon-size.16}"
+    },
+    "size-xl": {
+      "height": {
+        "value": 56,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-4}",
+      "padding-x": "{padding.p-5}",
+      "radius": "{radius.xl}",
+      "border-width": "{border-width.1}",
+      "min-width": {
+        "value": 240,
+        "unit": "px"
+      },
+      "width": {
+        "value": 400,
+        "unit": "px"
+      },
+      "label-gap": "{gap.2}",
+      "hint-gap": "{gap.1}",
+      "hint-icon-size": "{icon-size.20}"
+    }
+  }
+}

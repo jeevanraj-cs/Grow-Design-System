@@ -1,0 +1,125 @@
+{
+  "breadcrumb": {
+    "$description": "Breadcrumb GENERATED from Figma Grow - DS page \"Breadcrumb\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "base": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Breadcrumb Template",
+            "node": "668:3931",
+            "variant": "Breadcrumb Template",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      }
+    },
+    "item": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.1-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Breadcrumb Base",
+            "node": "668:3952",
+            "variant": "Type=Dropdown, Size=sm",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-1,5"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.16}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Breadcrumb Base",
+            "node": "668:3952",
+            "variant": "Type=Dropdown, Size=sm",
+            "layer": ">Lucide Icons / chevron-down",
+            "field": "height",
+            "figma": 16
+          }
+        }
+      }
+    },
+    "ellipsis": {
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Breadcrumb Base",
+            "node": "668:3952",
+            "variant": "Type=Ellipsis - Default, Size=sm",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-1"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.16}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Breadcrumb Base",
+            "node": "668:3952",
+            "variant": "Type=Ellipsis - Default, Size=sm",
+            "layer": ">Lucide Icons / ellipsis",
+            "field": "height",
+            "figma": 16
+          }
+        }
+      }
+    },
+    "menu-item": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Breadcrumb Options",
+            "node": "1550:20531",
+            "variant": "Type=Default",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": 12
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Breadcrumb Options",
+            "node": "1550:20531",
+            "variant": "Type=Default",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": 16
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Breadcrumb Options",
+            "node": "1550:20531",
+            "variant": "Type=Default",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 8
+          }
+        }
+      }
+    }
+  }
+}

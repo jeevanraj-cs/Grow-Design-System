@@ -1,0 +1,302 @@
+{
+  "side-nav": {
+    "$description": "Side Navigation GENERATED from Figma Grow - DS page \"Side Navigation  In Review\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "base": {
+      "width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 220,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Template - Side Navigation",
+            "node": "356:945",
+            "variant": "Version=v1",
+            "layer": "(variant)",
+            "field": "width",
+            "figma": 220
+          }
+        }
+      },
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Template - Side Navigation",
+            "node": "356:945",
+            "variant": "Version=v1",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "gap/gap-5"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Template - Side Navigation",
+            "node": "356:945",
+            "variant": "Version=v1",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "gap/gap-3"
+          }
+        }
+      },
+      "group-gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Template - Side Navigation",
+            "node": "356:945",
+            "variant": "Version=v1",
+            "layer": ">Top Options",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      }
+    },
+    "item": {
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Side Menu",
+            "node": "345:1953",
+            "variant": "Version=Curve Block, Type=Main Menu, State=Default",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Side Menu",
+            "node": "345:1953",
+            "variant": "Version=Curve Block, Type=Main Menu, State=Default",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Side Menu",
+            "node": "345:1953",
+            "variant": "Version=Curve Block, Type=Main Menu, State=Default",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-lg"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.20}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Side Menu",
+            "node": "345:1953",
+            "variant": "Version=Curve Block, Type=Main Menu, State=Default",
+            "layer": ">Menu Item>setting-02",
+            "field": "height",
+            "figma": "icon-size/20px"
+          }
+        }
+      }
+    },
+    "item-sharp": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Side Menu",
+            "node": "345:1953",
+            "variant": "Version=Sharp Block, Type=Main Menu, State=Default",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "gap/gap-3"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Side Menu",
+            "node": "345:1953",
+            "variant": "Version=Sharp Block, Type=Main Menu, State=Default",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "gap/gap-2"
+          }
+        }
+      }
+    },
+    "subitem": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Submenu (Curve Block)",
+            "node": "144:377",
+            "variant": "State=Default",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Submenu (Curve Block)",
+            "node": "144:377",
+            "variant": "State=Default",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "gap/gap-3"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Submenu (Curve Block)",
+            "node": "144:377",
+            "variant": "State=Default",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Submenu (Curve Block)",
+            "node": "144:377",
+            "variant": "State=Default",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.16}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Submenu (Curve Block)",
+            "node": "144:377",
+            "variant": "State=Default",
+            "layer": ">Icon",
+            "field": "height",
+            "figma": "icon-size/16px"
+          }
+        }
+      }
+    },
+    "heading": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Menu Heading",
+            "node": "1773:4568",
+            "variant": "Style=Plain",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "gap/gap-1"
+          }
+        }
+      }
+    },
+    "separator": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-1-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Menu Separator",
+            "node": "144:545",
+            "variant": "Menu Separator",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "gap/gap-1,5"
+          }
+        }
+      }
+    },
+    "toggle": {
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-1-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Sidebar Icons",
+            "node": "1766:1616",
+            "variant": "Type=Collapse, State=Default",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "gap/gap-1,5"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Sidebar Icons",
+            "node": "1766:1616",
+            "variant": "Type=Collapse, State=Default",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.20}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Sidebar Icons",
+            "node": "1766:1616",
+            "variant": "Type=Collapse, State=Default",
+            "layer": ">sidebar-left",
+            "field": "height",
+            "figma": "icon-size/20px"
+          }
+        }
+      }
+    }
+  }
+}

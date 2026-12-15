@@ -1,0 +1,45 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "pagination",
+  "title": "Pagination",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Pagination"
+  },
+  "sets": [
+    {
+      "name": "Pagination",
+      "node": "1808:7816",
+      "variants": 3,
+      "properties": {
+        "Range Shown": "TEXT",
+        "Total Results": "TEXT",
+        "Items Per Page": "TEXT",
+        "Current Page": "TEXT",
+        "Variant": [
+          "Load More",
+          "Page Entry",
+          "Page Numbers"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "section": {
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-5}",
+      "gap": "{gap.3}"
+    },
+    "pages": {
+      "gap": "{gap.2}",
+      "number-gap": "{gap.1}"
+    },
+    "select": {
+      "padding-y": "{padding.p-1}",
+      "padding-x": "{padding.p-2}",
+      "gap": "{gap.2}",
+      "radius": "{radius.md}",
+      "border-width": "{border-width.1}"
+    }
+  }
+}

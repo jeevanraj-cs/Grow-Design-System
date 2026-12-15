@@ -1,0 +1,39 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "accordion",
+  "title": "Accordion",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Accordian"
+  },
+  "sets": [
+    {
+      "name": "Accordion Item",
+      "node": "110:501",
+      "variants": 3,
+      "properties": {
+        "Display Icon": "BOOLEAN",
+        "Title": "TEXT",
+        "Content": "TEXT",
+        "Badge": "BOOLEAN",
+        "Is open": "BOOLEAN",
+        "Is close": "BOOLEAN",
+        "Show Avatar": "BOOLEAN",
+        "State": [
+          "body",
+          "head",
+          "tail"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "item": {
+      "padding": "{padding.p-4}",
+      "gap": "{gap.2}",
+      "radius": "{radius.lg}",
+      "title-gap": "{gap.2}",
+      "icon-size": "{icon-size.24}"
+    }
+  }
+}

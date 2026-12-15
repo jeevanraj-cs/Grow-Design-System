@@ -1,0 +1,63 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "searchbar",
+  "title": "Searchbar",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Input Fields"
+  },
+  "sets": [
+    {
+      "name": "Searchbar Size",
+      "node": "3698:38669",
+      "variants": 4,
+      "properties": {
+        "Has Utilities": "BOOLEAN",
+        "Has Mic": "BOOLEAN",
+        "Has Filter": "BOOLEAN",
+        "Placeholder": "TEXT",
+        "Has Close": "BOOLEAN",
+        "Size": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "size-s": {
+      "padding-y": "{padding.p-2}",
+      "padding-x": "{padding.p-3}",
+      "gap": "{gap.6}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.14}",
+      "icon-gap": "{gap.2}"
+    },
+    "size-m": {
+      "padding-y": "{padding.p-2-5}",
+      "padding-x": "{padding.p-3-5}",
+      "gap": "{gap.6}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.14}",
+      "icon-gap": "{gap.2}"
+    },
+    "size-l": {
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-4}",
+      "gap": "{gap.6}",
+      "radius": "{radius.lg}",
+      "icon-size": "{icon-size.16}",
+      "icon-gap": "{gap.2}"
+    },
+    "size-xl": {
+      "padding-y": "{padding.p-4}",
+      "padding-x": "{padding.p-5}",
+      "gap": "{gap.6}",
+      "radius": "{radius.xl}",
+      "icon-size": "{icon-size.20}",
+      "icon-gap": "{gap.2}"
+    }
+  }
+}

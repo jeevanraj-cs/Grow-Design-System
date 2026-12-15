@@ -1,0 +1,139 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "side-nav",
+  "title": "Side Navigation",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Side Navigation  In Review"
+  },
+  "sets": [
+    {
+      "name": "Template - Side Navigation",
+      "node": "356:945",
+      "variants": 3,
+      "properties": {
+        "Version": [
+          "v1",
+          "v2",
+          "v3"
+        ]
+      }
+    },
+    {
+      "name": "Side Menu",
+      "node": "345:1953",
+      "variants": 30,
+      "properties": {
+        "Menu Title": "TEXT",
+        "Show Menu Tag": "BOOLEAN",
+        "Show Shortcut Key": "BOOLEAN",
+        "Icons": "INSTANCE_SWAP",
+        "Version": [
+          "Sharp Block",
+          "Tree List",
+          "Curve Block"
+        ],
+        "Type": [
+          "Main Menu",
+          "With Sub-menu"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Selected",
+          "Disabled",
+          "Focus"
+        ]
+      }
+    },
+    {
+      "name": "Submenu (Curve Block)",
+      "node": "144:377",
+      "variants": 5,
+      "properties": {
+        "Menu Title": "TEXT",
+        "Show Icon": "BOOLEAN",
+        "Icons": "INSTANCE_SWAP",
+        "State": [
+          "Default",
+          "Selected",
+          "Hover",
+          "Disabled",
+          "Focus"
+        ]
+      }
+    },
+    {
+      "name": "Menu Heading",
+      "node": "1773:4568",
+      "variants": 2,
+      "properties": {
+        "Menu Heading": "TEXT",
+        "Style": [
+          "Plain",
+          "Block"
+        ]
+      }
+    },
+    {
+      "name": "Menu Separator",
+      "node": "144:545",
+      "variants": 1,
+      "properties": {}
+    },
+    {
+      "name": "Sidebar Icons",
+      "node": "1766:1616",
+      "variants": 4,
+      "properties": {
+        "Type": [
+          "Expand",
+          "Collapse"
+        ],
+        "State": [
+          "Hover",
+          "Default"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "base": {
+      "width": {
+        "value": 220,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-5}",
+      "padding-x": "{padding.p-3}",
+      "group-gap": "{gap.2}"
+    },
+    "item": {
+      "padding": "{padding.p-2}",
+      "gap": "{gap.2}",
+      "radius": "{radius.lg}",
+      "icon-size": "{icon-size.20}"
+    },
+    "item-sharp": {
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-2}"
+    },
+    "subitem": {
+      "padding-y": "{padding.p-2}",
+      "padding-x": "{padding.p-3}",
+      "gap": "{gap.2}",
+      "radius": "{radius.rounded}",
+      "icon-size": "{icon-size.16}"
+    },
+    "heading": {
+      "padding-y": "{padding.p-1}"
+    },
+    "separator": {
+      "padding-y": "{padding.p-1-5}"
+    },
+    "toggle": {
+      "padding": "{padding.p-1-5}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.20}"
+    }
+  }
+}

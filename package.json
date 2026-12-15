@@ -8,8 +8,10 @@
     "node": ">=20"
   },
   "scripts": {
-    "tokens:import": "node scripts/figma-colors-to-dtcg.mjs && node scripts/figma-ds-to-dtcg.mjs",
+    "tokens:import": "node scripts/figma-colors-to-dtcg.mjs && node scripts/figma-ds-to-dtcg.mjs && node scripts/generate-hover.mjs && node scripts/figma-components-to-dtcg.mjs",
+    "tokens:build": "node scripts/build-tokens.mjs",
     "tokens:check": "node scripts/check-contrast.mjs",
-    "tokens": "npm run tokens:import && npm run tokens:check"
+    "tokens": "npm run tokens:import && npm run tokens:build && npm run tokens:check",
+    "preview": "npm run tokens:build && node scripts/serve.mjs"
   }
 }

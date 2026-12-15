@@ -1,0 +1,62 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "metric-card",
+  "title": "Metric Card",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Metrics"
+  },
+  "sets": [
+    {
+      "name": "Metric Card",
+      "node": "942:380",
+      "variants": 4,
+      "properties": {
+        "TItle": "TEXT",
+        "Value": "TEXT",
+        "Growth Indicator": "BOOLEAN",
+        "Variation": [
+          "Flat",
+          "Icon",
+          "Info",
+          "Graph"
+        ]
+      }
+    },
+    {
+      "name": "Indicator Type",
+      "node": "942:424",
+      "variants": 4,
+      "properties": {
+        "Icon": "BOOLEAN",
+        "Type": [
+          "+ve",
+          "-ve"
+        ],
+        "HasFill": [
+          "true",
+          "false"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "base": {
+      "padding": "{padding.p-6}",
+      "gap": "{gap.3}",
+      "radius": "{radius.xl}",
+      "border-width": "{border-width.1}"
+    },
+    "icon-box": {
+      "padding": "{padding.p-4}",
+      "radius": "{radius.lg}",
+      "icon-size": "{icon-size.32}"
+    },
+    "indicator": {
+      "padding-y": "{padding.p-1}",
+      "padding-x": "{padding.p-2}",
+      "gap": "{gap.1}",
+      "radius": "{radius.rounded}"
+    }
+  }
+}

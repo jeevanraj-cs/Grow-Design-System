@@ -1,0 +1,183 @@
+{
+  "file-upload": {
+    "$description": "File Upload GENERATED from Figma Grow - DS page \"File Upload\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "dropzone": {
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "File upload / Prompt",
+            "node": "194:1757",
+            "variant": "State=Rest",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": 16
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "File upload / Prompt",
+            "node": "194:1757",
+            "variant": "State=Rest",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 12
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "File upload / Prompt",
+            "node": "194:1757",
+            "variant": "State=Rest",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": 6
+          }
+        }
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": "{border-width.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "File upload / Prompt",
+            "node": "194:1757",
+            "variant": "State=Rest",
+            "layer": "(variant)",
+            "field": "strokeWeight",
+            "figma": 1
+          }
+        }
+      },
+      "width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 388,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "File upload / Prompt",
+            "node": "194:1757",
+            "variant": "State=Rest",
+            "layer": "(variant)",
+            "field": "width",
+            "figma": 388
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.40}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "File upload / Prompt",
+            "node": "194:1757",
+            "variant": "State=Rest",
+            "layer": ">upload-04",
+            "field": "height",
+            "figma": 40
+          }
+        }
+      },
+      "text-gap": {
+        "$type": "dimension",
+        "$value": "{gap.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "File upload / Prompt",
+            "node": "194:1757",
+            "variant": "State=Rest",
+            "layer": ">Text",
+            "field": "itemSpacing",
+            "figma": 4
+          }
+        }
+      }
+    },
+    "file": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "File upload / Upload State",
+            "node": "194:1768",
+            "variant": "State=Error",
+            "layer": ">File List>File upload - Completed>Left content",
+            "field": "itemSpacing",
+            "figma": 12
+          }
+        }
+      },
+      "icon-box": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "File upload / Upload State",
+            "node": "194:1768",
+            "variant": "State=Error",
+            "layer": ">File List>File upload - Completed>Left content>Icon",
+            "field": "height",
+            "figma": 32
+          }
+        }
+      },
+      "icon-box-padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "File upload / Upload State",
+            "node": "194:1768",
+            "variant": "State=Error",
+            "layer": ">File List>File upload - Completed>Left content>Icon",
+            "field": "paddingTop",
+            "figma": "padding/p-1"
+          }
+        }
+      },
+      "icon-box-radius": {
+        "$type": "dimension",
+        "$value": "{radius.3xl}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "File upload / Upload State",
+            "node": "194:1768",
+            "variant": "State=Error",
+            "layer": ">File List>File upload - Completed>Left content>Icon",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-3xl"
+          }
+        }
+      },
+      "list-gap": {
+        "$type": "dimension",
+        "$value": "{gap.6}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "File upload / Upload State",
+            "node": "194:1768",
+            "variant": "State=Error",
+            "layer": ">File List",
+            "field": "itemSpacing",
+            "figma": 24
+          }
+        }
+      }
+    }
+  }
+}

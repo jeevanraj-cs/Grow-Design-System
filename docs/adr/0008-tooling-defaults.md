@@ -8,7 +8,7 @@
 | Monorepo | pnpm workspaces (Turborepo added when builds get slow) | — |
 | Registry | GitHub Packages, scope `@grow` | The GitHub org name differs (scope must match it) |
 | Flutter | One package `grow_ui`, targets mobile + web | Desktop is needed |
-| Token build | Style Dictionary v4 (DTCG) for CSS / TS / Dart | — |
+| Token build | ~~Style Dictionary v4~~ own script, see ADR 0009 | Many more output formats are needed |
 | Docs | Storybook (Vue) · Widgetbook (Flutter) | — |
 | Releases | Changesets, one version across JS packages | — |
 | Tests | Vitest, Playwright, axe · flutter_test with golden files | — |

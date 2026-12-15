@@ -16,7 +16,7 @@ Numbered parts, matching Figma layer names:
 3. Leading icon (optional)
 
 ## Properties
-Must match the Figma component properties one to one (same names, same values). Mirrored in `meta.json`.
+Derived from `figma.json` with the naming rules in `docs/development-plan.md` §5 (Style → `variant`, colour Type → `intent`, states are not props, icons are slots). Mirrored in `meta.json`. Note every non-obvious mapping below the table.
 
 | Prop | Values | Default | Notes |
 |---|---|---|---|

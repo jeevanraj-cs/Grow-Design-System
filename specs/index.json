@@ -1,0 +1,3150 @@
+{
+ "generated": "scripts/figma-components-to-dtcg.mjs",
+ "figmaFile": "vXvACXdIkny3pptMBxRP4D",
+ "components": [
+  {
+   "component": "button",
+   "title": "Button",
+   "page": "Button",
+   "description": "Text button. Size is the height in px (Figma \"Button Base — Updated\").",
+   "sets": [
+    {
+     "name": "Button Base — Updated",
+     "node": "4071:1229",
+     "variants": 8,
+     "properties": {
+      "button-text": "TEXT",
+      "has-icon-left": "BOOLEAN",
+      "has-icon-right": "BOOLEAN",
+      "icon-left": "INSTANCE_SWAP",
+      "icon-right": "INSTANCE_SWAP",
+      "Button Group": "SLOT",
+      "Size": [
+       "28",
+       "32",
+       "36",
+       "40",
+       "44",
+       "48",
+       "56",
+       "64"
+      ]
+     }
+    },
+    {
+     "name": "Button States — Updated",
+     "node": "4071:1358",
+     "variants": 144,
+     "properties": {
+      "Type": [
+       "brand",
+       "neutral",
+       "danger",
+       "warning",
+       "success",
+       "info"
+      ],
+      "Style": [
+       "solid",
+       "toned",
+       "outlined",
+       "ghost"
+      ],
+      "Button State": [
+       "default",
+       "hover",
+       "active",
+       "focus",
+       "disabled",
+       "loading"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "button",
+     "group": "size-44",
+     "set": "Button Base — Updated",
+     "variant": "Size=44",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "wrong-collection",
+     "figma": "{icon-size/18px}",
+     "msg": "padding-x is bound to icon-size/18px (icon-size); bind a padding variable."
+    },
+    {
+     "component": "button",
+     "group": "size-48",
+     "set": "Button Base — Updated",
+     "variant": "Size=48",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{icon-size/12px}",
+     "msg": "padding-y is bound to icon-size/12px (icon-size); bind a padding variable."
+    },
+    {
+     "component": "button",
+     "group": "size-64",
+     "set": "Button Base — Updated",
+     "variant": "Size=64",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "variable-name",
+     "figma": "{padding/p-4, 5}",
+     "msg": "Variable name \"padding/p-4, 5\" has a space; rename to padding/p-4,5."
+    },
+    {
+     "component": "button",
+     "group": "outlined",
+     "set": "Button States — Updated",
+     "variant": "Type=brand, Style=outlined, Button State=default",
+     "layer": ">Button Base",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "unbound",
+     "figma": "1",
+     "msg": "Raw 1px; bind {border-width.1}."
+    }
+   ]
+  },
+  {
+   "component": "icon-button",
+   "title": "Icon Button",
+   "page": "Button",
+   "description": "Square icon-only button. Size is the width and height in px.",
+   "sets": [
+    {
+     "name": "Icon Button Base — Updated",
+     "node": "4073:1304",
+     "variants": 8,
+     "properties": {
+      "icon": "INSTANCE_SWAP",
+      "Size": [
+       "28",
+       "32",
+       "36",
+       "40",
+       "44",
+       "48",
+       "56",
+       "64"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "icon-button",
+     "group": "size-48",
+     "set": "Icon Button Base — Updated",
+     "variant": "Size=48",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding",
+     "kind": "wrong-collection",
+     "figma": "{icon-size/12px}",
+     "msg": "padding is bound to icon-size/12px (icon-size); bind a padding variable."
+    },
+    {
+     "component": "icon-button",
+     "group": "size-64",
+     "set": "Icon Button Base — Updated",
+     "variant": "Size=64",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding",
+     "kind": "variable-name",
+     "figma": "{padding/p-4, 5}",
+     "msg": "Variable name \"padding/p-4, 5\" has a space; rename to padding/p-4,5."
+    }
+   ]
+  },
+  {
+   "component": "button-group",
+   "title": "Button Group",
+   "page": "Button Group",
+   "description": "Joined buttons. Inner corners are square; the outer corners use this radius.",
+   "sets": [
+    {
+     "name": "Button Group",
+     "node": "4055:4271",
+     "variants": 8,
+     "properties": {
+      "Button Group Slot": "SLOT",
+      "Size": [
+       "28",
+       "32",
+       "36",
+       "40",
+       "44",
+       "48",
+       "56",
+       "64"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "button-group",
+     "group": "base",
+     "set": "Button Group",
+     "variant": "Size=40",
+     "layer": "(variant)",
+     "field": "r",
+     "token": "radius",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {radius.rounded}."
+    }
+   ]
+  },
+  {
+   "component": "badge",
+   "title": "Badge",
+   "page": "Badges",
+   "description": "Status label. Shape \"rounded\" swaps the radius for radius.full.",
+   "sets": [
+    {
+     "name": "Badge : Shape,Size,State",
+     "node": "3204:10115",
+     "variants": 16,
+     "properties": {
+      "Has Left Icon": "BOOLEAN",
+      "Has Right Icon": "BOOLEAN",
+      "Label": "TEXT",
+      "icon-left": "INSTANCE_SWAP",
+      "icon-right": "INSTANCE_SWAP",
+      "Show Count": "BOOLEAN",
+      "Shape": [
+       "Rectangle",
+       "rounded"
+      ],
+      "Size": [
+       "S",
+       "M",
+       "L",
+       "XL"
+      ],
+      "State": [
+       "Default",
+       "Focused"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "badge",
+     "group": "size-s",
+     "set": "Badge : Shape,Size,State",
+     "variant": "Shape=Rectangle, Size=S, State=Default",
+     "layer": ">arrow-down-01-round",
+     "field": "h",
+     "token": "icon-size",
+     "kind": "wrong-collection",
+     "figma": "{font-size/10}",
+     "msg": "icon-size is bound to font-size/10 (font-size); bind a icon-size variable."
+    },
+    {
+     "component": "badge",
+     "group": "size-m",
+     "set": "Badge : Shape,Size,State",
+     "variant": "Shape=Rectangle, Size=M, State=Default",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-1}",
+     "msg": "padding-y is bound to gap/gap-1 (gap); bind a padding variable."
+    },
+    {
+     "component": "badge",
+     "group": "size-m",
+     "set": "Badge : Shape,Size,State",
+     "variant": "Shape=Rectangle, Size=M, State=Default",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-2}",
+     "msg": "padding-x is bound to gap/gap-2 (gap); bind a padding variable."
+    },
+    {
+     "component": "badge",
+     "group": "size-m",
+     "set": "Badge : Shape,Size,State",
+     "variant": "Shape=Rectangle, Size=M, State=Default",
+     "layer": ">arrow-down-01-round",
+     "field": "h",
+     "token": "icon-size",
+     "kind": "wrong-collection",
+     "figma": "{font-size/10}",
+     "msg": "icon-size is bound to font-size/10 (font-size); bind a icon-size variable."
+    },
+    {
+     "component": "badge",
+     "group": "size-l",
+     "set": "Badge : Shape,Size,State",
+     "variant": "Shape=Rectangle, Size=L, State=Default",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-1,5}",
+     "msg": "padding-y is bound to gap/gap-1,5 (gap); bind a padding variable."
+    },
+    {
+     "component": "badge",
+     "group": "size-l",
+     "set": "Badge : Shape,Size,State",
+     "variant": "Shape=Rectangle, Size=L, State=Default",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-4}",
+     "msg": "padding-x is bound to gap/gap-4 (gap); bind a padding variable."
+    },
+    {
+     "component": "badge",
+     "group": "size-l",
+     "set": "Badge : Shape,Size,State",
+     "variant": "Shape=Rectangle, Size=L, State=Default",
+     "layer": ">arrow-down-01-round",
+     "field": "h",
+     "token": "icon-size",
+     "kind": "unbound",
+     "figma": "12",
+     "msg": "Raw 12px; bind {icon-size.12}."
+    },
+    {
+     "component": "badge",
+     "group": "size-xl",
+     "set": "Badge : Shape,Size,State",
+     "variant": "Shape=Rectangle, Size=XL, State=Default",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-2}",
+     "msg": "padding-y is bound to gap/gap-2 (gap); bind a padding variable."
+    },
+    {
+     "component": "badge",
+     "group": "size-xl",
+     "set": "Badge : Shape,Size,State",
+     "variant": "Shape=Rectangle, Size=XL, State=Default",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-5}",
+     "msg": "padding-x is bound to gap/gap-5 (gap); bind a padding variable."
+    },
+    {
+     "component": "badge",
+     "group": "size-xl",
+     "set": "Badge : Shape,Size,State",
+     "variant": "Shape=Rectangle, Size=XL, State=Default",
+     "layer": ">arrow-down-01-round",
+     "field": "h",
+     "token": "icon-size",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {icon-size.16}."
+    }
+   ]
+  },
+  {
+   "component": "count-badge",
+   "title": "Count Badge",
+   "page": "Badges",
+   "description": "Numeric counter used in tabs and menus.",
+   "sets": [
+    {
+     "name": "Count Badge / S",
+     "node": "4150:2261",
+     "variants": 2,
+     "properties": {
+      "Count": "TEXT",
+      "Shape": [
+       "Standard",
+       "Fully Rounded"
+      ]
+     }
+    },
+    {
+     "name": "Count Badge / M",
+     "node": "4150:2340",
+     "variants": 2,
+     "properties": {
+      "Count": "TEXT",
+      "Shape": [
+       "Standard",
+       "Fully Rounded"
+      ]
+     }
+    },
+    {
+     "name": "Count Badge / L",
+     "node": "4150:2419",
+     "variants": 2,
+     "properties": {
+      "Count": "TEXT",
+      "Shape": [
+       "Standard",
+       "Fully Rounded"
+      ]
+     }
+    },
+    {
+     "name": "Count Badge / XL",
+     "node": "4150:2529",
+     "variants": 2,
+     "properties": {
+      "Count": "TEXT",
+      "Shape": [
+       "Standard",
+       "Fully Rounded"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "count-badge",
+     "group": "size-s",
+     "set": "Count Badge / S",
+     "variant": "Shape=Standard",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "off-scale",
+     "figma": "4.5",
+     "msg": "Raw 4.5px is not on the padding scale."
+    },
+    {
+     "component": "count-badge",
+     "group": "size-s",
+     "set": "Count Badge / S",
+     "variant": "Shape=Standard",
+     "layer": "(variant)",
+     "field": "r",
+     "token": "radius",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {radius.rounded}."
+    },
+    {
+     "component": "count-badge",
+     "group": "size-m",
+     "set": "Count Badge / M",
+     "variant": "Shape=Standard",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-1}",
+     "msg": "padding-x is bound to gap/gap-1 (gap); bind a padding variable."
+    },
+    {
+     "component": "count-badge",
+     "group": "size-m",
+     "set": "Count Badge / M",
+     "variant": "Shape=Standard",
+     "layer": "(variant)",
+     "field": "r",
+     "token": "radius",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {radius.rounded}."
+    },
+    {
+     "component": "count-badge",
+     "group": "size-l",
+     "set": "Count Badge / L",
+     "variant": "Shape=Standard",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "off-scale",
+     "figma": "5.5",
+     "msg": "Raw 5.5px is not on the padding scale."
+    },
+    {
+     "component": "count-badge",
+     "group": "size-l",
+     "set": "Count Badge / L",
+     "variant": "Shape=Standard",
+     "layer": "(variant)",
+     "field": "r",
+     "token": "radius",
+     "kind": "unbound",
+     "figma": "6",
+     "msg": "Raw 6px; bind {radius.md}."
+    },
+    {
+     "component": "count-badge",
+     "group": "size-xl",
+     "set": "Count Badge / XL",
+     "variant": "Shape=Standard",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "off-scale",
+     "figma": "7",
+     "msg": "Raw 7px is not on the padding scale."
+    },
+    {
+     "component": "count-badge",
+     "group": "size-xl",
+     "set": "Count Badge / XL",
+     "variant": "Shape=Standard",
+     "layer": "(variant)",
+     "field": "r",
+     "token": "radius",
+     "kind": "unbound",
+     "figma": "6",
+     "msg": "Raw 6px; bind {radius.md}."
+    }
+   ]
+  },
+  {
+   "component": "avatar",
+   "title": "Avatar",
+   "page": "Avatars",
+   "description": "User image or initials. Type \"Image Rounded\" uses radius-rounded instead of a circle.",
+   "sets": [
+    {
+     "name": "Avatar",
+     "node": "701:3733",
+     "variants": 21,
+     "properties": {
+      "Text": "TEXT",
+      "Type": [
+       "Fallback",
+       "Image",
+       "Image Rounded"
+      ],
+      "Size": [
+       "xxs",
+       "xs",
+       "sm",
+       "md",
+       "lg",
+       "xl",
+       "2xl"
+      ]
+     }
+    },
+    {
+     "name": "Avatar Group",
+     "node": "141:903",
+     "variants": 2,
+     "properties": {
+      "Show Overflow Value": "BOOLEAN",
+      "Avatar 1": "BOOLEAN",
+      "Avatar 2": "BOOLEAN",
+      "Avatar 3": "BOOLEAN",
+      "Avatar 4": "BOOLEAN",
+      "Avatar 5": "BOOLEAN",
+      "Avatar Group": "SLOT",
+      "State": [
+       "Stacked",
+       "Spaced"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "avatar",
+     "group": "group-spaced",
+     "set": "Avatar Group",
+     "variant": "State=Spaced",
+     "layer": ">Avatar Group",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "2",
+     "msg": "Raw 2px; bind {gap.0-5}."
+    }
+   ]
+  },
+  {
+   "component": "accordion",
+   "title": "Accordion",
+   "page": "Accordian",
+   "description": "Stacked collapsible sections. First item rounds its top corners, last item its bottom corners.",
+   "sets": [
+    {
+     "name": "Accordion Item",
+     "node": "110:501",
+     "variants": 3,
+     "properties": {
+      "Display Icon": "BOOLEAN",
+      "Title": "TEXT",
+      "Content": "TEXT",
+      "Badge": "BOOLEAN",
+      "Is open": "BOOLEAN",
+      "Is close": "BOOLEAN",
+      "Show Avatar": "BOOLEAN",
+      "State": [
+       "body",
+       "head",
+       "tail"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "accordion",
+     "group": "item",
+     "set": "Accordion Item",
+     "variant": "State=head",
+     "layer": ">Accordion Title>circle-arrow-down-left-round",
+     "field": "h",
+     "token": "icon-size",
+     "kind": "unbound",
+     "figma": "24",
+     "msg": "Raw 24px; bind {icon-size.24}."
+    }
+   ]
+  },
+  {
+   "component": "breadcrumb",
+   "title": "Breadcrumb",
+   "page": "Breadcrumb",
+   "description": "",
+   "sets": [
+    {
+     "name": "Breadcrumb Template",
+     "node": "668:3931",
+     "variants": 1,
+     "properties": {}
+    },
+    {
+     "name": "Breadcrumb Base",
+     "node": "668:3952",
+     "variants": 5,
+     "properties": {
+      "Text": "TEXT",
+      "Type": [
+       "Default",
+       "Active-Hover",
+       "Dropdown",
+       "Ellipsis - Dropdown",
+       "Ellipsis - Default"
+      ],
+      "Size": [
+       "sm"
+      ]
+     }
+    },
+    {
+     "name": "Breadcrumb Options",
+     "node": "1550:20531",
+     "variants": 3,
+     "properties": {
+      "Type": [
+       "Default",
+       "Hover",
+       "Disabled"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "breadcrumb",
+     "group": "item",
+     "set": "Breadcrumb Base",
+     "variant": "Type=Dropdown, Size=sm",
+     "layer": ">Lucide Icons / chevron-down",
+     "field": "h",
+     "token": "icon-size",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {icon-size.16}."
+    },
+    {
+     "component": "breadcrumb",
+     "group": "ellipsis",
+     "set": "Breadcrumb Base",
+     "variant": "Type=Ellipsis - Default, Size=sm",
+     "layer": ">Lucide Icons / ellipsis",
+     "field": "h",
+     "token": "icon-size",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {icon-size.16}."
+    },
+    {
+     "component": "breadcrumb",
+     "group": "menu-item",
+     "set": "Breadcrumb Options",
+     "variant": "Type=Default",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "unbound",
+     "figma": "12",
+     "msg": "Raw 12px; bind {padding.p-3}."
+    },
+    {
+     "component": "breadcrumb",
+     "group": "menu-item",
+     "set": "Breadcrumb Options",
+     "variant": "Type=Default",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {padding.p-4}."
+    },
+    {
+     "component": "breadcrumb",
+     "group": "menu-item",
+     "set": "Breadcrumb Options",
+     "variant": "Type=Default",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "8",
+     "msg": "Raw 8px; bind {gap.2}."
+    }
+   ]
+  },
+  {
+   "component": "calendar",
+   "title": "Calendar",
+   "page": "Calendar",
+   "description": "Month grid. Figma has two copies of Calendar / Date Picker; the 1819:* sets are used.",
+   "sets": [
+    {
+     "name": "Calendar",
+     "node": "1819:6058",
+     "variants": 3,
+     "properties": {
+      "Current Month": "TEXT",
+      "Button Apply": "BOOLEAN",
+      "Button Cancel": "BOOLEAN",
+      "previous-btn": "BOOLEAN",
+      "next-btn": "BOOLEAN",
+      "To Month": "TEXT",
+      "State": [
+       "Default",
+       "Date Range",
+       "With Presets"
+      ]
+     }
+    },
+    {
+     "name": "Date Picker",
+     "node": "1819:6028",
+     "variants": 8,
+     "properties": {
+      "Show Event": "BOOLEAN",
+      "Label": "TEXT",
+      "Range / End": "BOOLEAN",
+      "Range / Start": "BOOLEAN",
+      "Type": [
+       "Default",
+       "Hover",
+       "Today",
+       "Range",
+       "Disabled",
+       "Holiday",
+       "Disabled Selection",
+       "Selection"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "calendar",
+     "group": "base",
+     "set": "Calendar",
+     "variant": "State=Default",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-5}",
+     "msg": "padding is bound to gap/gap-5 (gap); bind a padding variable."
+    },
+    {
+     "component": "calendar",
+     "group": "base",
+     "set": "Calendar",
+     "variant": "State=Default",
+     "layer": "(variant)",
+     "field": "r",
+     "token": "radius",
+     "kind": "unbound",
+     "figma": "6",
+     "msg": "Raw 6px; bind {radius.md}."
+    },
+    {
+     "component": "calendar",
+     "group": "base",
+     "set": "Calendar",
+     "variant": "State=Default",
+     "layer": "(variant)",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "unbound",
+     "figma": "1",
+     "msg": "Raw 1px; bind {border-width.1}."
+    },
+    {
+     "component": "calendar",
+     "group": "day",
+     "set": "Date Picker",
+     "variant": "Type=Today",
+     "layer": "(variant)",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "unbound",
+     "figma": "1",
+     "msg": "Raw 1px; bind {border-width.1}."
+    }
+   ]
+  },
+  {
+   "component": "card",
+   "title": "Card",
+   "page": "Card",
+   "description": "",
+   "sets": [
+    {
+     "name": "Info Card",
+     "node": "1156:9086",
+     "variants": 4,
+     "properties": {
+      "Buttons": "BOOLEAN",
+      "Utility Bar": "BOOLEAN",
+      "Chip": "BOOLEAN",
+      "Status Indicator": "BOOLEAN",
+      "Title Text": "TEXT",
+      "Description": "TEXT",
+      "Link Icon": "BOOLEAN",
+      "Content": "SLOT",
+      "Card - Indicators": "SLOT",
+      "Card - Indicators2": "SLOT",
+      "Card - Indicators3": "SLOT",
+      "State": [
+       "Focus",
+       "Default",
+       "Hover",
+       "Disabled"
+      ]
+     }
+    },
+    {
+     "name": "Callout Card",
+     "node": "1841:13462",
+     "variants": 8,
+     "properties": {
+      "Banner Image": "BOOLEAN",
+      "Chip": "BOOLEAN",
+      "Buttons": "BOOLEAN",
+      "Type": [
+       "Image Right",
+       "Image Left"
+      ],
+      "State": [
+       "Default",
+       "Hover",
+       "Focus",
+       "Disabled"
+      ]
+     }
+    },
+    {
+     "name": "Chip",
+     "node": "1842:18645",
+     "variants": 2,
+     "properties": {
+      "Chip 2": "BOOLEAN",
+      "Chip 3": "BOOLEAN",
+      "Card - Tags": "SLOT",
+      "State": [
+       "Default",
+       "Disabled"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "card",
+     "group": "info",
+     "set": "Info Card",
+     "variant": "State=Default",
+     "layer": "(variant)",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "unbound",
+     "figma": "1",
+     "msg": "Raw 1px; bind {border-width.1}."
+    },
+    {
+     "component": "card",
+     "group": "info",
+     "set": "Info Card",
+     "variant": "State=Default",
+     "layer": ">Content",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-3}",
+     "msg": "padding-y is bound to gap/gap-3 (gap); bind a padding variable."
+    },
+    {
+     "component": "card",
+     "group": "info",
+     "set": "Info Card",
+     "variant": "State=Default",
+     "layer": ">Content",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-4}",
+     "msg": "padding-x is bound to gap/gap-4 (gap); bind a padding variable."
+    },
+    {
+     "component": "card",
+     "group": "callout",
+     "set": "Callout Card",
+     "variant": "Type=Image Right, State=Default",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-3}",
+     "msg": "padding-y is bound to gap/gap-3 (gap); bind a padding variable."
+    },
+    {
+     "component": "card",
+     "group": "callout",
+     "set": "Callout Card",
+     "variant": "Type=Image Right, State=Default",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-4}",
+     "msg": "padding-x is bound to gap/gap-4 (gap); bind a padding variable."
+    },
+    {
+     "component": "card",
+     "group": "callout",
+     "set": "Callout Card",
+     "variant": "Type=Image Right, State=Default",
+     "layer": ">Frame>Content",
+     "field": "gap",
+     "token": "content-gap",
+     "kind": "unbound",
+     "figma": "8",
+     "msg": "Raw 8px; bind {gap.2}."
+    }
+   ]
+  },
+  {
+   "component": "table",
+   "title": "Data Table",
+   "page": "Data Tables",
+   "description": "",
+   "sets": [
+    {
+     "name": "Table Items",
+     "node": "876:1447",
+     "variants": 16,
+     "properties": {
+      "Type": [
+       "List Item",
+       "Actions"
+      ],
+      "State": [
+       "Hover",
+       "Pressed",
+       "Focused",
+       "Selected",
+       "Default"
+      ],
+      "Stroked": [
+       "True",
+       "False"
+      ]
+     }
+    },
+    {
+     "name": "Table Header",
+     "node": "876:2313",
+     "variants": 2,
+     "properties": {
+      "Has Sorting": "BOOLEAN",
+      "Checkbox": "BOOLEAN",
+      "Leading Icon": "BOOLEAN",
+      "Column Title": "BOOLEAN",
+      "Type": [
+       "Title",
+       "Blank"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "table",
+     "group": "row",
+     "set": "Table Items",
+     "variant": "Type=List Item, State=Default, Stroked=False",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-3}",
+     "msg": "padding-y is bound to gap/gap-3 (gap); bind a padding variable."
+    },
+    {
+     "component": "table",
+     "group": "row",
+     "set": "Table Items",
+     "variant": "Type=List Item, State=Default, Stroked=False",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-4}",
+     "msg": "padding-x is bound to gap/gap-4 (gap); bind a padding variable."
+    },
+    {
+     "component": "table",
+     "group": "row",
+     "set": "Table Items",
+     "variant": "Type=List Item, State=Default, Stroked=False",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "8",
+     "msg": "Raw 8px; bind {gap.2}."
+    },
+    {
+     "component": "table",
+     "group": "header",
+     "set": "Table Header",
+     "variant": "Type=Title",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-3}",
+     "msg": "padding-y is bound to gap/gap-3 (gap); bind a padding variable."
+    },
+    {
+     "component": "table",
+     "group": "header",
+     "set": "Table Header",
+     "variant": "Type=Title",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-4}",
+     "msg": "padding-x is bound to gap/gap-4 (gap); bind a padding variable."
+    },
+    {
+     "component": "table",
+     "group": "header",
+     "set": "Table Header",
+     "variant": "Type=Title",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "8",
+     "msg": "Raw 8px; bind {gap.2}."
+    }
+   ]
+  },
+  {
+   "component": "collapsible",
+   "title": "Collapsible",
+   "page": "Collapsible",
+   "description": "",
+   "sets": [
+    {
+     "name": "Collapsible",
+     "node": "701:1177",
+     "variants": 2,
+     "properties": {
+      "Title": "TEXT",
+      "Collapsible 01": "BOOLEAN",
+      "Collapsible 02": "BOOLEAN",
+      "Collapsible 03": "BOOLEAN",
+      "Collapsible 04": "BOOLEAN",
+      "Collapsible 05": "BOOLEAN",
+      "Open": [
+       "True",
+       "False"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "collapsible",
+     "group": "base",
+     "set": "Collapsible",
+     "variant": "Open=True",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "8",
+     "msg": "Raw 8px; bind {gap.2}."
+    }
+   ]
+  },
+  {
+   "component": "combobox",
+   "title": "Combobox",
+   "page": "Combobox",
+   "description": "",
+   "sets": [
+    {
+     "name": "Combobox Items",
+     "node": "424:1987",
+     "variants": 12,
+     "properties": {
+      "Text": "TEXT",
+      "Show Checkbox": "BOOLEAN",
+      "Option Icon": "INSTANCE_SWAP",
+      "Has Left Icon": "BOOLEAN",
+      "Has Secondary Text": "BOOLEAN",
+      "Has Badge": "BOOLEAN",
+      "Boolean": "BOOLEAN",
+      "Has Image": "BOOLEAN",
+      "Supporting Text": "TEXT",
+      "Combobox - Content": "SLOT",
+      "State": [
+       "Stroked",
+       "Plain"
+      ],
+      "Type": [
+       "Active",
+       "Disabled",
+       "Hover",
+       "Error",
+       "Pressed",
+       "Selected"
+      ]
+     }
+    },
+    {
+     "name": "Combobox Template",
+     "node": "424:1964",
+     "variants": 2,
+     "properties": {
+      "Show Title": "BOOLEAN",
+      "Title": "TEXT",
+      "Has Search Bar": "BOOLEAN",
+      "Combobox - List": "SLOT",
+      "Combobox - List2": "SLOT",
+      "Property 1": [
+       "v1",
+       "v2"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "combobox",
+     "group": "item",
+     "set": "Combobox Items",
+     "variant": "State=Plain, Type=Active",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-3}",
+     "msg": "padding-y is bound to gap/gap-3 (gap); bind a padding variable."
+    },
+    {
+     "component": "combobox",
+     "group": "item",
+     "set": "Combobox Items",
+     "variant": "State=Plain, Type=Active",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "foreign-variable",
+     "figma": "{Space/400}",
+     "msg": "Bound to \"Space/400\" from another library (16px); bind a Grow padding variable."
+    },
+    {
+     "component": "combobox",
+     "group": "item",
+     "set": "Combobox Items",
+     "variant": "State=Plain, Type=Active",
+     "layer": "(variant)",
+     "field": "r",
+     "token": "radius",
+     "kind": "foreign-variable",
+     "figma": "{4}",
+     "msg": "Bound to \"4\" from another library (4px); bind a Grow radius variable."
+    },
+    {
+     "component": "combobox",
+     "group": "panel",
+     "set": "Combobox Template",
+     "variant": "Property 1=v2",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding",
+     "kind": "unbound",
+     "figma": "12",
+     "msg": "Raw 12px; bind {padding.p-3}."
+    },
+    {
+     "component": "combobox",
+     "group": "panel",
+     "set": "Combobox Template",
+     "variant": "Property 1=v2",
+     "layer": "(variant)",
+     "field": "r",
+     "token": "radius",
+     "kind": "foreign-variable",
+     "figma": "{Radius/200}",
+     "msg": "Bound to \"Radius/200\" from another library (8px); bind a Grow radius variable."
+    },
+    {
+     "component": "combobox",
+     "group": "panel",
+     "set": "Combobox Template",
+     "variant": "Property 1=v2",
+     "layer": "(variant)",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "unbound",
+     "figma": "1",
+     "msg": "Raw 1px; bind {border-width.1}."
+    }
+   ]
+  },
+  {
+   "component": "checkbox",
+   "title": "Checkbox",
+   "page": "Form Control",
+   "description": "",
+   "sets": [
+    {
+     "name": "Form Control - Items",
+     "node": "188:391",
+     "variants": 28,
+     "properties": {
+      "Type": [
+       "Checkbox",
+       "Radio",
+       "Switch"
+      ],
+      "Size": [
+       "24",
+       "20"
+      ],
+      "State": [
+       "Default",
+       "Active",
+       "Focus",
+       "Disabled",
+       "Intermediate"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "checkbox",
+     "group": "size-20",
+     "set": "Form Control - Items",
+     "variant": "Type=Checkbox, Size=20, State=Default",
+     "layer": ">Outer Rectangle",
+     "field": "r",
+     "token": "radius",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {radius.rounded}."
+    },
+    {
+     "component": "checkbox",
+     "group": "size-20",
+     "set": "Form Control - Items",
+     "variant": "Type=Checkbox, Size=20, State=Default",
+     "layer": ">Outer Rectangle",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "off-scale",
+     "figma": "1.5",
+     "msg": "Raw 1.5px is not on the border-width scale."
+    },
+    {
+     "component": "checkbox",
+     "group": "size-24",
+     "set": "Form Control - Items",
+     "variant": "Type=Checkbox, Size=24, State=Default",
+     "layer": ">Outer Rectangle",
+     "field": "r",
+     "token": "radius",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {radius.rounded}."
+    },
+    {
+     "component": "checkbox",
+     "group": "size-24",
+     "set": "Form Control - Items",
+     "variant": "Type=Checkbox, Size=24, State=Default",
+     "layer": ">Outer Rectangle",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "off-scale",
+     "figma": "1.5",
+     "msg": "Raw 1.5px is not on the border-width scale."
+    }
+   ]
+  },
+  {
+   "component": "switch",
+   "title": "Switch",
+   "page": "Form Control",
+   "description": "",
+   "sets": [
+    {
+     "name": "Form Control - Items",
+     "node": "188:391",
+     "variants": 28,
+     "properties": {
+      "Type": [
+       "Checkbox",
+       "Radio",
+       "Switch"
+      ],
+      "Size": [
+       "24",
+       "20"
+      ],
+      "State": [
+       "Default",
+       "Active",
+       "Focus",
+       "Disabled",
+       "Intermediate"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "switch",
+     "group": "size-20",
+     "set": "Form Control - Items",
+     "variant": "Type=Switch, Size=20, State=Default",
+     "layer": ">Container>Background",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "off-scale",
+     "figma": "1.5",
+     "msg": "Raw 1.5px is not on the border-width scale."
+    },
+    {
+     "component": "switch",
+     "group": "size-24",
+     "set": "Form Control - Items",
+     "variant": "Type=Switch, Size=24, State=Default",
+     "layer": ">Container>Background",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "off-scale",
+     "figma": "1.5",
+     "msg": "Raw 1.5px is not on the border-width scale."
+    }
+   ]
+  },
+  {
+   "component": "form-control",
+   "title": "Form Control (label row)",
+   "page": "Form Control",
+   "description": "",
+   "sets": [
+    {
+     "name": "Form Control - Template",
+     "node": "188:262",
+     "variants": 3,
+     "properties": {
+      "Left Icon": "BOOLEAN",
+      "Right Icon": "BOOLEAN",
+      "Title": "TEXT",
+      "Description": "TEXT",
+      "Show Description": "BOOLEAN",
+      "Show Title": "BOOLEAN",
+      "Icon": [
+       "Switch",
+       "Radio",
+       "Checkbox"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "form-control",
+     "group": "base",
+     "set": "Form Control - Template",
+     "variant": "Icon=Checkbox",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "12",
+     "msg": "Raw 12px; bind {gap.3}."
+    }
+   ]
+  },
+  {
+   "component": "input",
+   "title": "Input Field",
+   "page": "Input Fields",
+   "description": "Text, dropdown, date, phone, units and link inputs share these sizes (Figma \"Free Text Size\").",
+   "sets": [
+    {
+     "name": "Free Text Size",
+     "node": "3677:6724",
+     "variants": 4,
+     "properties": {
+      "Show Label": "BOOLEAN",
+      "Show Mandatory": "BOOLEAN",
+      "Show (Optional)": "BOOLEAN",
+      "Show Info Icon": "BOOLEAN",
+      "Show Units": "BOOLEAN",
+      "Placeholder": "TEXT",
+      "Units": "TEXT",
+      "Show Icon": "BOOLEAN",
+      "Dropdown Text": "TEXT",
+      "Char Limit": "TEXT",
+      "Show Char Limit": "BOOLEAN",
+      "Size": [
+       "S",
+       "M",
+       "L",
+       "XL"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "input",
+     "group": "size-s",
+     "set": "Free Text Size",
+     "variant": "Size=S",
+     "layer": ">Input",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "unbound",
+     "figma": "1",
+     "msg": "Raw 1px; bind {border-width.1}."
+    },
+    {
+     "component": "input",
+     "group": "size-s",
+     "set": "Free Text Size",
+     "variant": "Size=S",
+     "layer": ">Frame",
+     "field": "gap",
+     "token": "hint-gap",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {gap.1}."
+    },
+    {
+     "component": "input",
+     "group": "size-m",
+     "set": "Free Text Size",
+     "variant": "Size=M",
+     "layer": ">Input",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "unbound",
+     "figma": "1",
+     "msg": "Raw 1px; bind {border-width.1}."
+    },
+    {
+     "component": "input",
+     "group": "size-m",
+     "set": "Free Text Size",
+     "variant": "Size=M",
+     "layer": ">Frame",
+     "field": "gap",
+     "token": "hint-gap",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {gap.1}."
+    },
+    {
+     "component": "input",
+     "group": "size-l",
+     "set": "Free Text Size",
+     "variant": "Size=L",
+     "layer": ">Input",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "unbound",
+     "figma": "1",
+     "msg": "Raw 1px; bind {border-width.1}."
+    },
+    {
+     "component": "input",
+     "group": "size-l",
+     "set": "Free Text Size",
+     "variant": "Size=L",
+     "layer": ">Frame",
+     "field": "gap",
+     "token": "hint-gap",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {gap.1}."
+    },
+    {
+     "component": "input",
+     "group": "size-xl",
+     "set": "Free Text Size",
+     "variant": "Size=XL",
+     "layer": ">Input",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "unbound",
+     "figma": "1",
+     "msg": "Raw 1px; bind {border-width.1}."
+    },
+    {
+     "component": "input",
+     "group": "size-xl",
+     "set": "Free Text Size",
+     "variant": "Size=XL",
+     "layer": ">Frame",
+     "field": "gap",
+     "token": "hint-gap",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {gap.1}."
+    }
+   ]
+  },
+  {
+   "component": "textarea",
+   "title": "Paragraph (textarea)",
+   "page": "Input Fields",
+   "description": "",
+   "sets": [
+    {
+     "name": "Paragraph Size",
+     "node": "3677:6727",
+     "variants": 4,
+     "properties": {
+      "Show Label": "BOOLEAN",
+      "Show Mandatory": "BOOLEAN",
+      "Show (Optional)": "BOOLEAN",
+      "Show Info Icon": "BOOLEAN",
+      "Show Units": "BOOLEAN",
+      "Placeholder": "TEXT",
+      "Units": "TEXT",
+      "Show Icon": "BOOLEAN",
+      "Dropdown Text": "TEXT",
+      "Char Limit": "TEXT",
+      "Show Char Limit": "BOOLEAN",
+      "Size": [
+       "S",
+       "M",
+       "L",
+       "XL"
+      ]
+     }
+    }
+   ],
+   "audit": []
+  },
+  {
+   "component": "searchbar",
+   "title": "Searchbar",
+   "page": "Input Fields",
+   "description": "",
+   "sets": [
+    {
+     "name": "Searchbar Size",
+     "node": "3698:38669",
+     "variants": 4,
+     "properties": {
+      "Has Utilities": "BOOLEAN",
+      "Has Mic": "BOOLEAN",
+      "Has Filter": "BOOLEAN",
+      "Placeholder": "TEXT",
+      "Has Close": "BOOLEAN",
+      "Size": [
+       "S",
+       "M",
+       "L",
+       "XL"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "searchbar",
+     "group": "size-s",
+     "set": "Searchbar Size",
+     "variant": "Size=S",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "24",
+     "msg": "Raw 24px; bind {gap.6}."
+    },
+    {
+     "component": "searchbar",
+     "group": "size-s",
+     "set": "Searchbar Size",
+     "variant": "Size=S",
+     "layer": ">Frame",
+     "field": "gap",
+     "token": "icon-gap",
+     "kind": "unbound",
+     "figma": "8",
+     "msg": "Raw 8px; bind {gap.2}."
+    },
+    {
+     "component": "searchbar",
+     "group": "size-m",
+     "set": "Searchbar Size",
+     "variant": "Size=M",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "24",
+     "msg": "Raw 24px; bind {gap.6}."
+    },
+    {
+     "component": "searchbar",
+     "group": "size-m",
+     "set": "Searchbar Size",
+     "variant": "Size=M",
+     "layer": ">Frame",
+     "field": "gap",
+     "token": "icon-gap",
+     "kind": "unbound",
+     "figma": "8",
+     "msg": "Raw 8px; bind {gap.2}."
+    },
+    {
+     "component": "searchbar",
+     "group": "size-l",
+     "set": "Searchbar Size",
+     "variant": "Size=L",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "24",
+     "msg": "Raw 24px; bind {gap.6}."
+    },
+    {
+     "component": "searchbar",
+     "group": "size-l",
+     "set": "Searchbar Size",
+     "variant": "Size=L",
+     "layer": ">Frame",
+     "field": "gap",
+     "token": "icon-gap",
+     "kind": "unbound",
+     "figma": "8",
+     "msg": "Raw 8px; bind {gap.2}."
+    },
+    {
+     "component": "searchbar",
+     "group": "size-xl",
+     "set": "Searchbar Size",
+     "variant": "Size=XL",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "24",
+     "msg": "Raw 24px; bind {gap.6}."
+    },
+    {
+     "component": "searchbar",
+     "group": "size-xl",
+     "set": "Searchbar Size",
+     "variant": "Size=XL",
+     "layer": ">Frame",
+     "field": "gap",
+     "token": "icon-gap",
+     "kind": "unbound",
+     "figma": "8",
+     "msg": "Raw 8px; bind {gap.2}."
+    }
+   ]
+  },
+  {
+   "component": "otp",
+   "title": "OTP Input",
+   "page": "Input Fields",
+   "description": "",
+   "sets": [
+    {
+     "name": "OTP Size",
+     "node": "3705:7929",
+     "variants": 4,
+     "properties": {
+      "Title Label": "TEXT",
+      "Description": "TEXT",
+      "Size": [
+       "S",
+       "M",
+       "L",
+       "XL"
+      ]
+     }
+    }
+   ],
+   "audit": []
+  },
+  {
+   "component": "file-upload",
+   "title": "File Upload",
+   "page": "File Upload",
+   "description": "",
+   "sets": [
+    {
+     "name": "File upload / Prompt",
+     "node": "194:1757",
+     "variants": 3,
+     "properties": {
+      "Description": "TEXT",
+      "Show Description": "BOOLEAN",
+      "Title": "TEXT",
+      "Leading Icon": "INSTANCE_SWAP",
+      "Show Leading Icon": "BOOLEAN",
+      "State": [
+       "Hover",
+       "Rest",
+       "Rest - Dotted"
+      ]
+     }
+    },
+    {
+     "name": "File upload / Upload State",
+     "node": "194:1768",
+     "variants": 3,
+     "properties": {
+      "Show Leading Icon": "BOOLEAN",
+      "Leading Icon": "INSTANCE_SWAP",
+      "State": [
+       "Error",
+       "Uploaded"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "file-upload",
+     "group": "dropzone",
+     "set": "File upload / Prompt",
+     "variant": "State=Rest",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {padding.p-4}."
+    },
+    {
+     "component": "file-upload",
+     "group": "dropzone",
+     "set": "File upload / Prompt",
+     "variant": "State=Rest",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "12",
+     "msg": "Raw 12px; bind {gap.3}."
+    },
+    {
+     "component": "file-upload",
+     "group": "dropzone",
+     "set": "File upload / Prompt",
+     "variant": "State=Rest",
+     "layer": "(variant)",
+     "field": "r",
+     "token": "radius",
+     "kind": "unbound",
+     "figma": "6",
+     "msg": "Raw 6px; bind {radius.md}."
+    },
+    {
+     "component": "file-upload",
+     "group": "dropzone",
+     "set": "File upload / Prompt",
+     "variant": "State=Rest",
+     "layer": "(variant)",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "unbound",
+     "figma": "1",
+     "msg": "Raw 1px; bind {border-width.1}."
+    },
+    {
+     "component": "file-upload",
+     "group": "dropzone",
+     "set": "File upload / Prompt",
+     "variant": "State=Rest",
+     "layer": ">upload-04",
+     "field": "h",
+     "token": "icon-size",
+     "kind": "unbound",
+     "figma": "40",
+     "msg": "Raw 40px; bind {icon-size.40}."
+    },
+    {
+     "component": "file-upload",
+     "group": "dropzone",
+     "set": "File upload / Prompt",
+     "variant": "State=Rest",
+     "layer": ">Text",
+     "field": "gap",
+     "token": "text-gap",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {gap.1}."
+    },
+    {
+     "component": "file-upload",
+     "group": "file",
+     "set": "File upload / Upload State",
+     "variant": "State=Error",
+     "layer": ">File List>File upload - Completed>Left content",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "12",
+     "msg": "Raw 12px; bind {gap.3}."
+    },
+    {
+     "component": "file-upload",
+     "group": "file",
+     "set": "File upload / Upload State",
+     "variant": "State=Error",
+     "layer": ">File List",
+     "field": "gap",
+     "token": "list-gap",
+     "kind": "unbound",
+     "figma": "24",
+     "msg": "Raw 24px; bind {gap.6}."
+    }
+   ]
+  },
+  {
+   "component": "dialog",
+   "title": "Modal / Dialog",
+   "page": "Modal / Dialog",
+   "description": "",
+   "sets": [
+    {
+     "name": "Modal Component",
+     "node": "1168:5595",
+     "variants": 1,
+     "properties": {}
+    }
+   ],
+   "audit": [
+    {
+     "component": "dialog",
+     "group": "base",
+     "set": "Modal Component",
+     "variant": "Modal Component",
+     "layer": "(variant)",
+     "field": "r",
+     "token": "radius",
+     "kind": "unbound",
+     "figma": "12",
+     "msg": "Raw 12px; bind {radius.xl}."
+    },
+    {
+     "component": "dialog",
+     "group": "header",
+     "set": "Modal Component",
+     "variant": "Modal Component",
+     "layer": ">1. Header - Dialog",
+     "field": "pt",
+     "token": "padding-top",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {padding.p-4}."
+    },
+    {
+     "component": "dialog",
+     "group": "header",
+     "set": "Modal Component",
+     "variant": "Modal Component",
+     "layer": ">1. Header - Dialog",
+     "field": "pr",
+     "token": "padding-right",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {padding.p-4}."
+    },
+    {
+     "component": "dialog",
+     "group": "header",
+     "set": "Modal Component",
+     "variant": "Modal Component",
+     "layer": ">1. Header - Dialog",
+     "field": "pb",
+     "token": "padding-bottom",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {padding.p-4}."
+    },
+    {
+     "component": "dialog",
+     "group": "header",
+     "set": "Modal Component",
+     "variant": "Modal Component",
+     "layer": ">1. Header - Dialog",
+     "field": "pl",
+     "token": "padding-left",
+     "kind": "unbound",
+     "figma": "24",
+     "msg": "Raw 24px; bind {padding.p-6}."
+    },
+    {
+     "component": "dialog",
+     "group": "header",
+     "set": "Modal Component",
+     "variant": "Modal Component",
+     "layer": ">1. Header - Dialog",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "32",
+     "msg": "Raw 32px; bind {gap.8}."
+    },
+    {
+     "component": "dialog",
+     "group": "body",
+     "set": "Modal Component",
+     "variant": "Modal Component",
+     "layer": ">Context Container",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "unbound",
+     "figma": "40",
+     "msg": "Raw 40px; bind {padding.p-10}."
+    },
+    {
+     "component": "dialog",
+     "group": "body",
+     "set": "Modal Component",
+     "variant": "Modal Component",
+     "layer": ">Context Container",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "unbound",
+     "figma": "32",
+     "msg": "Raw 32px; bind {padding.p-8}."
+    },
+    {
+     "component": "dialog",
+     "group": "body",
+     "set": "Modal Component",
+     "variant": "Modal Component",
+     "layer": ">Context Container",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "32",
+     "msg": "Raw 32px; bind {gap.8}."
+    },
+    {
+     "component": "dialog",
+     "group": "footer",
+     "set": "Modal Component",
+     "variant": "Modal Component",
+     "layer": ">3. Footer - Dialog",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {padding.p-4}."
+    },
+    {
+     "component": "dialog",
+     "group": "footer",
+     "set": "Modal Component",
+     "variant": "Modal Component",
+     "layer": ">3. Footer - Dialog",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "unbound",
+     "figma": "24",
+     "msg": "Raw 24px; bind {padding.p-6}."
+    },
+    {
+     "component": "dialog",
+     "group": "footer",
+     "set": "Modal Component",
+     "variant": "Modal Component",
+     "layer": ">3. Footer - Dialog",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "12",
+     "msg": "Raw 12px; bind {gap.3}."
+    }
+   ]
+  },
+  {
+   "component": "pagination",
+   "title": "Pagination",
+   "page": "Pagination",
+   "description": "",
+   "sets": [
+    {
+     "name": "Pagination",
+     "node": "1808:7816",
+     "variants": 3,
+     "properties": {
+      "Range Shown": "TEXT",
+      "Total Results": "TEXT",
+      "Items Per Page": "TEXT",
+      "Current Page": "TEXT",
+      "Variant": [
+       "Load More",
+       "Page Entry",
+       "Page Numbers"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "pagination",
+     "group": "section",
+     "set": "Pagination",
+     "variant": "Variant=Page Numbers",
+     "layer": ">Pagination Info",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-3}",
+     "msg": "padding-y is bound to gap/gap-3 (gap); bind a padding variable."
+    },
+    {
+     "component": "pagination",
+     "group": "section",
+     "set": "Pagination",
+     "variant": "Variant=Page Numbers",
+     "layer": ">Pagination Info",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-5}",
+     "msg": "padding-x is bound to gap/gap-5 (gap); bind a padding variable."
+    },
+    {
+     "component": "pagination",
+     "group": "pages",
+     "set": "Pagination",
+     "variant": "Variant=Page Numbers",
+     "layer": ">Page Navigation>Items>Page Numbers",
+     "field": "gap",
+     "token": "number-gap",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {gap.1}."
+    },
+    {
+     "component": "pagination",
+     "group": "select",
+     "set": "Pagination",
+     "variant": "Variant=Page Numbers",
+     "layer": ">Items Per Page Container>Input",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-1}",
+     "msg": "padding-y is bound to gap/gap-1 (gap); bind a padding variable."
+    },
+    {
+     "component": "pagination",
+     "group": "select",
+     "set": "Pagination",
+     "variant": "Variant=Page Numbers",
+     "layer": ">Items Per Page Container>Input",
+     "field": "r",
+     "token": "radius",
+     "kind": "foreign-variable",
+     "figma": "{border radius (rounded)/rounded-md}",
+     "msg": "Bound to \"border radius (rounded)/rounded-md\" from another library (6px); bind a Grow radius variable."
+    },
+    {
+     "component": "pagination",
+     "group": "select",
+     "set": "Pagination",
+     "variant": "Variant=Page Numbers",
+     "layer": ">Items Per Page Container>Input",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "unbound",
+     "figma": "1",
+     "msg": "Raw 1px; bind {border-width.1}."
+    }
+   ]
+  },
+  {
+   "component": "separator",
+   "title": "Separator",
+   "page": "Separator",
+   "description": "",
+   "sets": [
+    {
+     "name": "Separator",
+     "node": "668:4219",
+     "variants": 2,
+     "properties": {
+      "Vert. / Horz.": [
+       "True",
+       "False"
+      ]
+     }
+    }
+   ],
+   "audit": []
+  },
+  {
+   "component": "inline-message",
+   "title": "Inline Validation Message",
+   "page": "System Feedback",
+   "description": "",
+   "sets": [
+    {
+     "name": "Inline Validation Message",
+     "node": "1701:1123",
+     "variants": 12,
+     "properties": {
+      "Title Message": "TEXT",
+      "Show Description": "BOOLEAN",
+      "Description": "TEXT",
+      "Size": [
+       "s",
+       "m",
+       "l"
+      ],
+      "State": [
+       "success",
+       "error",
+       "info",
+       "warning"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "inline-message",
+     "group": "size-s",
+     "set": "Inline Validation Message",
+     "variant": "Size=s, State=error",
+     "layer": ">Frame>Icon",
+     "field": "h",
+     "token": "icon-size",
+     "kind": "unbound",
+     "figma": "14",
+     "msg": "Raw 14px; bind {icon-size.14}."
+    },
+    {
+     "component": "inline-message",
+     "group": "size-m",
+     "set": "Inline Validation Message",
+     "variant": "Size=m, State=error",
+     "layer": ">Frame>Icon",
+     "field": "h",
+     "token": "icon-size",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {icon-size.16}."
+    },
+    {
+     "component": "inline-message",
+     "group": "size-l",
+     "set": "Inline Validation Message",
+     "variant": "Size=l, State=error",
+     "layer": ">Frame>Icon",
+     "field": "h",
+     "token": "icon-size",
+     "kind": "unbound",
+     "figma": "20",
+     "msg": "Raw 20px; bind {icon-size.20}."
+    }
+   ]
+  },
+  {
+   "component": "snackbar",
+   "title": "Snackbar",
+   "page": "System Feedback",
+   "description": "",
+   "sets": [
+    {
+     "name": "Snackbar",
+     "node": "1099:1911",
+     "variants": 20,
+     "properties": {
+      "Title Message": "TEXT",
+      "Description": "TEXT",
+      "Show Description": "BOOLEAN",
+      "Has Title Message": "BOOLEAN",
+      "Has primary-btn": "BOOLEAN",
+      "Has secondary-btn": "BOOLEAN",
+      "Has close-btn": "BOOLEAN",
+      "State": [
+       "Alert",
+       "Error",
+       "Info",
+       "Success"
+      ],
+      "Style": [
+       "Solid",
+       "Toned",
+       "Toned - Loader",
+       "Toned - Side Stroke",
+       "Toned - Solid Icon"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "snackbar",
+     "group": "base",
+     "set": "Snackbar",
+     "variant": "State=Error, Style=Toned",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "unbound",
+     "figma": "12",
+     "msg": "Raw 12px; bind {padding.p-3}."
+    },
+    {
+     "component": "snackbar",
+     "group": "base",
+     "set": "Snackbar",
+     "variant": "State=Error, Style=Toned",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {padding.p-4}."
+    },
+    {
+     "component": "snackbar",
+     "group": "base",
+     "set": "Snackbar",
+     "variant": "State=Error, Style=Toned",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "32",
+     "msg": "Raw 32px; bind {gap.8}."
+    },
+    {
+     "component": "snackbar",
+     "group": "base",
+     "set": "Snackbar",
+     "variant": "State=Error, Style=Toned",
+     "layer": "(variant)",
+     "field": "r",
+     "token": "radius",
+     "kind": "unbound",
+     "figma": "8",
+     "msg": "Raw 8px; bind {radius.lg}."
+    },
+    {
+     "component": "snackbar",
+     "group": "base",
+     "set": "Snackbar",
+     "variant": "State=Error, Style=Toned",
+     "layer": ">Frame",
+     "field": "gap",
+     "token": "actions-gap",
+     "kind": "unbound",
+     "figma": "20",
+     "msg": "Raw 20px; bind {gap.5}."
+    },
+    {
+     "component": "snackbar",
+     "group": "base",
+     "set": "Snackbar",
+     "variant": "State=Error, Style=Toned",
+     "layer": ">Frame>Frame",
+     "field": "gap",
+     "token": "button-gap",
+     "kind": "unbound",
+     "figma": "12",
+     "msg": "Raw 12px; bind {gap.3}."
+    },
+    {
+     "component": "snackbar",
+     "group": "base",
+     "set": "Snackbar",
+     "variant": "State=Error, Style=Toned",
+     "layer": ">Frame>Icon",
+     "field": "h",
+     "token": "close-icon-size",
+     "kind": "unbound",
+     "figma": "20",
+     "msg": "Raw 20px; bind {icon-size.20}."
+    },
+    {
+     "component": "snackbar",
+     "group": "side-stroke",
+     "set": "Snackbar",
+     "variant": "State=Error, Style=Toned - Side Stroke",
+     "layer": "(variant)",
+     "field": "pl",
+     "token": "padding-left",
+     "kind": "unbound",
+     "figma": "24",
+     "msg": "Raw 24px; bind {padding.p-6}."
+    },
+    {
+     "component": "snackbar",
+     "group": "side-stroke",
+     "set": "Snackbar",
+     "variant": "State=Error, Style=Toned - Side Stroke",
+     "layer": "(variant)",
+     "field": "r0",
+     "token": "radius-start",
+     "kind": "unbound",
+     "figma": "2",
+     "msg": "Raw 2px; bind {radius.sm}."
+    }
+   ]
+  },
+  {
+   "component": "side-nav",
+   "title": "Side Navigation",
+   "page": "Side Navigation  In Review",
+   "description": "",
+   "sets": [
+    {
+     "name": "Template - Side Navigation",
+     "node": "356:945",
+     "variants": 3,
+     "properties": {
+      "Version": [
+       "v1",
+       "v2",
+       "v3"
+      ]
+     }
+    },
+    {
+     "name": "Side Menu",
+     "node": "345:1953",
+     "variants": 30,
+     "properties": {
+      "Menu Title": "TEXT",
+      "Show Menu Tag": "BOOLEAN",
+      "Show Shortcut Key": "BOOLEAN",
+      "Icons": "INSTANCE_SWAP",
+      "Version": [
+       "Sharp Block",
+       "Tree List",
+       "Curve Block"
+      ],
+      "Type": [
+       "Main Menu",
+       "With Sub-menu"
+      ],
+      "State": [
+       "Default",
+       "Hover",
+       "Selected",
+       "Disabled",
+       "Focus"
+      ]
+     }
+    },
+    {
+     "name": "Submenu (Curve Block)",
+     "node": "144:377",
+     "variants": 5,
+     "properties": {
+      "Menu Title": "TEXT",
+      "Show Icon": "BOOLEAN",
+      "Icons": "INSTANCE_SWAP",
+      "State": [
+       "Default",
+       "Selected",
+       "Hover",
+       "Disabled",
+       "Focus"
+      ]
+     }
+    },
+    {
+     "name": "Menu Heading",
+     "node": "1773:4568",
+     "variants": 2,
+     "properties": {
+      "Menu Heading": "TEXT",
+      "Style": [
+       "Plain",
+       "Block"
+      ]
+     }
+    },
+    {
+     "name": "Menu Separator",
+     "node": "144:545",
+     "variants": 1,
+     "properties": {}
+    },
+    {
+     "name": "Sidebar Icons",
+     "node": "1766:1616",
+     "variants": 4,
+     "properties": {
+      "Type": [
+       "Expand",
+       "Collapse"
+      ],
+      "State": [
+       "Hover",
+       "Default"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "side-nav",
+     "group": "base",
+     "set": "Template - Side Navigation",
+     "variant": "Version=v1",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-5}",
+     "msg": "padding-y is bound to gap/gap-5 (gap); bind a padding variable."
+    },
+    {
+     "component": "side-nav",
+     "group": "base",
+     "set": "Template - Side Navigation",
+     "variant": "Version=v1",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-3}",
+     "msg": "padding-x is bound to gap/gap-3 (gap); bind a padding variable."
+    },
+    {
+     "component": "side-nav",
+     "group": "item",
+     "set": "Side Menu",
+     "variant": "Version=Curve Block, Type=Main Menu, State=Default",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-2}",
+     "msg": "padding is bound to gap/gap-2 (gap); bind a padding variable."
+    },
+    {
+     "component": "side-nav",
+     "group": "item-sharp",
+     "set": "Side Menu",
+     "variant": "Version=Sharp Block, Type=Main Menu, State=Default",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-3}",
+     "msg": "padding-y is bound to gap/gap-3 (gap); bind a padding variable."
+    },
+    {
+     "component": "side-nav",
+     "group": "item-sharp",
+     "set": "Side Menu",
+     "variant": "Version=Sharp Block, Type=Main Menu, State=Default",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-2}",
+     "msg": "padding-x is bound to gap/gap-2 (gap); bind a padding variable."
+    },
+    {
+     "component": "side-nav",
+     "group": "subitem",
+     "set": "Submenu (Curve Block)",
+     "variant": "State=Default",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-2}",
+     "msg": "padding-y is bound to gap/gap-2 (gap); bind a padding variable."
+    },
+    {
+     "component": "side-nav",
+     "group": "subitem",
+     "set": "Submenu (Curve Block)",
+     "variant": "State=Default",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-3}",
+     "msg": "padding-x is bound to gap/gap-3 (gap); bind a padding variable."
+    },
+    {
+     "component": "side-nav",
+     "group": "heading",
+     "set": "Menu Heading",
+     "variant": "Style=Plain",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-1}",
+     "msg": "padding-y is bound to gap/gap-1 (gap); bind a padding variable."
+    },
+    {
+     "component": "side-nav",
+     "group": "separator",
+     "set": "Menu Separator",
+     "variant": "Menu Separator",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-1,5}",
+     "msg": "padding-y is bound to gap/gap-1,5 (gap); bind a padding variable."
+    },
+    {
+     "component": "side-nav",
+     "group": "toggle",
+     "set": "Sidebar Icons",
+     "variant": "Type=Collapse, State=Default",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-1,5}",
+     "msg": "padding is bound to gap/gap-1,5 (gap); bind a padding variable."
+    }
+   ]
+  },
+  {
+   "component": "tabs",
+   "title": "Tabs",
+   "page": "Tabs",
+   "description": "",
+   "sets": [
+    {
+     "name": "Filled Tab: Size, Shape",
+     "node": "3717:3119",
+     "variants": 8,
+     "properties": {
+      "HasBadge": "BOOLEAN",
+      "HasIcon": "BOOLEAN",
+      "Tab Title": "TEXT",
+      "Tab.Type": [
+       "Cornered",
+       "Rounded"
+      ],
+      "Size": [
+       "S",
+       "M",
+       "L",
+       "XL"
+      ]
+     }
+    },
+    {
+     "name": "Stroked Tab: Size",
+     "node": "3782:2984",
+     "variants": 4,
+     "properties": {
+      "HasBadge": "BOOLEAN",
+      "HasIcon": "BOOLEAN",
+      "Tab Title": "TEXT",
+      "Size": [
+       "S",
+       "M",
+       "L",
+       "XL"
+      ]
+     }
+    },
+    {
+     "name": "Tab Molecule",
+     "node": "3782:3219",
+     "variants": 3,
+     "properties": {
+      "Tabs - List": "SLOT",
+      "State": [
+       "Toned Rect",
+       "Toned Round",
+       "Filled Stroke"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "tabs",
+     "group": "filled-l",
+     "set": "Filled Tab: Size, Shape",
+     "variant": "Tab.Type=Cornered, Size=L",
+     "layer": ">Frame>Icon",
+     "field": "w",
+     "token": "icon-size",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {icon-size.16}."
+    },
+    {
+     "component": "tabs",
+     "group": "stroked-l",
+     "set": "Stroked Tab: Size",
+     "variant": "Size=L",
+     "layer": ">Frame>Icon",
+     "field": "w",
+     "token": "icon-size",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {icon-size.16}."
+    },
+    {
+     "component": "tabs",
+     "group": "list",
+     "set": "Tab Molecule",
+     "variant": "State=Toned Rect",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding",
+     "kind": "unbound",
+     "figma": "6",
+     "msg": "Raw 6px; bind {padding.p-1-5}."
+    },
+    {
+     "component": "tabs",
+     "group": "list",
+     "set": "Tab Molecule",
+     "variant": "State=Toned Rect",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "6",
+     "msg": "Raw 6px; bind {gap.1-5}."
+    },
+    {
+     "component": "tabs",
+     "group": "list",
+     "set": "Tab Molecule",
+     "variant": "State=Toned Rect",
+     "layer": "(variant)",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "unbound",
+     "figma": "1",
+     "msg": "Raw 1px; bind {border-width.1}."
+    }
+   ]
+  },
+  {
+   "component": "tooltip",
+   "title": "Tooltip",
+   "page": "Tooltip",
+   "description": "",
+   "sets": [
+    {
+     "name": "Tooltip",
+     "node": "1543:16260",
+     "variants": 12,
+     "properties": {
+      "Content Title": "TEXT",
+      "Content Desc": "TEXT",
+      "Buttons": "BOOLEAN",
+      "Link": "BOOLEAN",
+      "Show Close": "BOOLEAN",
+      "Has Actions": "BOOLEAN",
+      "Position": [
+       "Top",
+       "Bottom",
+       "Right",
+       "Left"
+      ],
+      "Alignment": [
+       "Center",
+       "Start",
+       "End"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "tooltip",
+     "group": "base",
+     "set": "Tooltip",
+     "variant": "Position=Top, Alignment=Center",
+     "layer": ">Tootlip",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-3}",
+     "msg": "padding-y is bound to gap/gap-3 (gap); bind a padding variable."
+    },
+    {
+     "component": "tooltip",
+     "group": "base",
+     "set": "Tooltip",
+     "variant": "Position=Top, Alignment=Center",
+     "layer": ">Tootlip",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "wrong-collection",
+     "figma": "{gap/gap-4}",
+     "msg": "padding-x is bound to gap/gap-4 (gap); bind a padding variable."
+    },
+    {
+     "component": "tooltip",
+     "group": "base",
+     "set": "Tooltip",
+     "variant": "Position=Top, Alignment=Center",
+     "layer": ">Tootlip>Frame#2",
+     "field": "gap",
+     "token": "actions-gap",
+     "kind": "unbound",
+     "figma": "12",
+     "msg": "Raw 12px; bind {gap.3}."
+    }
+   ]
+  },
+  {
+   "component": "top-nav",
+   "title": "Top Navigation",
+   "page": "Top Navigation  In Review",
+   "description": "",
+   "sets": [
+    {
+     "name": "Top Navigation Bar/Default",
+     "node": "3391:27780",
+     "variants": 1,
+     "properties": {}
+    },
+    {
+     "name": "Top Navigation / Notification",
+     "node": "950:7783",
+     "variants": 2,
+     "properties": {
+      "State": [
+       "Default",
+       "Active"
+      ]
+     }
+    },
+    {
+     "name": "Top Navigation / User Details",
+     "node": "950:51",
+     "variants": 3,
+     "properties": {
+      "Has Options": "BOOLEAN",
+      "State": [
+       "Avatar & Name",
+       "Name Only",
+       "Avatar Only"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "top-nav",
+     "group": "base",
+     "set": "Top Navigation Bar/Default",
+     "variant": "Top Navigation Bar/Default",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {gap.4}."
+    },
+    {
+     "component": "top-nav",
+     "group": "base",
+     "set": "Top Navigation Bar/Default",
+     "variant": "Top Navigation Bar/Default",
+     "layer": ">Utility bar>Nav Bar - Right Items",
+     "field": "gap",
+     "token": "items-gap",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {gap.4}."
+    },
+    {
+     "component": "top-nav",
+     "group": "notification",
+     "set": "Top Navigation / Notification",
+     "variant": "State=Default",
+     "layer": "(variant)",
+     "field": "r",
+     "token": "radius",
+     "kind": "foreign-variable",
+     "figma": "{radius/radius}",
+     "msg": "Bound to \"radius/radius\" from another library (8px); bind a Grow radius variable."
+    },
+    {
+     "component": "top-nav",
+     "group": "notification",
+     "set": "Top Navigation / Notification",
+     "variant": "State=Default",
+     "layer": ">Notification Icon Default",
+     "field": "h",
+     "token": "icon-size",
+     "kind": "unbound",
+     "figma": "24",
+     "msg": "Raw 24px; bind {icon-size.24}."
+    }
+   ]
+  },
+  {
+   "component": "metric-card",
+   "title": "Metric Card",
+   "page": "Metrics",
+   "description": "",
+   "sets": [
+    {
+     "name": "Metric Card",
+     "node": "942:380",
+     "variants": 4,
+     "properties": {
+      "TItle": "TEXT",
+      "Value": "TEXT",
+      "Growth Indicator": "BOOLEAN",
+      "Variation": [
+       "Flat",
+       "Icon",
+       "Info",
+       "Graph"
+      ]
+     }
+    },
+    {
+     "name": "Indicator Type",
+     "node": "942:424",
+     "variants": 4,
+     "properties": {
+      "Icon": "BOOLEAN",
+      "Type": [
+       "+ve",
+       "-ve"
+      ],
+      "HasFill": [
+       "true",
+       "false"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "metric-card",
+     "group": "base",
+     "set": "Metric Card",
+     "variant": "Variation=Flat",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding",
+     "kind": "unbound",
+     "figma": "24",
+     "msg": "Raw 24px; bind {padding.p-6}."
+    },
+    {
+     "component": "metric-card",
+     "group": "base",
+     "set": "Metric Card",
+     "variant": "Variation=Flat",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "12",
+     "msg": "Raw 12px; bind {gap.3}."
+    },
+    {
+     "component": "metric-card",
+     "group": "base",
+     "set": "Metric Card",
+     "variant": "Variation=Flat",
+     "layer": "(variant)",
+     "field": "r",
+     "token": "radius",
+     "kind": "unbound",
+     "figma": "12",
+     "msg": "Raw 12px; bind {radius.xl}."
+    },
+    {
+     "component": "metric-card",
+     "group": "base",
+     "set": "Metric Card",
+     "variant": "Variation=Flat",
+     "layer": "(variant)",
+     "field": "sw",
+     "token": "border-width",
+     "kind": "unbound",
+     "figma": "1",
+     "msg": "Raw 1px; bind {border-width.1}."
+    },
+    {
+     "component": "metric-card",
+     "group": "icon-box",
+     "set": "Metric Card",
+     "variant": "Variation=Icon",
+     "layer": ">Frame>Frame",
+     "field": "pt",
+     "token": "padding",
+     "kind": "unbound",
+     "figma": "16",
+     "msg": "Raw 16px; bind {padding.p-4}."
+    },
+    {
+     "component": "metric-card",
+     "group": "icon-box",
+     "set": "Metric Card",
+     "variant": "Variation=Icon",
+     "layer": ">Frame>Frame>Icon",
+     "field": "h",
+     "token": "icon-size",
+     "kind": "unbound",
+     "figma": "32",
+     "msg": "Raw 32px; bind {icon-size.32}."
+    },
+    {
+     "component": "metric-card",
+     "group": "indicator",
+     "set": "Indicator Type",
+     "variant": "Type=+ve, HasFill=true",
+     "layer": "(variant)",
+     "field": "pt",
+     "token": "padding-y",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {padding.p-1}."
+    },
+    {
+     "component": "metric-card",
+     "group": "indicator",
+     "set": "Indicator Type",
+     "variant": "Type=+ve, HasFill=true",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "unbound",
+     "figma": "8",
+     "msg": "Raw 8px; bind {padding.p-2}."
+    },
+    {
+     "component": "metric-card",
+     "group": "indicator",
+     "set": "Indicator Type",
+     "variant": "Type=+ve, HasFill=true",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {gap.1}."
+    },
+    {
+     "component": "metric-card",
+     "group": "indicator",
+     "set": "Indicator Type",
+     "variant": "Type=+ve, HasFill=true",
+     "layer": "(variant)",
+     "field": "r",
+     "token": "radius",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {radius.rounded}."
+    }
+   ]
+  },
+  {
+   "component": "stepper",
+   "title": "Stepper",
+   "page": "Stepper",
+   "description": "",
+   "sets": [
+    {
+     "name": "Stepper-State",
+     "node": "954:97",
+     "variants": 21,
+     "properties": {
+      "Model": [
+       "Blank",
+       "Icon",
+       "Numbers",
+       "FlowStax"
+      ],
+      "State": [
+       "Completed",
+       "Active",
+       "Muted"
+      ],
+      "Type": [
+       "Circled",
+       "Squared"
+      ]
+     }
+    },
+    {
+     "name": "Stepper-Text",
+     "node": "954:90",
+     "variants": 9,
+     "properties": {
+      "Heading-text": "TEXT",
+      "Supporting-text": "TEXT",
+      "Secondary Text": "BOOLEAN",
+      "State": [
+       "Muted",
+       "Active",
+       "Completed",
+       "State4",
+       "State5",
+       "State6"
+      ],
+      "Size": [
+       "sm",
+       "Hug",
+       "md"
+      ]
+     }
+    },
+    {
+     "name": "Initial Node",
+     "node": "1101:3453",
+     "variants": 2,
+     "properties": {
+      "Stepper Text": "BOOLEAN",
+      "State": [
+       "Active",
+       "Completed"
+      ]
+     }
+    }
+   ],
+   "audit": [
+    {
+     "component": "stepper",
+     "group": "indicator",
+     "set": "Stepper-State",
+     "variant": "Model=Numbers, State=Active, Type=Circled",
+     "layer": ">Circle",
+     "field": "r",
+     "token": "radius",
+     "kind": "off-scale",
+     "figma": "10",
+     "msg": "Raw 10px is not on the radius scale."
+    },
+    {
+     "component": "stepper",
+     "group": "indicator-squared",
+     "set": "Stepper-State",
+     "variant": "Model=Numbers, State=Active, Type=Squared",
+     "layer": ">Circle",
+     "field": "r",
+     "token": "radius",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {radius.rounded}."
+    },
+    {
+     "component": "stepper",
+     "group": "label",
+     "set": "Stepper-Text",
+     "variant": "State=Active, Size=Hug",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "unbound",
+     "figma": "4",
+     "msg": "Raw 4px; bind {padding.p-1}."
+    },
+    {
+     "component": "stepper",
+     "group": "label",
+     "set": "Stepper-Text",
+     "variant": "State=Active, Size=Hug",
+     "layer": "(variant)",
+     "field": "gap",
+     "token": "gap",
+     "kind": "unbound",
+     "figma": "8",
+     "msg": "Raw 8px; bind {gap.2}."
+    },
+    {
+     "component": "stepper",
+     "group": "step",
+     "set": "Initial Node",
+     "variant": "State=Active",
+     "layer": "(variant)",
+     "field": "pr",
+     "token": "padding-x",
+     "kind": "unbound",
+     "figma": "8",
+     "msg": "Raw 8px; bind {padding.p-2}."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "button-group": {
+    "$description": "Button Group — Joined buttons. Inner corners are square; the outer corners use this radius. GENERATED from Figma Grow - DS page \"Button Group\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "base": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Button Group",
+            "node": "4055:4271",
+            "variant": "Size=40",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": 4
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "avatar": {
+    "$description": "Avatar — User image or initials. Type \"Image Rounded\" uses radius-rounded instead of a circle. GENERATED from Figma Grow - DS page \"Avatars\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "size-xxs": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image, Size=xxs",
+            "layer": ">Image",
+            "field": "height",
+            "figma": 16
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.full}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image, Size=xxs",
+            "layer": ">Image",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-full"
+          }
+        }
+      }
+    },
+    "size-xs": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image, Size=xs",
+            "layer": ">Image",
+            "field": "height",
+            "figma": 24
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.full}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image, Size=xs",
+            "layer": ">Image",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-full"
+          }
+        }
+      }
+    },
+    "size-sm": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image, Size=sm",
+            "layer": ">Image",
+            "field": "height",
+            "figma": 32
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.full}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image, Size=sm",
+            "layer": ">Image",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-full"
+          }
+        }
+      }
+    },
+    "size-md": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 40,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image, Size=md",
+            "layer": ">Image",
+            "field": "height",
+            "figma": 40
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.full}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image, Size=md",
+            "layer": ">Image",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-full"
+          }
+        }
+      }
+    },
+    "size-lg": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 48,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image, Size=lg",
+            "layer": ">Image",
+            "field": "height",
+            "figma": 48
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.full}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image, Size=lg",
+            "layer": ">Image",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-full"
+          }
+        }
+      }
+    },
+    "size-xl": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 56,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image, Size=xl",
+            "layer": ">Image",
+            "field": "height",
+            "figma": 56
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.full}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image, Size=xl",
+            "layer": ">Image",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-full"
+          }
+        }
+      }
+    },
+    "size-2xl": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 64,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image, Size=2xl",
+            "layer": ">Image",
+            "field": "height",
+            "figma": 64
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.full}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image, Size=2xl",
+            "layer": ">Image",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-full"
+          }
+        }
+      }
+    },
+    "rounded-xxs": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image Rounded, Size=xxs",
+            "layer": ">Image",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded"
+          }
+        }
+      }
+    },
+    "rounded-xs": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image Rounded, Size=xs",
+            "layer": ">Image",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      }
+    },
+    "rounded-sm": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image Rounded, Size=sm",
+            "layer": ">Image",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-lg"
+          }
+        }
+      }
+    },
+    "rounded-md": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image Rounded, Size=md",
+            "layer": ">Image",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-lg"
+          }
+        }
+      }
+    },
+    "rounded-lg": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.xl}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image Rounded, Size=lg",
+            "layer": ">Image",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-xl"
+          }
+        }
+      }
+    },
+    "rounded-xl": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.xl}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image Rounded, Size=xl",
+            "layer": ">Image",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-xl"
+          }
+        }
+      }
+    },
+    "rounded-2xl": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.2xl}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar",
+            "node": "701:3733",
+            "variant": "Type=Image Rounded, Size=2xl",
+            "layer": ">Image",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-2xl"
+          }
+        }
+      }
+    },
+    "group-spaced": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.0-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar Group",
+            "node": "141:903",
+            "variant": "State=Spaced",
+            "layer": ">Avatar Group",
+            "field": "itemSpacing",
+            "figma": 2
+          }
+        }
+      }
+    },
+    "group-stacked": {
+      "overlap": {
+        "$type": "dimension",
+        "$value": {
+          "value": -8,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Avatar Group",
+            "node": "141:903",
+            "variant": "State=Stacked",
+            "layer": ">Avatar Group",
+            "field": "itemSpacing",
+            "figma": -8
+          }
+        }
+      }
+    }
+  }
+}

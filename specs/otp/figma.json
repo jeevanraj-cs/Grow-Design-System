@@ -1,0 +1,32 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "otp",
+  "title": "OTP Input",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Input Fields"
+  },
+  "sets": [
+    {
+      "name": "OTP Size",
+      "node": "3705:7929",
+      "variants": 4,
+      "properties": {
+        "Title Label": "TEXT",
+        "Description": "TEXT",
+        "Size": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "base": {
+      "gap": "{gap.2}",
+      "section-gap": "{gap.6}"
+    }
+  }
+}

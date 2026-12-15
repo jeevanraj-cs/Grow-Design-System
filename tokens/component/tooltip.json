@@ -1,0 +1,111 @@
+{
+  "tooltip": {
+    "$description": "Tooltip GENERATED from Figma Grow - DS page \"Tooltip\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "base": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Tooltip",
+            "node": "1543:16260",
+            "variant": "Position=Top, Alignment=Center",
+            "layer": ">Tootlip",
+            "field": "paddingTop",
+            "figma": "gap/gap-3"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Tooltip",
+            "node": "1543:16260",
+            "variant": "Position=Top, Alignment=Center",
+            "layer": ">Tootlip",
+            "field": "paddingRight",
+            "figma": "gap/gap-4"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Tooltip",
+            "node": "1543:16260",
+            "variant": "Position=Top, Alignment=Center",
+            "layer": ">Tootlip",
+            "field": "itemSpacing",
+            "figma": "gap/gap-4"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Tooltip",
+            "node": "1543:16260",
+            "variant": "Position=Top, Alignment=Center",
+            "layer": ">Tootlip",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded"
+          }
+        }
+      },
+      "max-width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 320,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Tooltip",
+            "node": "1543:16260",
+            "variant": "Position=Top, Alignment=Center",
+            "layer": "(variant)",
+            "field": "width",
+            "figma": 320
+          }
+        }
+      },
+      "caret-offset": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Tooltip",
+            "node": "1543:16260",
+            "variant": "Position=Top, Alignment=Center",
+            "layer": ">Frame>Tooltip Caret",
+            "field": "paddingRight",
+            "figma": 16
+          }
+        }
+      },
+      "actions-gap": {
+        "$type": "dimension",
+        "$value": "{gap.3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Tooltip",
+            "node": "1543:16260",
+            "variant": "Position=Top, Alignment=Center",
+            "layer": ">Tootlip>Frame#2",
+            "field": "itemSpacing",
+            "figma": 12
+          }
+        }
+      }
+    }
+  }
+}

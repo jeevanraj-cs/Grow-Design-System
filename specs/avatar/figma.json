@@ -1,0 +1,132 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "avatar",
+  "title": "Avatar",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Avatars"
+  },
+  "sets": [
+    {
+      "name": "Avatar",
+      "node": "701:3733",
+      "variants": 21,
+      "properties": {
+        "Text": "TEXT",
+        "Type": [
+          "Fallback",
+          "Image",
+          "Image Rounded"
+        ],
+        "Size": [
+          "xxs",
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl"
+        ]
+      }
+    },
+    {
+      "name": "Avatar Group",
+      "node": "141:903",
+      "variants": 2,
+      "properties": {
+        "Show Overflow Value": "BOOLEAN",
+        "Avatar 1": "BOOLEAN",
+        "Avatar 2": "BOOLEAN",
+        "Avatar 3": "BOOLEAN",
+        "Avatar 4": "BOOLEAN",
+        "Avatar 5": "BOOLEAN",
+        "Avatar Group": "SLOT",
+        "State": [
+          "Stacked",
+          "Spaced"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "size-xxs": {
+      "size": {
+        "value": 16,
+        "unit": "px"
+      },
+      "radius": "{radius.full}"
+    },
+    "size-xs": {
+      "size": {
+        "value": 24,
+        "unit": "px"
+      },
+      "radius": "{radius.full}"
+    },
+    "size-sm": {
+      "size": {
+        "value": 32,
+        "unit": "px"
+      },
+      "radius": "{radius.full}"
+    },
+    "size-md": {
+      "size": {
+        "value": 40,
+        "unit": "px"
+      },
+      "radius": "{radius.full}"
+    },
+    "size-lg": {
+      "size": {
+        "value": 48,
+        "unit": "px"
+      },
+      "radius": "{radius.full}"
+    },
+    "size-xl": {
+      "size": {
+        "value": 56,
+        "unit": "px"
+      },
+      "radius": "{radius.full}"
+    },
+    "size-2xl": {
+      "size": {
+        "value": 64,
+        "unit": "px"
+      },
+      "radius": "{radius.full}"
+    },
+    "rounded-xxs": {
+      "radius": "{radius.rounded}"
+    },
+    "rounded-xs": {
+      "radius": "{radius.md}"
+    },
+    "rounded-sm": {
+      "radius": "{radius.lg}"
+    },
+    "rounded-md": {
+      "radius": "{radius.lg}"
+    },
+    "rounded-lg": {
+      "radius": "{radius.xl}"
+    },
+    "rounded-xl": {
+      "radius": "{radius.xl}"
+    },
+    "rounded-2xl": {
+      "radius": "{radius.2xl}"
+    },
+    "group-spaced": {
+      "gap": "{gap.0-5}"
+    },
+    "group-stacked": {
+      "overlap": {
+        "value": -8,
+        "unit": "px"
+      }
+    }
+  }
+}

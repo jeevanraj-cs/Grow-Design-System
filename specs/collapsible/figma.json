@@ -1,0 +1,35 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "collapsible",
+  "title": "Collapsible",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Collapsible"
+  },
+  "sets": [
+    {
+      "name": "Collapsible",
+      "node": "701:1177",
+      "variants": 2,
+      "properties": {
+        "Title": "TEXT",
+        "Collapsible 01": "BOOLEAN",
+        "Collapsible 02": "BOOLEAN",
+        "Collapsible 03": "BOOLEAN",
+        "Collapsible 04": "BOOLEAN",
+        "Collapsible 05": "BOOLEAN",
+        "Open": [
+          "True",
+          "False"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "base": {
+      "gap": "{gap.2}",
+      "trigger-padding-x": "{padding.p-4}",
+      "trigger-gap": "{gap.4}"
+    }
+  }
+}

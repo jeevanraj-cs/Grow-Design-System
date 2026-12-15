@@ -1,0 +1,86 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "count-badge",
+  "title": "Count Badge",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Badges"
+  },
+  "sets": [
+    {
+      "name": "Count Badge / S",
+      "node": "4150:2261",
+      "variants": 2,
+      "properties": {
+        "Count": "TEXT",
+        "Shape": [
+          "Standard",
+          "Fully Rounded"
+        ]
+      }
+    },
+    {
+      "name": "Count Badge / M",
+      "node": "4150:2340",
+      "variants": 2,
+      "properties": {
+        "Count": "TEXT",
+        "Shape": [
+          "Standard",
+          "Fully Rounded"
+        ]
+      }
+    },
+    {
+      "name": "Count Badge / L",
+      "node": "4150:2419",
+      "variants": 2,
+      "properties": {
+        "Count": "TEXT",
+        "Shape": [
+          "Standard",
+          "Fully Rounded"
+        ]
+      }
+    },
+    {
+      "name": "Count Badge / XL",
+      "node": "4150:2529",
+      "variants": 2,
+      "properties": {
+        "Count": "TEXT",
+        "Shape": [
+          "Standard",
+          "Fully Rounded"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "size-s": {
+      "padding-x": {
+        "value": 4.5,
+        "unit": "px"
+      },
+      "radius": "{radius.rounded}"
+    },
+    "size-m": {
+      "padding-x": "{padding.p-1}",
+      "radius": "{radius.rounded}"
+    },
+    "size-l": {
+      "padding-x": {
+        "value": 5.5,
+        "unit": "px"
+      },
+      "radius": "{radius.md}"
+    },
+    "size-xl": {
+      "padding-x": {
+        "value": 7,
+        "unit": "px"
+      },
+      "radius": "{radius.md}"
+    }
+  }
+}

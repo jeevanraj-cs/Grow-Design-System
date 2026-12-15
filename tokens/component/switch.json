@@ -1,0 +1,145 @@
+{
+  "switch": {
+    "$description": "Switch GENERATED from Figma Grow - DS page \"Form Control\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "size-20": {
+      "height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Items",
+            "node": "188:391",
+            "variant": "Type=Switch, Size=20, State=Default",
+            "layer": "(variant)",
+            "field": "height",
+            "figma": 20
+          }
+        }
+      },
+      "width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Items",
+            "node": "188:391",
+            "variant": "Type=Switch, Size=20, State=Default",
+            "layer": "(variant)",
+            "field": "width",
+            "figma": 32
+          }
+        }
+      },
+      "thumb-size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 15.36,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Items",
+            "node": "188:391",
+            "variant": "Type=Switch, Size=20, State=Default",
+            "layer": ">Container>Knob",
+            "field": "height",
+            "figma": 15.36
+          }
+        }
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.5,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Items",
+            "node": "188:391",
+            "variant": "Type=Switch, Size=20, State=Default",
+            "layer": ">Container>Background",
+            "field": "strokeWeight",
+            "figma": "1.5"
+          }
+        }
+      }
+    },
+    "size-24": {
+      "height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Items",
+            "node": "188:391",
+            "variant": "Type=Switch, Size=24, State=Default",
+            "layer": "(variant)",
+            "field": "height",
+            "figma": 24
+          }
+        }
+      },
+      "width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 40,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Items",
+            "node": "188:391",
+            "variant": "Type=Switch, Size=24, State=Default",
+            "layer": "(variant)",
+            "field": "width",
+            "figma": 40
+          }
+        }
+      },
+      "thumb-size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20.51,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Items",
+            "node": "188:391",
+            "variant": "Type=Switch, Size=24, State=Default",
+            "layer": ">Container>Knob",
+            "field": "height",
+            "figma": 20.51
+          }
+        }
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.5,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Items",
+            "node": "188:391",
+            "variant": "Type=Switch, Size=24, State=Default",
+            "layer": ">Container>Background",
+            "field": "strokeWeight",
+            "figma": "1.5"
+          }
+        }
+      }
+    }
+  }
+}

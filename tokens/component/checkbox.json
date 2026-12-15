@@ -1,0 +1,105 @@
+{
+  "checkbox": {
+    "$description": "Checkbox GENERATED from Figma Grow - DS page \"Form Control\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "size-20": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Items",
+            "node": "188:391",
+            "variant": "Type=Checkbox, Size=20, State=Default",
+            "layer": "(variant)",
+            "field": "height",
+            "figma": 20
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Items",
+            "node": "188:391",
+            "variant": "Type=Checkbox, Size=20, State=Default",
+            "layer": ">Outer Rectangle",
+            "field": "cornerRadius",
+            "figma": 4
+          }
+        }
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.5,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Items",
+            "node": "188:391",
+            "variant": "Type=Checkbox, Size=20, State=Default",
+            "layer": ">Outer Rectangle",
+            "field": "strokeWeight",
+            "figma": "1.5"
+          }
+        }
+      }
+    },
+    "size-24": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Items",
+            "node": "188:391",
+            "variant": "Type=Checkbox, Size=24, State=Default",
+            "layer": "(variant)",
+            "field": "height",
+            "figma": 24
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Items",
+            "node": "188:391",
+            "variant": "Type=Checkbox, Size=24, State=Default",
+            "layer": ">Outer Rectangle",
+            "field": "cornerRadius",
+            "figma": 4
+          }
+        }
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1.5,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Form Control - Items",
+            "node": "188:391",
+            "variant": "Type=Checkbox, Size=24, State=Default",
+            "layer": ">Outer Rectangle",
+            "field": "strokeWeight",
+            "figma": "1.5"
+          }
+        }
+      }
+    }
+  }
+}

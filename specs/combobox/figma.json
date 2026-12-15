@@ -1,0 +1,70 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "combobox",
+  "title": "Combobox",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Combobox"
+  },
+  "sets": [
+    {
+      "name": "Combobox Items",
+      "node": "424:1987",
+      "variants": 12,
+      "properties": {
+        "Text": "TEXT",
+        "Show Checkbox": "BOOLEAN",
+        "Option Icon": "INSTANCE_SWAP",
+        "Has Left Icon": "BOOLEAN",
+        "Has Secondary Text": "BOOLEAN",
+        "Has Badge": "BOOLEAN",
+        "Boolean": "BOOLEAN",
+        "Has Image": "BOOLEAN",
+        "Supporting Text": "TEXT",
+        "Combobox - Content": "SLOT",
+        "State": [
+          "Stroked",
+          "Plain"
+        ],
+        "Type": [
+          "Active",
+          "Disabled",
+          "Hover",
+          "Error",
+          "Pressed",
+          "Selected"
+        ]
+      }
+    },
+    {
+      "name": "Combobox Template",
+      "node": "424:1964",
+      "variants": 2,
+      "properties": {
+        "Show Title": "BOOLEAN",
+        "Title": "TEXT",
+        "Has Search Bar": "BOOLEAN",
+        "Combobox - List": "SLOT",
+        "Combobox - List2": "SLOT",
+        "Property 1": [
+          "v1",
+          "v2"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "item": {
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-4}",
+      "gap": "{gap.3}",
+      "radius": "{radius.rounded}"
+    },
+    "panel": {
+      "padding": "{padding.p-3}",
+      "gap": "{gap.3}",
+      "radius": "{radius.lg}",
+      "border-width": "{border-width.1}"
+    }
+  }
+}

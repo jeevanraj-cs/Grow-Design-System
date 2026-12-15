@@ -1,0 +1,65 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "file-upload",
+  "title": "File Upload",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "File Upload"
+  },
+  "sets": [
+    {
+      "name": "File upload / Prompt",
+      "node": "194:1757",
+      "variants": 3,
+      "properties": {
+        "Description": "TEXT",
+        "Show Description": "BOOLEAN",
+        "Title": "TEXT",
+        "Leading Icon": "INSTANCE_SWAP",
+        "Show Leading Icon": "BOOLEAN",
+        "State": [
+          "Hover",
+          "Rest",
+          "Rest - Dotted"
+        ]
+      }
+    },
+    {
+      "name": "File upload / Upload State",
+      "node": "194:1768",
+      "variants": 3,
+      "properties": {
+        "Show Leading Icon": "BOOLEAN",
+        "Leading Icon": "INSTANCE_SWAP",
+        "State": [
+          "Error",
+          "Uploaded"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "dropzone": {
+      "padding": "{padding.p-4}",
+      "gap": "{gap.3}",
+      "radius": "{radius.md}",
+      "border-width": "{border-width.1}",
+      "width": {
+        "value": 388,
+        "unit": "px"
+      },
+      "icon-size": "{icon-size.40}",
+      "text-gap": "{gap.1}"
+    },
+    "file": {
+      "gap": "{gap.3}",
+      "icon-box": {
+        "value": 32,
+        "unit": "px"
+      },
+      "icon-box-padding": "{padding.p-1}",
+      "icon-box-radius": "{radius.3xl}",
+      "list-gap": "{gap.6}"
+    }
+  }
+}

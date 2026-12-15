@@ -1,0 +1,30 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "separator",
+  "title": "Separator",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Separator"
+  },
+  "sets": [
+    {
+      "name": "Separator",
+      "node": "668:4219",
+      "variants": 2,
+      "properties": {
+        "Vert. / Horz.": [
+          "True",
+          "False"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "vertical": {
+      "length": {
+        "value": 24,
+        "unit": "px"
+      }
+    }
+  }
+}

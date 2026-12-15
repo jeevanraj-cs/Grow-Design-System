@@ -1,0 +1,52 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "tooltip",
+  "title": "Tooltip",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Tooltip"
+  },
+  "sets": [
+    {
+      "name": "Tooltip",
+      "node": "1543:16260",
+      "variants": 12,
+      "properties": {
+        "Content Title": "TEXT",
+        "Content Desc": "TEXT",
+        "Buttons": "BOOLEAN",
+        "Link": "BOOLEAN",
+        "Show Close": "BOOLEAN",
+        "Has Actions": "BOOLEAN",
+        "Position": [
+          "Top",
+          "Bottom",
+          "Right",
+          "Left"
+        ],
+        "Alignment": [
+          "Center",
+          "Start",
+          "End"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "base": {
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-4}",
+      "gap": "{gap.4}",
+      "radius": "{radius.rounded}",
+      "max-width": {
+        "value": 320,
+        "unit": "px"
+      },
+      "caret-offset": {
+        "value": 16,
+        "unit": "px"
+      },
+      "actions-gap": "{gap.3}"
+    }
+  }
+}

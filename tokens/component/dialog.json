@@ -1,0 +1,198 @@
+{
+  "dialog": {
+    "$description": "Modal / Dialog GENERATED from Figma Grow - DS page \"Modal / Dialog\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "base": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.xl}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Modal Component",
+            "node": "1168:5595",
+            "variant": "Modal Component",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": 12
+          }
+        }
+      },
+      "width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 674,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Modal Component",
+            "node": "1168:5595",
+            "variant": "Modal Component",
+            "layer": ">1. Header - Dialog",
+            "field": "width",
+            "figma": 674
+          }
+        }
+      }
+    },
+    "header": {
+      "padding-top": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Modal Component",
+            "node": "1168:5595",
+            "variant": "Modal Component",
+            "layer": ">1. Header - Dialog",
+            "field": "paddingTop",
+            "figma": 16
+          }
+        }
+      },
+      "padding-right": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Modal Component",
+            "node": "1168:5595",
+            "variant": "Modal Component",
+            "layer": ">1. Header - Dialog",
+            "field": "paddingRight",
+            "figma": 16
+          }
+        }
+      },
+      "padding-bottom": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Modal Component",
+            "node": "1168:5595",
+            "variant": "Modal Component",
+            "layer": ">1. Header - Dialog",
+            "field": "paddingBottom",
+            "figma": 16
+          }
+        }
+      },
+      "padding-left": {
+        "$type": "dimension",
+        "$value": "{padding.p-6}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Modal Component",
+            "node": "1168:5595",
+            "variant": "Modal Component",
+            "layer": ">1. Header - Dialog",
+            "field": "paddingLeft",
+            "figma": 24
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.8}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Modal Component",
+            "node": "1168:5595",
+            "variant": "Modal Component",
+            "layer": ">1. Header - Dialog",
+            "field": "itemSpacing",
+            "figma": 32
+          }
+        }
+      }
+    },
+    "body": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-10}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Modal Component",
+            "node": "1168:5595",
+            "variant": "Modal Component",
+            "layer": ">Context Container",
+            "field": "paddingTop",
+            "figma": 40
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-8}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Modal Component",
+            "node": "1168:5595",
+            "variant": "Modal Component",
+            "layer": ">Context Container",
+            "field": "paddingRight",
+            "figma": 32
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.8}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Modal Component",
+            "node": "1168:5595",
+            "variant": "Modal Component",
+            "layer": ">Context Container",
+            "field": "itemSpacing",
+            "figma": 32
+          }
+        }
+      }
+    },
+    "footer": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Modal Component",
+            "node": "1168:5595",
+            "variant": "Modal Component",
+            "layer": ">3. Footer - Dialog",
+            "field": "paddingTop",
+            "figma": 16
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-6}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Modal Component",
+            "node": "1168:5595",
+            "variant": "Modal Component",
+            "layer": ">3. Footer - Dialog",
+            "field": "paddingRight",
+            "figma": 24
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Modal Component",
+            "node": "1168:5595",
+            "variant": "Modal Component",
+            "layer": ">3. Footer - Dialog",
+            "field": "itemSpacing",
+            "figma": 12
+          }
+        }
+      }
+    }
+  }
+}

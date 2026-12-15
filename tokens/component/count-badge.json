@@ -1,0 +1,134 @@
+{
+  "count-badge": {
+    "$description": "Count Badge — Numeric counter used in tabs and menus. GENERATED from Figma Grow - DS page \"Badges\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "size-s": {
+      "padding-x": {
+        "$type": "dimension",
+        "$value": {
+          "value": 4.5,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Count Badge / S",
+            "node": "4150:2261",
+            "variant": "Shape=Standard",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "4.5"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Count Badge / S",
+            "node": "4150:2261",
+            "variant": "Shape=Standard",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": 4
+          }
+        }
+      }
+    },
+    "size-m": {
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Count Badge / M",
+            "node": "4150:2340",
+            "variant": "Shape=Standard",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "gap/gap-1"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Count Badge / M",
+            "node": "4150:2340",
+            "variant": "Shape=Standard",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": 4
+          }
+        }
+      }
+    },
+    "size-l": {
+      "padding-x": {
+        "$type": "dimension",
+        "$value": {
+          "value": 5.5,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Count Badge / L",
+            "node": "4150:2419",
+            "variant": "Shape=Standard",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "5.5"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Count Badge / L",
+            "node": "4150:2419",
+            "variant": "Shape=Standard",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": 6
+          }
+        }
+      }
+    },
+    "size-xl": {
+      "padding-x": {
+        "$type": "dimension",
+        "$value": {
+          "value": 7,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Count Badge / XL",
+            "node": "4150:2529",
+            "variant": "Shape=Standard",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "7"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Count Badge / XL",
+            "node": "4150:2529",
+            "variant": "Shape=Standard",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": 6
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,599 @@
+{
+  "tabs": {
+    "$description": "Tabs GENERATED from Figma Grow - DS page \"Tabs\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "filled-s": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-0-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=S",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-0,5"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=S",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "padding/p-2"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=S",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=S",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.14}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=S",
+            "layer": ">Frame>Icon",
+            "field": "width",
+            "figma": "icon-size/14px"
+          }
+        }
+      }
+    },
+    "filled-m": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=M",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-1"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=M",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "padding/p-2"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=M",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=M",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.16}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=M",
+            "layer": ">Frame>Icon",
+            "field": "width",
+            "figma": "icon-size/16px"
+          }
+        }
+      }
+    },
+    "filled-l": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=L",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-1"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=L",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "padding/p-3"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=L",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=L",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.16}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=L",
+            "layer": ">Frame>Icon",
+            "field": "width",
+            "figma": 16
+          }
+        }
+      }
+    },
+    "filled-xl": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=XL",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-1"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=XL",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "padding/p-3"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=XL",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=XL",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.20}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Cornered, Size=XL",
+            "layer": ">Frame>Icon",
+            "field": "width",
+            "figma": "icon-size/20px"
+          }
+        }
+      }
+    },
+    "filled-rounded": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.full}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Filled Tab: Size, Shape",
+            "node": "3717:3119",
+            "variant": "Tab.Type=Rounded, Size=M",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-full"
+          }
+        }
+      }
+    },
+    "stroked-s": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=S",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-2"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=S",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "padding/p-2"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=S",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.14}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=S",
+            "layer": ">Frame>Icon",
+            "field": "width",
+            "figma": "icon-size/14px"
+          }
+        }
+      }
+    },
+    "stroked-m": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-2-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=M",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-2,5"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=M",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "padding/p-2"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=M",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.16}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=M",
+            "layer": ">Frame>Icon",
+            "field": "width",
+            "figma": "icon-size/16px"
+          }
+        }
+      }
+    },
+    "stroked-l": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-2-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=L",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-2,5"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=L",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "padding/p-3"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=L",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.16}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=L",
+            "layer": ">Frame>Icon",
+            "field": "width",
+            "figma": 16
+          }
+        }
+      }
+    },
+    "stroked-xl": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-2-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=XL",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-2,5"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=XL",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "padding/p-3"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=XL",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.20}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stroked Tab: Size",
+            "node": "3782:2984",
+            "variant": "Size=XL",
+            "layer": ">Frame>Icon",
+            "field": "width",
+            "figma": "icon-size/20px"
+          }
+        }
+      }
+    },
+    "list": {
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-1-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Tab Molecule",
+            "node": "3782:3219",
+            "variant": "State=Toned Rect",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": 6
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.1-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Tab Molecule",
+            "node": "3782:3219",
+            "variant": "State=Toned Rect",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 6
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Tab Molecule",
+            "node": "3782:3219",
+            "variant": "State=Toned Rect",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-lg"
+          }
+        }
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": "{border-width.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Tab Molecule",
+            "node": "3782:3219",
+            "variant": "State=Toned Rect",
+            "layer": "(variant)",
+            "field": "strokeWeight",
+            "figma": 1
+          }
+        }
+      }
+    }
+  }
+}

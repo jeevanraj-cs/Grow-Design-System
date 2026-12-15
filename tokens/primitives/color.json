@@ -377,111 +377,166 @@
       "cool": {
         "50": {
           "$type": "color",
-          "$value": "#edf2f7",
+          "$value": "#f4f7fb",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.cool.50"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-cool-hover/50"
+              "variable": "neutrals-hover/neutral-cool-hover/50",
+              "value": "#edf2f7"
             }
           }
         },
         "100": {
           "$type": "color",
-          "$value": "#e7edf4",
+          "$value": "#e9eef4",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.cool.100"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-cool-hover/100"
+              "variable": "neutrals-hover/neutral-cool-hover/100",
+              "value": "#e7edf4"
             }
           }
         },
         "200": {
           "$type": "color",
-          "$value": "#cfd8e4",
+          "$value": "#d6dee8",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.cool.200"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-cool-hover/200"
+              "variable": "neutrals-hover/neutral-cool-hover/200",
+              "value": "#cfd8e4"
             }
           }
         },
         "300": {
           "$type": "color",
-          "$value": "#b9c5d5",
+          "$value": "#afbccc",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.cool.300"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-cool-hover/300"
+              "variable": "neutrals-hover/neutral-cool-hover/300",
+              "value": "#b9c5d5"
             }
           }
         },
         "400": {
           "$type": "color",
-          "$value": "#8091a8",
+          "$value": "#7c8ba1",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.cool.400"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-cool-hover/400"
+              "variable": "neutrals-hover/neutral-cool-hover/400",
+              "value": "#8091a8"
             }
           }
         },
         "500": {
           "$type": "color",
-          "$value": "#5b6a7f",
+          "$value": "#55647a",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.cool.500"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-cool-hover/500"
+              "variable": "neutrals-hover/neutral-cool-hover/500",
+              "value": "#5b6a7f"
             }
           }
         },
         "600": {
           "$type": "color",
-          "$value": "#4f5d71",
+          "$value": "#3d4b5f",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.cool.600"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-cool-hover/600"
+              "variable": "neutrals-hover/neutral-cool-hover/600",
+              "value": "#4f5d71"
             }
           }
         },
         "700": {
           "$type": "color",
-          "$value": "#425064",
+          "$value": "#3d4b5f",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.cool.700"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-cool-hover/700"
+              "variable": "neutrals-hover/neutral-cool-hover/700",
+              "value": "#425064"
             }
           }
         },
         "800": {
           "$type": "color",
-          "$value": "#2b3648",
+          "$value": "#283548",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.cool.800"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-cool-hover/800"
+              "variable": "neutrals-hover/neutral-cool-hover/800",
+              "value": "#2b3648"
             }
           }
         },
         "900": {
           "$type": "color",
-          "$value": "#232b3e",
+          "$value": "#162032",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.cool.900"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-cool-hover/900"
+              "variable": "neutrals-hover/neutral-cool-hover/900",
+              "value": "#232b3e"
             }
           }
         },
         "950": {
           "$type": "color",
-          "$value": "#161a2b",
+          "$value": "#070e20",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.cool.950"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-cool-hover/950"
+              "variable": "neutrals-hover/neutral-cool-hover/950",
+              "value": "#161a2b"
             }
           }
         }
@@ -489,51 +544,76 @@
       "grey": {
         "50": {
           "$type": "color",
-          "$value": "#eeeeee",
+          "$value": "#f7f7f7",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.grey.50"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-grey-hover/50"
+              "variable": "neutrals-hover/neutral-grey-hover/50",
+              "value": "#eeeeee"
             }
           }
         },
         "100": {
           "$type": "color",
-          "$value": "#e9e9e9",
+          "$value": "#ededed",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.grey.100"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-grey-hover/100"
+              "variable": "neutrals-hover/neutral-grey-hover/100",
+              "value": "#e9e9e9"
             }
           }
         },
         "200": {
           "$type": "color",
-          "$value": "#d6d6d6",
+          "$value": "#dcdcdc",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.grey.200"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-grey-hover/200"
+              "variable": "neutrals-hover/neutral-grey-hover/200",
+              "value": "#d6d6d6"
             }
           }
         },
         "300": {
           "$type": "color",
-          "$value": "#c5c5c5",
+          "$value": "#bbbbbb",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.grey.300"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-grey-hover/300"
+              "variable": "neutrals-hover/neutral-grey-hover/300",
+              "value": "#c5c5c5"
             }
           }
         },
         "400": {
           "$type": "color",
-          "$value": "#929292",
+          "$value": "#8b8b8b",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.grey.400"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-grey-hover/400"
+              "variable": "neutrals-hover/neutral-grey-hover/400",
+              "value": "#929292"
             }
           }
         },
@@ -541,59 +621,89 @@
           "$type": "color",
           "$value": "#626262",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.grey.500"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-grey-hover/500"
+              "variable": "neutrals-hover/neutral-grey-hover/500",
+              "value": "#626262"
             }
           }
         },
         "600": {
           "$type": "color",
-          "$value": "#636363",
+          "$value": "#494949",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.grey.600"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-grey-hover/600"
+              "variable": "neutrals-hover/neutral-grey-hover/600",
+              "value": "#636363"
             }
           }
         },
         "700": {
           "$type": "color",
-          "$value": "#4f4f4f",
+          "$value": "#494949",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.grey.700"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-grey-hover/700"
+              "variable": "neutrals-hover/neutral-grey-hover/700",
+              "value": "#4f4f4f"
             }
           }
         },
         "800": {
           "$type": "color",
-          "$value": "#343434",
+          "$value": "#333333",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.grey.800"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-grey-hover/800"
+              "variable": "neutrals-hover/neutral-grey-hover/800",
+              "value": "#343434"
             }
           }
         },
         "900": {
           "$type": "color",
-          "$value": "#2a2a2a",
+          "$value": "#1e1e1e",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.grey.900"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-grey-hover/900"
+              "variable": "neutrals-hover/neutral-grey-hover/900",
+              "value": "#2a2a2a"
             }
           }
         },
         "950": {
           "$type": "color",
-          "$value": "#1d1d1d",
+          "$value": "#101010",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.grey.950"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-grey-hover/950"
+              "variable": "neutrals-hover/neutral-grey-hover/950",
+              "value": "#1d1d1d"
             }
           }
         }
@@ -601,111 +711,166 @@
       "warm": {
         "50": {
           "$type": "color",
-          "$value": "#eeeeed",
+          "$value": "#f7f7f6",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.warm.50"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-warm-hover/50"
+              "variable": "neutrals-hover/neutral-warm-hover/50",
+              "value": "#eeeeed"
             }
           }
         },
         "100": {
           "$type": "color",
-          "$value": "#e9e9e8",
+          "$value": "#eeedec",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.warm.100"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-warm-hover/100"
+              "variable": "neutrals-hover/neutral-warm-hover/100",
+              "value": "#e9e9e8"
             }
           }
         },
         "200": {
           "$type": "color",
-          "$value": "#d8d6d5",
+          "$value": "#dedcda",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.warm.200"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-warm-hover/200"
+              "variable": "neutrals-hover/neutral-warm-hover/200",
+              "value": "#d8d6d5"
             }
           }
         },
         "300": {
           "$type": "color",
-          "$value": "#c7c4c2",
+          "$value": "#bfbab7",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.warm.300"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-warm-hover/300"
+              "variable": "neutrals-hover/neutral-warm-hover/300",
+              "value": "#c7c4c2"
             }
           }
         },
         "400": {
           "$type": "color",
-          "$value": "#97918d",
+          "$value": "#908985",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.warm.400"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-warm-hover/400"
+              "variable": "neutrals-hover/neutral-warm-hover/400",
+              "value": "#97918d"
             }
           }
         },
         "500": {
           "$type": "color",
-          "$value": "#67605b",
+          "$value": "#67625d",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.warm.500"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-warm-hover/500"
+              "variable": "neutrals-hover/neutral-warm-hover/500",
+              "value": "#67605b"
             }
           }
         },
         "600": {
           "$type": "color",
-          "$value": "#68645f",
+          "$value": "#4d4945",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.warm.600"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-warm-hover/600"
+              "variable": "neutrals-hover/neutral-warm-hover/600",
+              "value": "#68645f"
             }
           }
         },
         "700": {
           "$type": "color",
-          "$value": "#534f4b",
+          "$value": "#4d4945",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.warm.700"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-warm-hover/700"
+              "variable": "neutrals-hover/neutral-warm-hover/700",
+              "value": "#534f4b"
             }
           }
         },
         "800": {
           "$type": "color",
-          "$value": "#373332",
+          "$value": "#363230",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.warm.800"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-warm-hover/800"
+              "variable": "neutrals-hover/neutral-warm-hover/800",
+              "value": "#373332"
             }
           }
         },
         "900": {
           "$type": "color",
-          "$value": "#2f2c2a",
+          "$value": "#221f1d",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.warm.900"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-warm-hover/900"
+              "variable": "neutrals-hover/neutral-warm-hover/900",
+              "value": "#2f2c2a"
             }
           }
         },
         "950": {
           "$type": "color",
-          "$value": "#1f1d1c",
+          "$value": "#141110",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "neutral.warm.950"
+            },
             "com.figma": {
               "collection": "neutral-colors",
-              "variable": "neutrals-hover/neutral-warm-hover/950"
+              "variable": "neutrals-hover/neutral-warm-hover/950",
+              "value": "#1f1d1c"
             }
           }
         }
@@ -1165,81 +1330,121 @@
       "amber": {
         "50": {
           "$type": "color",
-          "$value": "#fcf0db",
+          "$value": "#fef5e4",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.amber.50"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/amber/50"
+              "variable": "semantics-hover/amber/50",
+              "value": "#fcf0db"
             }
           }
         },
         "100": {
           "$type": "color",
-          "$value": "#fce9c5",
+          "$value": "#fce9c8",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.amber.100"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/amber/100"
+              "variable": "semantics-hover/amber/100",
+              "value": "#fce9c5"
             }
           }
         },
         "200": {
           "$type": "color",
-          "$value": "#f9d495",
+          "$value": "#fad79c",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.amber.200"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/amber/200"
+              "variable": "semantics-hover/amber/200",
+              "value": "#f9d495"
             }
           }
         },
         "300": {
           "$type": "color",
-          "$value": "#f6c267",
+          "$value": "#f7c46c",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.amber.300"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/amber/300"
+              "variable": "semantics-hover/amber/300",
+              "value": "#f6c267"
             }
           }
         },
         "400": {
           "$type": "color",
-          "$value": "#f4ad2f",
+          "$value": "#f5b03b",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.amber.400"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/amber/400"
+              "variable": "semantics-hover/amber/400",
+              "value": "#f4ad2f"
             }
           }
         },
         "500": {
           "$type": "color",
-          "$value": "#ef9c0d",
+          "$value": "#e19615",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.amber.500"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/amber/500"
+              "variable": "semantics-hover/amber/500",
+              "value": "#ef9c0d"
             }
           }
         },
         "600": {
           "$type": "color",
-          "$value": "#de920c",
+          "$value": "#b77809",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.amber.600"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/amber/600"
+              "variable": "semantics-hover/amber/600",
+              "value": "#de920c"
             }
           }
         },
         "700": {
           "$type": "color",
-          "$value": "#bc7b09",
+          "$value": "#b77809",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.amber.700"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/amber/700"
+              "variable": "semantics-hover/amber/700",
+              "value": "#bc7b09"
             }
           }
         },
@@ -1247,29 +1452,44 @@
           "$type": "color",
           "$value": "#875807",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.amber.800"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/amber/800"
+              "variable": "semantics-hover/amber/800",
+              "value": "#875807"
             }
           }
         },
         "900": {
           "$type": "color",
-          "$value": "#6c4606",
+          "$value": "#5a3a05",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.amber.900"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/amber/900"
+              "variable": "semantics-hover/amber/900",
+              "value": "#6c4606"
             }
           }
         },
         "950": {
           "$type": "color",
-          "$value": "#473004",
+          "$value": "#331f01",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.amber.950"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/amber/950"
+              "variable": "semantics-hover/amber/950",
+              "value": "#473004"
             }
           }
         }
@@ -1277,111 +1497,166 @@
       "blue": {
         "50": {
           "$type": "color",
-          "$value": "#dbe7fc",
+          "$value": "#e4eefe",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.blue.50"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/blue/50"
+              "variable": "semantics-hover/blue/50",
+              "value": "#dbe7fc"
             }
           }
         },
         "100": {
           "$type": "color",
-          "$value": "#c5d9fc",
+          "$value": "#c7dbfc",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.blue.100"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/blue/100"
+              "variable": "semantics-hover/blue/100",
+              "value": "#c5d9fc"
             }
           }
         },
         "200": {
           "$type": "color",
-          "$value": "#95baf9",
+          "$value": "#9bbffa",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.blue.200"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/blue/200"
+              "variable": "semantics-hover/blue/200",
+              "value": "#95baf9"
             }
           }
         },
         "300": {
           "$type": "color",
-          "$value": "#679df6",
+          "$value": "#6ba0f7",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.blue.300"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/blue/300"
+              "variable": "semantics-hover/blue/300",
+              "value": "#679df6"
             }
           }
         },
         "400": {
           "$type": "color",
-          "$value": "#3f7de3",
+          "$value": "#4a8af5",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.blue.400"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/blue/400"
+              "variable": "semantics-hover/blue/400",
+              "value": "#3f7de3"
             }
           }
         },
         "500": {
           "$type": "color",
-          "$value": "#2f79f3",
+          "$value": "#3577e6",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.blue.500"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/blue/500"
+              "variable": "semantics-hover/blue/500",
+              "value": "#2f79f3"
             }
           }
         },
         "600": {
           "$type": "color",
-          "$value": "#3473db",
+          "$value": "#1b5ecc",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.blue.600"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/blue/600"
+              "variable": "semantics-hover/blue/600",
+              "value": "#3473db"
             }
           }
         },
         "700": {
           "$type": "color",
-          "$value": "#105ddd",
+          "$value": "#1b5ecc",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.blue.700"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/blue/700"
+              "variable": "semantics-hover/blue/700",
+              "value": "#105ddd"
             }
           }
         },
         "800": {
           "$type": "color",
-          "$value": "#0946aa",
+          "$value": "#0b46a9",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.blue.800"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/blue/800"
+              "variable": "semantics-hover/blue/800",
+              "value": "#0946aa"
             }
           }
         },
         "900": {
           "$type": "color",
-          "$value": "#083b90",
+          "$value": "#07337d",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.blue.900"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/blue/900"
+              "variable": "semantics-hover/blue/900",
+              "value": "#083b90"
             }
           }
         },
         "950": {
           "$type": "color",
-          "$value": "#062c6c",
+          "$value": "#041e4b",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.blue.950"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/blue/950"
+              "variable": "semantics-hover/blue/950",
+              "value": "#062c6c"
             }
           }
         }
@@ -1389,111 +1664,166 @@
       "green": {
         "50": {
           "$type": "color",
-          "$value": "#e0f9e9",
+          "$value": "#e8faee",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.green.50"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/green/50"
+              "variable": "semantics-hover/green/50",
+              "value": "#e0f9e9"
             }
           }
         },
         "100": {
           "$type": "color",
-          "$value": "#cdf3db",
+          "$value": "#d0f4dd",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.green.100"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/green/100"
+              "variable": "semantics-hover/green/100",
+              "value": "#cdf3db"
             }
           }
         },
         "200": {
           "$type": "color",
-          "$value": "#a4eabe",
+          "$value": "#a9ebc2",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.green.200"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/green/200"
+              "variable": "semantics-hover/green/200",
+              "value": "#a4eabe"
             }
           }
         },
         "300": {
           "$type": "color",
-          "$value": "#7ce0a2",
+          "$value": "#81e1a5",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.green.300"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/green/300"
+              "variable": "semantics-hover/green/300",
+              "value": "#7ce0a2"
             }
           }
         },
         "400": {
           "$type": "color",
-          "$value": "#4dd580",
+          "$value": "#4bc276",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.green.400"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/green/400"
+              "variable": "semantics-hover/green/400",
+              "value": "#4dd580"
             }
           }
         },
         "500": {
           "$type": "color",
-          "$value": "#25a053",
+          "$value": "#259f52",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.green.500"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/green/500"
+              "variable": "semantics-hover/green/500",
+              "value": "#25a053"
             }
           }
         },
         "600": {
           "$type": "color",
-          "$value": "#26a354",
+          "$value": "#1f8645",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.green.600"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/green/600"
+              "variable": "semantics-hover/green/600",
+              "value": "#26a354"
             }
           }
         },
         "700": {
           "$type": "color",
-          "$value": "#218e49",
+          "$value": "#1f8645",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.green.700"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/green/700"
+              "variable": "semantics-hover/green/700",
+              "value": "#218e49"
             }
           }
         },
         "800": {
           "$type": "color",
-          "$value": "#186735",
+          "$value": "#176333",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.green.800"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/green/800"
+              "variable": "semantics-hover/green/800",
+              "value": "#186735"
             }
           }
         },
         "900": {
           "$type": "color",
-          "$value": "#135029",
+          "$value": "#0f4021",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.green.900"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/green/900"
+              "variable": "semantics-hover/green/900",
+              "value": "#135029"
             }
           }
         },
         "950": {
           "$type": "color",
-          "$value": "#0b2d16",
+          "$value": "#061d0e",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.green.950"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/green/950"
+              "variable": "semantics-hover/green/950",
+              "value": "#0b2d16"
             }
           }
         }
@@ -1501,111 +1831,166 @@
       "red": {
         "50": {
           "$type": "color",
-          "$value": "#fcdbdb",
+          "$value": "#fde4e4",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.red.50"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/red/50"
+              "variable": "semantics-hover/red/50",
+              "value": "#fcdbdb"
             }
           }
         },
         "100": {
           "$type": "color",
-          "$value": "#fac7c7",
+          "$value": "#fbc9c9",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.red.100"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/red/100"
+              "variable": "semantics-hover/red/100",
+              "value": "#fac7c7"
             }
           }
         },
         "200": {
           "$type": "color",
-          "$value": "#f59898",
+          "$value": "#f79e9e",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.red.200"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/red/200"
+              "variable": "semantics-hover/red/200",
+              "value": "#f59898"
             }
           }
         },
         "300": {
           "$type": "color",
-          "$value": "#f16c6c",
+          "$value": "#f27170",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.red.300"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/red/300"
+              "variable": "semantics-hover/red/300",
+              "value": "#f16c6c"
             }
           }
         },
         "400": {
           "$type": "color",
-          "$value": "#dd4545",
+          "$value": "#ef5151",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.red.400"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/red/400"
+              "variable": "semantics-hover/red/400",
+              "value": "#dd4545"
             }
           }
         },
         "500": {
           "$type": "color",
-          "$value": "#ec3838",
+          "$value": "#e03e3e",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.red.500"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/red/500"
+              "variable": "semantics-hover/red/500",
+              "value": "#ec3838"
             }
           }
         },
         "600": {
           "$type": "color",
-          "$value": "#d63d3d",
+          "$value": "#c62524",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.red.600"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/red/600"
+              "variable": "semantics-hover/red/600",
+              "value": "#d63d3d"
             }
           }
         },
         "700": {
           "$type": "color",
-          "$value": "#d51a1a",
+          "$value": "#c62524",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.red.700"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/red/700"
+              "variable": "semantics-hover/red/700",
+              "value": "#d51a1a"
             }
           }
         },
         "800": {
           "$type": "color",
-          "$value": "#a71010",
+          "$value": "#a51212",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.red.800"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/red/800"
+              "variable": "semantics-hover/red/800",
+              "value": "#a71010"
             }
           }
         },
         "900": {
           "$type": "color",
-          "$value": "#8d0e0e",
+          "$value": "#7c0c0c",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.red.900"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/red/900"
+              "variable": "semantics-hover/red/900",
+              "value": "#8d0e0e"
             }
           }
         },
         "950": {
           "$type": "color",
-          "$value": "#6a0b0b",
+          "$value": "#560909",
           "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "semantic.red.950"
+            },
             "com.figma": {
               "collection": "semantic-colors",
-              "variable": "semantics-hover/red/950"
+              "variable": "semantics-hover/red/950",
+              "value": "#6a0b0b"
             }
           }
         }
@@ -3064,6 +3449,1464 @@
             "com.figma": {
               "collection": "supporting-colors",
               "variable": "yellow/950"
+            }
+          }
+        }
+      }
+    },
+    "supporting-hover": {
+      "cyan": {
+        "50": {
+          "$type": "color",
+          "$value": "#defcff",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.cyan.50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#bbf7fd",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.cyan.100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#89eefb",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.cyan.200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#4bdef4",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.cyan.300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#16c4e1",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.cyan.400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#07a3c3",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.cyan.500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#0c82a1",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.cyan.600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#0c82a1",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.cyan.700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#126982",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.cyan.800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#16566c",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.cyan.900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#0f4053",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.cyan.950"
+            }
+          }
+        }
+      },
+      "emerald": {
+        "50": {
+          "$type": "color",
+          "$value": "#e1fcec",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.emerald.50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#bdf7da",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.emerald.100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#8cedc3",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.emerald.200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#55dda8",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.emerald.300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#25c68d",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.emerald.400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#0aa775",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.emerald.500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#048760",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.emerald.600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#048760",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.emerald.700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#056b4e",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.emerald.800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#065640",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.emerald.900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#043d2e",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.emerald.950"
+            }
+          }
+        }
+      },
+      "fuchsia": {
+        "50": {
+          "$type": "color",
+          "$value": "#fceeff",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.fuchsia.50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#f8dcff",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.fuchsia.100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#f3befd",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.fuchsia.200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#ec93fb",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.fuchsia.300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#e162f4",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.fuchsia.400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#cc37e1",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.fuchsia.500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#b121c1",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.fuchsia.600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#b121c1",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.fuchsia.700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#941b9f",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.fuchsia.800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#7b1a82",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.fuchsia.900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#5d0f61",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.fuchsia.950"
+            }
+          }
+        }
+      },
+      "indigo": {
+        "50": {
+          "$type": "color",
+          "$value": "#e7edff",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.indigo.50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#d3ddff",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.indigo.100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#b6c3fd",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.indigo.200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#93a0fa",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.indigo.300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#717af5",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.indigo.400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#5957eb",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.indigo.500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#493fd7",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.indigo.600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#493fd7",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.indigo.700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#3d34b6",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.indigo.800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#342f92",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.indigo.900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#272465",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.indigo.950"
+            }
+          }
+        }
+      },
+      "lime": {
+        "50": {
+          "$type": "color",
+          "$value": "#f1fdd9",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.lime.50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#e2fbb5",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.lime.100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#ccf682",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.lime.200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#b1ec4f",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.lime.300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#93d927",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.lime.400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#74b711",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.lime.500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#598f0f",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.lime.600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#598f0f",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.lime.700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#466f11",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.lime.800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#3a5a13",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.lime.900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#233116",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.lime.950"
+            }
+          }
+        }
+      },
+      "orange": {
+        "50": {
+          "$type": "color",
+          "$value": "#fff4e0",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.orange.50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#ffe2c0",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.orange.100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#fec990",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.orange.200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#fca65a",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.orange.300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#fa832c",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.orange.400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#f26611",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.orange.500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#d64c0c",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.orange.600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#d64c0c",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.orange.700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#ae3a10",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.orange.800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#8b3112",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.orange.900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#5f200c",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.orange.950"
+            }
+          }
+        }
+      },
+      "pink": {
+        "50": {
+          "$type": "color",
+          "$value": "#fdecf6",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.pink.50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#fcdbee",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.pink.100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#fabcde",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.pink.200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#f78ec5",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.pink.300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#f05ea7",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.pink.400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#e43988",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.pink.500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#cc206a",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.pink.600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#cc206a",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.pink.700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#ad1855",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.pink.800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#901848",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.pink.900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#690f33",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.pink.950"
+            }
+          }
+        }
+      },
+      "purple": {
+        "50": {
+          "$type": "color",
+          "$value": "#f6efff",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.purple.50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#eedeff",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.purple.100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#e2c3ff",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.purple.200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#ce97ff",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.purple.300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#b762ff",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.purple.400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#a232fd",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.purple.500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#8d08ea",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.purple.600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#8d08ea",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.purple.700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#780bc5",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.purple.800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#63149d",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.purple.900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#4a0c78",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.purple.950"
+            }
+          }
+        }
+      },
+      "rose": {
+        "50": {
+          "$type": "color",
+          "$value": "#ffebec",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.rose.50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#ffd9dc",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.rose.100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#feb9c1",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.rose.200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#fd8b9a",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.rose.300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#f85a72",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.rose.400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#eb3053",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.rose.500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#cf1842",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.rose.600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#cf1842",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.rose.700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#ae123b",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.rose.800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#931338",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.rose.900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#690b28",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.rose.950"
+            }
+          }
+        }
+      },
+      "sky": {
+        "50": {
+          "$type": "color",
+          "$value": "#e8f4ff",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.sky.50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#cdecfe",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.sky.100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#9dddfd",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.sky.200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#5fc8fa",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.sky.300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#27b1f1",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.sky.400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#0794d8",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.sky.500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#0376b4",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.sky.600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#0376b4",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.sky.700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#056193",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.sky.800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#0a5179",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.sky.900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#0a3c5b",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.sky.950"
+            }
+          }
+        }
+      },
+      "teal": {
+        "50": {
+          "$type": "color",
+          "$value": "#defcf5",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.teal.50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#b4f9ea",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.teal.100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#7ef0dc",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.teal.200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#48dfc9",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.teal.300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#22c6b2",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.teal.400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#10a697",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.teal.500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#0e857b",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.teal.600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#0e857b",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.teal.700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#106a63",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.teal.800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#125651",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.teal.900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#0b3e3c",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.teal.950"
+            }
+          }
+        }
+      },
+      "violet": {
+        "50": {
+          "$type": "color",
+          "$value": "#f1eeff",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.violet.50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#e5e0fe",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.violet.100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#d0c6fe",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.violet.200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#b5a0fc",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.violet.300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#9975f8",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.violet.400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#834cf2",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.violet.500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#7431e3",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.violet.600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#7431e3",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.violet.700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#6424c7",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.violet.800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#531fa5",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.violet.900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#3d167d",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.violet.950"
+            }
+          }
+        }
+      },
+      "yellow": {
+        "50": {
+          "$type": "color",
+          "$value": "#fefbd6",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.yellow.50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#fef5a8",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.yellow.100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#fee86c",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.yellow.200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#fcd633",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.yellow.300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#f2bf0f",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.yellow.400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#da9e06",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.yellow.500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#b57606",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.yellow.600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#b57606",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.yellow.700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#93570b",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.yellow.800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#7b4610",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.yellow.900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#592f0c",
+          "$extensions": {
+            "grow.generated": {
+              "rule": "carbon-half-step",
+              "from": "supporting.yellow.950"
             }
           }
         }

@@ -1,0 +1,249 @@
+{
+  "textarea": {
+    "$description": "Paragraph (textarea) GENERATED from Figma Grow - DS page \"Input Fields\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "size-s": {
+      "min-height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 80,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=S",
+            "layer": ">Input",
+            "field": "height",
+            "figma": 80
+          }
+        }
+      },
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-1-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=S",
+            "layer": ">Input",
+            "field": "paddingTop",
+            "figma": "padding/p-1,5"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=S",
+            "layer": ">Input",
+            "field": "paddingRight",
+            "figma": "padding/p-3"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=S",
+            "layer": ">Input",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      }
+    },
+    "size-m": {
+      "min-height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 100,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=M",
+            "layer": ">Input",
+            "field": "height",
+            "figma": 100
+          }
+        }
+      },
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=M",
+            "layer": ">Input",
+            "field": "paddingTop",
+            "figma": "padding/p-2"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-3-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=M",
+            "layer": ">Input",
+            "field": "paddingRight",
+            "figma": "padding/p-3,5"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=M",
+            "layer": ">Input",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      }
+    },
+    "size-l": {
+      "min-height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 118,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=L",
+            "layer": ">Input",
+            "field": "height",
+            "figma": 118
+          }
+        }
+      },
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=L",
+            "layer": ">Input",
+            "field": "paddingTop",
+            "figma": "padding/p-3"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=L",
+            "layer": ">Input",
+            "field": "paddingRight",
+            "figma": "padding/p-4"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=L",
+            "layer": ">Input",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-lg"
+          }
+        }
+      }
+    },
+    "size-xl": {
+      "min-height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 140,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=XL",
+            "layer": ">Input",
+            "field": "height",
+            "figma": 140
+          }
+        }
+      },
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=XL",
+            "layer": ">Input",
+            "field": "paddingTop",
+            "figma": "padding/p-4"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=XL",
+            "layer": ">Input",
+            "field": "paddingRight",
+            "figma": "padding/p-5"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.xl}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Paragraph Size",
+            "node": "3677:6727",
+            "variant": "Size=XL",
+            "layer": ">Input",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-xl"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "snackbar": {
+    "$description": "Snackbar GENERATED from Figma Grow - DS page \"System Feedback\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "base": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Snackbar",
+            "node": "1099:1911",
+            "variant": "State=Error, Style=Toned",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": 12
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Snackbar",
+            "node": "1099:1911",
+            "variant": "State=Error, Style=Toned",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": 16
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.8}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Snackbar",
+            "node": "1099:1911",
+            "variant": "State=Error, Style=Toned",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 32
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Snackbar",
+            "node": "1099:1911",
+            "variant": "State=Error, Style=Toned",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": 8
+          }
+        }
+      },
+      "actions-gap": {
+        "$type": "dimension",
+        "$value": "{gap.5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Snackbar",
+            "node": "1099:1911",
+            "variant": "State=Error, Style=Toned",
+            "layer": ">Frame",
+            "field": "itemSpacing",
+            "figma": 20
+          }
+        }
+      },
+      "button-gap": {
+        "$type": "dimension",
+        "$value": "{gap.3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Snackbar",
+            "node": "1099:1911",
+            "variant": "State=Error, Style=Toned",
+            "layer": ">Frame>Frame",
+            "field": "itemSpacing",
+            "figma": 12
+          }
+        }
+      },
+      "close-icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.20}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Snackbar",
+            "node": "1099:1911",
+            "variant": "State=Error, Style=Toned",
+            "layer": ">Frame>Icon",
+            "field": "height",
+            "figma": 20
+          }
+        }
+      }
+    },
+    "side-stroke": {
+      "padding-left": {
+        "$type": "dimension",
+        "$value": "{padding.p-6}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Snackbar",
+            "node": "1099:1911",
+            "variant": "State=Error, Style=Toned - Side Stroke",
+            "layer": "(variant)",
+            "field": "paddingLeft",
+            "figma": 24
+          }
+        }
+      },
+      "radius-start": {
+        "$type": "dimension",
+        "$value": "{radius.sm}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Snackbar",
+            "node": "1099:1911",
+            "variant": "State=Error, Style=Toned - Side Stroke",
+            "layer": "(variant)",
+            "field": "cornerRadius[0]",
+            "figma": 2
+          }
+        }
+      }
+    },
+    "loader": {
+      "bar-height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 6,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Snackbar",
+            "node": "1099:1911",
+            "variant": "State=Error, Style=Toned - Loader",
+            "layer": ">Snackbar#2",
+            "field": "height",
+            "figma": 6
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "inline-message": {
+    "$description": "Inline Validation Message GENERATED from Figma Grow - DS page \"System Feedback\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "size-s": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Inline Validation Message",
+            "node": "1701:1123",
+            "variant": "Size=s, State=error",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "icon-box": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Inline Validation Message",
+            "node": "1701:1123",
+            "variant": "Size=s, State=error",
+            "layer": ">Frame",
+            "field": "height",
+            "figma": 16
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.14}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Inline Validation Message",
+            "node": "1701:1123",
+            "variant": "Size=s, State=error",
+            "layer": ">Frame>Icon",
+            "field": "height",
+            "figma": 14
+          }
+        }
+      },
+      "text-gap": {
+        "$type": "dimension",
+        "$value": "{gap.0-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Inline Validation Message",
+            "node": "1701:1123",
+            "variant": "Size=s, State=error",
+            "layer": ">Frame#2",
+            "field": "itemSpacing",
+            "figma": "gap/gap-0,5"
+          }
+        }
+      }
+    },
+    "size-m": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Inline Validation Message",
+            "node": "1701:1123",
+            "variant": "Size=m, State=error",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "icon-box": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Inline Validation Message",
+            "node": "1701:1123",
+            "variant": "Size=m, State=error",
+            "layer": ">Frame",
+            "field": "height",
+            "figma": 20
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.16}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Inline Validation Message",
+            "node": "1701:1123",
+            "variant": "Size=m, State=error",
+            "layer": ">Frame>Icon",
+            "field": "height",
+            "figma": 16
+          }
+        }
+      },
+      "text-gap": {
+        "$type": "dimension",
+        "$value": "{gap.0-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Inline Validation Message",
+            "node": "1701:1123",
+            "variant": "Size=m, State=error",
+            "layer": ">Frame#2",
+            "field": "itemSpacing",
+            "figma": "gap/gap-0,5"
+          }
+        }
+      }
+    },
+    "size-l": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Inline Validation Message",
+            "node": "1701:1123",
+            "variant": "Size=l, State=error",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "icon-box": {
+        "$type": "dimension",
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Inline Validation Message",
+            "node": "1701:1123",
+            "variant": "Size=l, State=error",
+            "layer": ">Frame",
+            "field": "height",
+            "figma": 28
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.20}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Inline Validation Message",
+            "node": "1701:1123",
+            "variant": "Size=l, State=error",
+            "layer": ">Frame>Icon",
+            "field": "height",
+            "figma": 20
+          }
+        }
+      },
+      "text-gap": {
+        "$type": "dimension",
+        "$value": "{gap.0-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Inline Validation Message",
+            "node": "1701:1123",
+            "variant": "Size=l, State=error",
+            "layer": ">Frame#2",
+            "field": "itemSpacing",
+            "figma": "gap/gap-0,5"
+          }
+        }
+      }
+    }
+  }
+}

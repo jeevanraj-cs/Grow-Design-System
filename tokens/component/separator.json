@@ -1,0 +1,24 @@
+{
+  "separator": {
+    "$description": "Separator GENERATED from Figma Grow - DS page \"Separator\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "vertical": {
+      "length": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Separator",
+            "node": "668:4219",
+            "variant": "Vert. / Horz.=False",
+            "layer": "(variant)",
+            "field": "height",
+            "figma": 24
+          }
+        }
+      }
+    }
+  }
+}

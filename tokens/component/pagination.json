@@ -1,0 +1,151 @@
+{
+  "pagination": {
+    "$description": "Pagination GENERATED from Figma Grow - DS page \"Pagination\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "section": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Pagination",
+            "node": "1808:7816",
+            "variant": "Variant=Page Numbers",
+            "layer": ">Pagination Info",
+            "field": "paddingTop",
+            "figma": "gap/gap-3"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Pagination",
+            "node": "1808:7816",
+            "variant": "Variant=Page Numbers",
+            "layer": ">Pagination Info",
+            "field": "paddingRight",
+            "figma": "gap/gap-5"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Pagination",
+            "node": "1808:7816",
+            "variant": "Variant=Page Numbers",
+            "layer": ">Items Per Page Container",
+            "field": "itemSpacing",
+            "figma": "gap/gap-3"
+          }
+        }
+      }
+    },
+    "pages": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Pagination",
+            "node": "1808:7816",
+            "variant": "Variant=Page Numbers",
+            "layer": ">Page Navigation>Items",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "number-gap": {
+        "$type": "dimension",
+        "$value": "{gap.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Pagination",
+            "node": "1808:7816",
+            "variant": "Variant=Page Numbers",
+            "layer": ">Page Navigation>Items>Page Numbers",
+            "field": "itemSpacing",
+            "figma": 4
+          }
+        }
+      }
+    },
+    "select": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Pagination",
+            "node": "1808:7816",
+            "variant": "Variant=Page Numbers",
+            "layer": ">Items Per Page Container>Input",
+            "field": "paddingTop",
+            "figma": "gap/gap-1"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Pagination",
+            "node": "1808:7816",
+            "variant": "Variant=Page Numbers",
+            "layer": ">Items Per Page Container>Input",
+            "field": "paddingRight",
+            "figma": "padding/p-2"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Pagination",
+            "node": "1808:7816",
+            "variant": "Variant=Page Numbers",
+            "layer": ">Items Per Page Container>Input",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Pagination",
+            "node": "1808:7816",
+            "variant": "Variant=Page Numbers",
+            "layer": ">Items Per Page Container>Input",
+            "field": "cornerRadius",
+            "figma": "border radius (rounded)/rounded-md"
+          }
+        }
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": "{border-width.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Pagination",
+            "node": "1808:7816",
+            "variant": "Variant=Page Numbers",
+            "layer": ">Items Per Page Container>Input",
+            "field": "strokeWeight",
+            "figma": 1
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "button",
+  "title": "Button",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Button"
+  },
+  "sets": [
+    {
+      "name": "Button Base — Updated",
+      "node": "4071:1229",
+      "variants": 8,
+      "properties": {
+        "button-text": "TEXT",
+        "has-icon-left": "BOOLEAN",
+        "has-icon-right": "BOOLEAN",
+        "icon-left": "INSTANCE_SWAP",
+        "icon-right": "INSTANCE_SWAP",
+        "Button Group": "SLOT",
+        "Size": [
+          "28",
+          "32",
+          "36",
+          "40",
+          "44",
+          "48",
+          "56",
+          "64"
+        ]
+      }
+    },
+    {
+      "name": "Button States — Updated",
+      "node": "4071:1358",
+      "variants": 144,
+      "properties": {
+        "Type": [
+          "brand",
+          "neutral",
+          "danger",
+          "warning",
+          "success",
+          "info"
+        ],
+        "Style": [
+          "solid",
+          "toned",
+          "outlined",
+          "ghost"
+        ],
+        "Button State": [
+          "default",
+          "hover",
+          "active",
+          "focus",
+          "disabled",
+          "loading"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "size-28": {
+      "height": {
+        "value": 28,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-1-5}",
+      "padding-x": "{padding.p-2-5}",
+      "gap": "{gap.1}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.16}"
+    },
+    "size-32": {
+      "height": {
+        "value": 32,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-2}",
+      "padding-x": "{padding.p-3}",
+      "gap": "{gap.1}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.16}"
+    },
+    "size-36": {
+      "height": {
+        "value": 36,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-2}",
+      "padding-x": "{padding.p-3}",
+      "gap": "{gap.1}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.18}"
+    },
+    "size-40": {
+      "height": {
+        "value": 40,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-2-5}",
+      "padding-x": "{padding.p-4}",
+      "gap": "{gap.1-5}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.20}"
+    },
+    "size-44": {
+      "height": {
+        "value": 44,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-2-5}",
+      "padding-x": "{padding.p-4-5}",
+      "gap": "{gap.1-5}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.20}"
+    },
+    "size-48": {
+      "height": {
+        "value": 48,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-5}",
+      "gap": "{gap.2}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.24}"
+    },
+    "size-56": {
+      "height": {
+        "value": 56,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-4}",
+      "padding-x": "{padding.p-6}",
+      "gap": "{gap.2}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.24}"
+    },
+    "size-64": {
+      "height": {
+        "value": 64,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-4-5}",
+      "padding-x": "{padding.p-7}",
+      "gap": "{gap.2}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.28}"
+    },
+    "outlined": {
+      "border-width": "{border-width.1}"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "otp": {
+    "$description": "OTP Input GENERATED from Figma Grow - DS page \"Input Fields\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "base": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "OTP Size",
+            "node": "3705:7929",
+            "variant": "Size=S",
+            "layer": ">OTP Input Container",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "section-gap": {
+        "$type": "dimension",
+        "$value": "{gap.6}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "OTP Size",
+            "node": "3705:7929",
+            "variant": "Size=S",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-6"
+          }
+        }
+      }
+    }
+  }
+}

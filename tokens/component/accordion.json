@@ -1,0 +1,77 @@
+{
+  "accordion": {
+    "$description": "Accordion — Stacked collapsible sections. First item rounds its top corners, last item its bottom corners. GENERATED from Figma Grow - DS page \"Accordian\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "item": {
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Accordion Item",
+            "node": "110:501",
+            "variant": "State=head",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-4"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Accordion Item",
+            "node": "110:501",
+            "variant": "State=head",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Accordion Item",
+            "node": "110:501",
+            "variant": "State=head",
+            "layer": "(variant)",
+            "field": "cornerRadius[0]",
+            "figma": "border-radius/rounded-lg"
+          }
+        }
+      },
+      "title-gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Accordion Item",
+            "node": "110:501",
+            "variant": "State=head",
+            "layer": ">Accordion Title",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.24}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Accordion Item",
+            "node": "110:501",
+            "variant": "State=head",
+            "layer": ">Accordion Title>circle-arrow-down-left-round",
+            "field": "height",
+            "figma": 24
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "breadcrumb",
+  "title": "Breadcrumb",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Breadcrumb"
+  },
+  "sets": [
+    {
+      "name": "Breadcrumb Template",
+      "node": "668:3931",
+      "variants": 1,
+      "properties": {}
+    },
+    {
+      "name": "Breadcrumb Base",
+      "node": "668:3952",
+      "variants": 5,
+      "properties": {
+        "Text": "TEXT",
+        "Type": [
+          "Default",
+          "Active-Hover",
+          "Dropdown",
+          "Ellipsis - Dropdown",
+          "Ellipsis - Default"
+        ],
+        "Size": [
+          "sm"
+        ]
+      }
+    },
+    {
+      "name": "Breadcrumb Options",
+      "node": "1550:20531",
+      "variants": 3,
+      "properties": {
+        "Type": [
+          "Default",
+          "Hover",
+          "Disabled"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "base": {
+      "gap": "{gap.2}"
+    },
+    "item": {
+      "gap": "{gap.1-5}",
+      "icon-size": "{icon-size.16}"
+    },
+    "ellipsis": {
+      "padding": "{padding.p-1}",
+      "icon-size": "{icon-size.16}"
+    },
+    "menu-item": {
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-4}",
+      "gap": "{gap.2}"
+    }
+  }
+}

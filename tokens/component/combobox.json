@@ -1,0 +1,121 @@
+{
+  "combobox": {
+    "$description": "Combobox GENERATED from Figma Grow - DS page \"Combobox\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "item": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Combobox Items",
+            "node": "424:1987",
+            "variant": "State=Plain, Type=Active",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "gap/gap-3"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Combobox Items",
+            "node": "424:1987",
+            "variant": "State=Plain, Type=Active",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "Space/400"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Combobox Items",
+            "node": "424:1987",
+            "variant": "State=Plain, Type=Active",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-3"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Combobox Items",
+            "node": "424:1987",
+            "variant": "State=Plain, Type=Active",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "4"
+          }
+        }
+      }
+    },
+    "panel": {
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Combobox Template",
+            "node": "424:1964",
+            "variant": "Property 1=v2",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": 12
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Combobox Template",
+            "node": "424:1964",
+            "variant": "Property 1=v2",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-3"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Combobox Template",
+            "node": "424:1964",
+            "variant": "Property 1=v2",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "Radius/200"
+          }
+        }
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": "{border-width.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Combobox Template",
+            "node": "424:1964",
+            "variant": "Property 1=v2",
+            "layer": "(variant)",
+            "field": "strokeWeight",
+            "figma": 1
+          }
+        }
+      }
+    }
+  }
+}

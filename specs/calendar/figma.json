@@ -1,0 +1,73 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "calendar",
+  "title": "Calendar",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Calendar"
+  },
+  "sets": [
+    {
+      "name": "Calendar",
+      "node": "1819:6058",
+      "variants": 3,
+      "properties": {
+        "Current Month": "TEXT",
+        "Button Apply": "BOOLEAN",
+        "Button Cancel": "BOOLEAN",
+        "previous-btn": "BOOLEAN",
+        "next-btn": "BOOLEAN",
+        "To Month": "TEXT",
+        "State": [
+          "Default",
+          "Date Range",
+          "With Presets"
+        ]
+      }
+    },
+    {
+      "name": "Date Picker",
+      "node": "1819:6028",
+      "variants": 8,
+      "properties": {
+        "Show Event": "BOOLEAN",
+        "Label": "TEXT",
+        "Range / End": "BOOLEAN",
+        "Range / Start": "BOOLEAN",
+        "Type": [
+          "Default",
+          "Hover",
+          "Today",
+          "Range",
+          "Disabled",
+          "Holiday",
+          "Disabled Selection",
+          "Selection"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "base": {
+      "padding": "{padding.p-5}",
+      "gap": "{gap.4}",
+      "radius": "{radius.md}",
+      "border-width": "{border-width.1}",
+      "width": {
+        "value": 320,
+        "unit": "px"
+      }
+    },
+    "day": {
+      "size": {
+        "value": 40,
+        "unit": "px"
+      },
+      "radius": "{radius.lg}",
+      "border-width": "{border-width.1}"
+    },
+    "range": {
+      "gap": "{gap.6}"
+    }
+  }
+}

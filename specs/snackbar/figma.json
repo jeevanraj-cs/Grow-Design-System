@@ -1,0 +1,59 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "snackbar",
+  "title": "Snackbar",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "System Feedback"
+  },
+  "sets": [
+    {
+      "name": "Snackbar",
+      "node": "1099:1911",
+      "variants": 20,
+      "properties": {
+        "Title Message": "TEXT",
+        "Description": "TEXT",
+        "Show Description": "BOOLEAN",
+        "Has Title Message": "BOOLEAN",
+        "Has primary-btn": "BOOLEAN",
+        "Has secondary-btn": "BOOLEAN",
+        "Has close-btn": "BOOLEAN",
+        "State": [
+          "Alert",
+          "Error",
+          "Info",
+          "Success"
+        ],
+        "Style": [
+          "Solid",
+          "Toned",
+          "Toned - Loader",
+          "Toned - Side Stroke",
+          "Toned - Solid Icon"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "base": {
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-4}",
+      "gap": "{gap.8}",
+      "radius": "{radius.lg}",
+      "actions-gap": "{gap.5}",
+      "button-gap": "{gap.3}",
+      "close-icon-size": "{icon-size.20}"
+    },
+    "side-stroke": {
+      "padding-left": "{padding.p-6}",
+      "radius-start": "{radius.sm}"
+    },
+    "loader": {
+      "bar-height": {
+        "value": 6,
+        "unit": "px"
+      }
+    }
+  }
+}

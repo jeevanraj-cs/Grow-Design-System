@@ -1,0 +1,117 @@
+{
+  "stepper": {
+    "$description": "Stepper GENERATED from Figma Grow - DS page \"Stepper\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "indicator": {
+      "size": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stepper-State",
+            "node": "954:97",
+            "variant": "Model=Numbers, State=Active, Type=Circled",
+            "layer": ">Circle",
+            "field": "height",
+            "figma": 24
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": {
+          "value": 10,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stepper-State",
+            "node": "954:97",
+            "variant": "Model=Numbers, State=Active, Type=Circled",
+            "layer": ">Circle",
+            "field": "cornerRadius",
+            "figma": "10"
+          }
+        }
+      }
+    },
+    "indicator-squared": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stepper-State",
+            "node": "954:97",
+            "variant": "Model=Numbers, State=Active, Type=Squared",
+            "layer": ">Circle",
+            "field": "cornerRadius",
+            "figma": 4
+          }
+        }
+      }
+    },
+    "label": {
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stepper-Text",
+            "node": "954:90",
+            "variant": "State=Active, Size=Hug",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": 4
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Stepper-Text",
+            "node": "954:90",
+            "variant": "State=Active, Size=Hug",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 8
+          }
+        }
+      }
+    },
+    "step": {
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Initial Node",
+            "node": "1101:3453",
+            "variant": "State=Active",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": 8
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Initial Node",
+            "node": "1101:3453",
+            "variant": "State=Active",
+            "layer": ">Row",
+            "field": "itemSpacing",
+            "figma": "gap/gap-1"
+          }
+        }
+      }
+    }
+  }
+}

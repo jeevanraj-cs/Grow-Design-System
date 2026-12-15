@@ -1,0 +1,165 @@
+{
+  "metric-card": {
+    "$description": "Metric Card GENERATED from Figma Grow - DS page \"Metrics\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "base": {
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-6}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Metric Card",
+            "node": "942:380",
+            "variant": "Variation=Flat",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": 24
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Metric Card",
+            "node": "942:380",
+            "variant": "Variation=Flat",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 12
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.xl}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Metric Card",
+            "node": "942:380",
+            "variant": "Variation=Flat",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": 12
+          }
+        }
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": "{border-width.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Metric Card",
+            "node": "942:380",
+            "variant": "Variation=Flat",
+            "layer": "(variant)",
+            "field": "strokeWeight",
+            "figma": 1
+          }
+        }
+      }
+    },
+    "icon-box": {
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Metric Card",
+            "node": "942:380",
+            "variant": "Variation=Icon",
+            "layer": ">Frame>Frame",
+            "field": "paddingTop",
+            "figma": 16
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Metric Card",
+            "node": "942:380",
+            "variant": "Variation=Icon",
+            "layer": ">Frame>Frame",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-lg"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.32}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Metric Card",
+            "node": "942:380",
+            "variant": "Variation=Icon",
+            "layer": ">Frame>Frame>Icon",
+            "field": "height",
+            "figma": 32
+          }
+        }
+      }
+    },
+    "indicator": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Indicator Type",
+            "node": "942:424",
+            "variant": "Type=+ve, HasFill=true",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": 4
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Indicator Type",
+            "node": "942:424",
+            "variant": "Type=+ve, HasFill=true",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": 8
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Indicator Type",
+            "node": "942:424",
+            "variant": "Type=+ve, HasFill=true",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 4
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.rounded}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Indicator Type",
+            "node": "942:424",
+            "variant": "Type=+ve, HasFill=true",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": 4
+          }
+        }
+      }
+    }
+  }
+}

@@ -15,7 +15,7 @@
 </head>
 <body>
   <h1>Grow Token Export</h1>
-  <div id="status">Reading variables…</div>
+  <div id="status">Reading…</div>
   <textarea id="out" readonly></textarea>
   <div class="row">
     <button class="primary" id="download" disabled>Download</button>
@@ -29,10 +29,11 @@
   onmessage = (event) => {
     const msg = event.data.pluginMessage;
     if (!msg) return;
+    if (msg.type === 'progress') { status.textContent = msg.message; return; }
     if (msg.type === 'error') { status.textContent = 'Export failed: ' + msg.message; status.className = 'error'; return; }
     fileName = msg.fileName;
     out.value = msg.json;
-    status.textContent = msg.count + ' variables exported. Save as tokens/figma-export/' + fileName + ', then run: npm run tokens';
+    status.textContent = msg.count + ' ' + (msg.what || 'variables') + ' exported. Save as tokens/figma-export/' + fileName + ', then run: npm run tokens';
     document.getElementById('download').disabled = false;
     document.getElementById('copy').disabled = false;
   };

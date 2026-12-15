@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" data-g-product="flowstax" data-g-theme="light-warm">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Grow Design System — Library</title>
+<!-- Built from generated tokens: run `npm run preview` (builds tokens, then serves this page). -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Geist+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="/packages/tokens/dist/css/grow.css" />
+<link rel="stylesheet" href="./library.css" />
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" aria-label="Library navigation">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">G</span>
+      <span><strong>Grow</strong><small>Design System</small></span>
+    </a>
+    <div class="nav-search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="nav-filter" type="search" placeholder="Search" aria-label="Search the library" />
+      <kbd>/</kbd>
+    </div>
+    <nav id="nav"></nav>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menu" aria-label="Open navigation">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div id="crumbs" class="crumbs"></div>
+      <div class="topbar-actions">
+        <label class="picker"><span>Product</span><select id="product"></select></label>
+        <label class="picker"><span>Theme</span><select id="theme"></select></label>
+        <button class="icon-btn" id="mode" aria-label="Toggle light / dark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+        </button>
+      </div>
+    </header>
+    <div id="page" class="page"></div>
+  </main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script type="module" src="./library.js"></script>
+</body>
+</html>

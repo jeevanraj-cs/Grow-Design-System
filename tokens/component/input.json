@@ -1,0 +1,609 @@
+{
+  "input": {
+    "$description": "Input Field — Text, dropdown, date, phone, units and link inputs share these sizes (Figma \"Free Text Size\"). GENERATED from Figma Grow - DS page \"Input Fields\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "size-s": {
+      "height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 36,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=S",
+            "layer": ">Input",
+            "field": "height",
+            "figma": 36
+          }
+        }
+      },
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-1-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=S",
+            "layer": ">Input",
+            "field": "paddingTop",
+            "figma": "padding/p-1,5"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=S",
+            "layer": ">Input",
+            "field": "paddingRight",
+            "figma": "padding/p-3"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=S",
+            "layer": ">Input",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": "{border-width.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=S",
+            "layer": ">Input",
+            "field": "strokeWeight",
+            "figma": 1
+          }
+        }
+      },
+      "min-width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 240,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=S",
+            "layer": ">Input",
+            "field": "minWidth",
+            "figma": 240
+          }
+        }
+      },
+      "width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 280,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=S",
+            "layer": "(variant)",
+            "field": "width",
+            "figma": 280
+          }
+        }
+      },
+      "label-gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=S",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "hint-gap": {
+        "$type": "dimension",
+        "$value": "{gap.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=S",
+            "layer": ">Frame",
+            "field": "itemSpacing",
+            "figma": 4
+          }
+        }
+      },
+      "hint-icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.12}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=S",
+            "layer": ">Frame>Arrow",
+            "field": "height",
+            "figma": "icon-size/12px"
+          }
+        }
+      }
+    },
+    "size-m": {
+      "height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 40,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=M",
+            "layer": ">Input",
+            "field": "height",
+            "figma": 40
+          }
+        }
+      },
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=M",
+            "layer": ">Input",
+            "field": "paddingTop",
+            "figma": "padding/p-2"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-3-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=M",
+            "layer": ">Input",
+            "field": "paddingRight",
+            "figma": "padding/p-3,5"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=M",
+            "layer": ">Input",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": "{border-width.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=M",
+            "layer": ">Input",
+            "field": "strokeWeight",
+            "figma": 1
+          }
+        }
+      },
+      "min-width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 240,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=M",
+            "layer": ">Input",
+            "field": "minWidth",
+            "figma": 240
+          }
+        }
+      },
+      "width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 320,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=M",
+            "layer": "(variant)",
+            "field": "width",
+            "figma": 320
+          }
+        }
+      },
+      "label-gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=M",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "hint-gap": {
+        "$type": "dimension",
+        "$value": "{gap.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=M",
+            "layer": ">Frame",
+            "field": "itemSpacing",
+            "figma": 4
+          }
+        }
+      },
+      "hint-icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.14}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=M",
+            "layer": ">Frame>Arrow",
+            "field": "height",
+            "figma": "icon-size/14px"
+          }
+        }
+      }
+    },
+    "size-l": {
+      "height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 48,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=L",
+            "layer": ">Input",
+            "field": "height",
+            "figma": 48
+          }
+        }
+      },
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=L",
+            "layer": ">Input",
+            "field": "paddingTop",
+            "figma": "padding/p-3"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=L",
+            "layer": ">Input",
+            "field": "paddingRight",
+            "figma": "padding/p-4"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=L",
+            "layer": ">Input",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-lg"
+          }
+        }
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": "{border-width.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=L",
+            "layer": ">Input",
+            "field": "strokeWeight",
+            "figma": 1
+          }
+        }
+      },
+      "min-width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 240,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=L",
+            "layer": ">Input",
+            "field": "minWidth",
+            "figma": 240
+          }
+        }
+      },
+      "width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 360,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=L",
+            "layer": "(variant)",
+            "field": "width",
+            "figma": 360
+          }
+        }
+      },
+      "label-gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=L",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "hint-gap": {
+        "$type": "dimension",
+        "$value": "{gap.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=L",
+            "layer": ">Frame",
+            "field": "itemSpacing",
+            "figma": 4
+          }
+        }
+      },
+      "hint-icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.16}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=L",
+            "layer": ">Frame>Arrow",
+            "field": "height",
+            "figma": "icon-size/16px"
+          }
+        }
+      }
+    },
+    "size-xl": {
+      "height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 56,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=XL",
+            "layer": ">Input",
+            "field": "height",
+            "figma": 56
+          }
+        }
+      },
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=XL",
+            "layer": ">Input",
+            "field": "paddingTop",
+            "figma": "padding/p-4"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=XL",
+            "layer": ">Input",
+            "field": "paddingRight",
+            "figma": "padding/p-5"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.xl}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=XL",
+            "layer": ">Input",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-xl"
+          }
+        }
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": "{border-width.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=XL",
+            "layer": ">Input",
+            "field": "strokeWeight",
+            "figma": 1
+          }
+        }
+      },
+      "min-width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 240,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=XL",
+            "layer": ">Input",
+            "field": "minWidth",
+            "figma": 240
+          }
+        }
+      },
+      "width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 400,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=XL",
+            "layer": "(variant)",
+            "field": "width",
+            "figma": 400
+          }
+        }
+      },
+      "label-gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=XL",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "hint-gap": {
+        "$type": "dimension",
+        "$value": "{gap.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=XL",
+            "layer": ">Frame",
+            "field": "itemSpacing",
+            "figma": 4
+          }
+        }
+      },
+      "hint-icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.20}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Free Text Size",
+            "node": "3677:6724",
+            "variant": "Size=XL",
+            "layer": ">Frame>Arrow",
+            "field": "height",
+            "figma": "icon-size/20px"
+          }
+        }
+      }
+    }
+  }
+}

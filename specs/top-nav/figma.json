@@ -1,0 +1,69 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "top-nav",
+  "title": "Top Navigation",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Top Navigation  In Review"
+  },
+  "sets": [
+    {
+      "name": "Top Navigation Bar/Default",
+      "node": "3391:27780",
+      "variants": 1,
+      "properties": {}
+    },
+    {
+      "name": "Top Navigation / Notification",
+      "node": "950:7783",
+      "variants": 2,
+      "properties": {
+        "State": [
+          "Default",
+          "Active"
+        ]
+      }
+    },
+    {
+      "name": "Top Navigation / User Details",
+      "node": "950:51",
+      "variants": 3,
+      "properties": {
+        "Has Options": "BOOLEAN",
+        "State": [
+          "Avatar & Name",
+          "Name Only",
+          "Avatar Only"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "base": {
+      "height": {
+        "value": 80,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-8}",
+      "gap": "{gap.4}",
+      "items-gap": "{gap.4}",
+      "search-width": {
+        "value": 400,
+        "unit": "px"
+      }
+    },
+    "notification": {
+      "padding": "{padding.p-3}",
+      "radius": "{radius.lg}",
+      "icon-size": "{icon-size.24}"
+    },
+    "user": {
+      "gap": "{gap.3}",
+      "height": {
+        "value": 48,
+        "unit": "px"
+      }
+    }
+  }
+}

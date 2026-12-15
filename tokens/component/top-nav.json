@@ -1,0 +1,174 @@
+{
+  "top-nav": {
+    "$description": "Top Navigation GENERATED from Figma Grow - DS page \"Top Navigation  In Review\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "base": {
+      "height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 80,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Top Navigation Bar/Default",
+            "node": "3391:27780",
+            "variant": "Top Navigation Bar/Default",
+            "layer": ">Utility bar",
+            "field": "height",
+            "figma": 80
+          }
+        }
+      },
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Top Navigation Bar/Default",
+            "node": "3391:27780",
+            "variant": "Top Navigation Bar/Default",
+            "layer": ">Utility bar",
+            "field": "paddingTop",
+            "figma": "padding/p-3"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-8}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Top Navigation Bar/Default",
+            "node": "3391:27780",
+            "variant": "Top Navigation Bar/Default",
+            "layer": ">Utility bar",
+            "field": "paddingRight",
+            "figma": "padding/p-8"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Top Navigation Bar/Default",
+            "node": "3391:27780",
+            "variant": "Top Navigation Bar/Default",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 16
+          }
+        }
+      },
+      "items-gap": {
+        "$type": "dimension",
+        "$value": "{gap.4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Top Navigation Bar/Default",
+            "node": "3391:27780",
+            "variant": "Top Navigation Bar/Default",
+            "layer": ">Utility bar>Nav Bar - Right Items",
+            "field": "itemSpacing",
+            "figma": 16
+          }
+        }
+      },
+      "search-width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 400,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Top Navigation Bar/Default",
+            "node": "3391:27780",
+            "variant": "Top Navigation Bar/Default",
+            "layer": ">Wrapper",
+            "field": "width",
+            "figma": 400
+          }
+        }
+      }
+    },
+    "notification": {
+      "padding": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Top Navigation / Notification",
+            "node": "950:7783",
+            "variant": "State=Default",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-3"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Top Navigation / Notification",
+            "node": "950:7783",
+            "variant": "State=Default",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "radius/radius"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.24}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Top Navigation / Notification",
+            "node": "950:7783",
+            "variant": "State=Default",
+            "layer": ">Notification Icon Default",
+            "field": "height",
+            "figma": 24
+          }
+        }
+      }
+    },
+    "user": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Top Navigation / User Details",
+            "node": "950:51",
+            "variant": "State=Avatar & Name",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-3"
+          }
+        }
+      },
+      "height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 48,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Top Navigation / User Details",
+            "node": "950:51",
+            "variant": "State=Avatar & Name",
+            "layer": "(variant)",
+            "field": "height",
+            "figma": 48
+          }
+        }
+      }
+    }
+  }
+}

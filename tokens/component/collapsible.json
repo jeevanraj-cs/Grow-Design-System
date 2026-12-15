@@ -1,0 +1,49 @@
+{
+  "collapsible": {
+    "$description": "Collapsible GENERATED from Figma Grow - DS page \"Collapsible\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "base": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Collapsible",
+            "node": "701:1177",
+            "variant": "Open=True",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 8
+          }
+        }
+      },
+      "trigger-padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Collapsible",
+            "node": "701:1177",
+            "variant": "Open=True",
+            "layer": ">Trigger",
+            "field": "paddingRight",
+            "figma": "padding/p-4"
+          }
+        }
+      },
+      "trigger-gap": {
+        "$type": "dimension",
+        "$value": "{gap.4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Collapsible",
+            "node": "701:1177",
+            "variant": "Open=True",
+            "layer": ">Trigger",
+            "field": "itemSpacing",
+            "figma": "gap/gap-4"
+          }
+        }
+      }
+    }
+  }
+}

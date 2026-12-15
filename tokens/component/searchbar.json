@@ -1,0 +1,349 @@
+{
+  "searchbar": {
+    "$description": "Searchbar GENERATED from Figma Grow - DS page \"Input Fields\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "size-s": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=S",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-2"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=S",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "padding/p-3"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.6}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=S",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 24
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=S",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.14}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=S",
+            "layer": ">Frame>Icon",
+            "field": "height",
+            "figma": "icon-size/14px"
+          }
+        }
+      },
+      "icon-gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=S",
+            "layer": ">Frame",
+            "field": "itemSpacing",
+            "figma": 8
+          }
+        }
+      }
+    },
+    "size-m": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-2-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=M",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-2,5"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-3-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=M",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "padding/p-3,5"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.6}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=M",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 24
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=M",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.14}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=M",
+            "layer": ">Frame>Icon",
+            "field": "height",
+            "figma": "icon-size/14px"
+          }
+        }
+      },
+      "icon-gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=M",
+            "layer": ">Frame",
+            "field": "itemSpacing",
+            "figma": 8
+          }
+        }
+      }
+    },
+    "size-l": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=L",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-3"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=L",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "padding/p-4"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.6}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=L",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 24
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=L",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-lg"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.16}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=L",
+            "layer": ">Frame>Icon",
+            "field": "height",
+            "figma": "icon-size/16px"
+          }
+        }
+      },
+      "icon-gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=L",
+            "layer": ">Frame",
+            "field": "itemSpacing",
+            "figma": 8
+          }
+        }
+      }
+    },
+    "size-xl": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=XL",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-4"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=XL",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "padding/p-5"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.6}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=XL",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 24
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.xl}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=XL",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-xl"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.20}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=XL",
+            "layer": ">Frame>Icon",
+            "field": "height",
+            "figma": "icon-size/20px"
+          }
+        }
+      },
+      "icon-gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Searchbar Size",
+            "node": "3698:38669",
+            "variant": "Size=XL",
+            "layer": ">Frame",
+            "field": "itemSpacing",
+            "figma": 8
+          }
+        }
+      }
+    }
+  }
+}

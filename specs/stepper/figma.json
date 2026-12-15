@@ -1,0 +1,91 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "stepper",
+  "title": "Stepper",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Stepper"
+  },
+  "sets": [
+    {
+      "name": "Stepper-State",
+      "node": "954:97",
+      "variants": 21,
+      "properties": {
+        "Model": [
+          "Blank",
+          "Icon",
+          "Numbers",
+          "FlowStax"
+        ],
+        "State": [
+          "Completed",
+          "Active",
+          "Muted"
+        ],
+        "Type": [
+          "Circled",
+          "Squared"
+        ]
+      }
+    },
+    {
+      "name": "Stepper-Text",
+      "node": "954:90",
+      "variants": 9,
+      "properties": {
+        "Heading-text": "TEXT",
+        "Supporting-text": "TEXT",
+        "Secondary Text": "BOOLEAN",
+        "State": [
+          "Muted",
+          "Active",
+          "Completed",
+          "State4",
+          "State5",
+          "State6"
+        ],
+        "Size": [
+          "sm",
+          "Hug",
+          "md"
+        ]
+      }
+    },
+    {
+      "name": "Initial Node",
+      "node": "1101:3453",
+      "variants": 2,
+      "properties": {
+        "Stepper Text": "BOOLEAN",
+        "State": [
+          "Active",
+          "Completed"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "indicator": {
+      "size": {
+        "value": 24,
+        "unit": "px"
+      },
+      "radius": {
+        "value": 10,
+        "unit": "px"
+      }
+    },
+    "indicator-squared": {
+      "radius": "{radius.rounded}"
+    },
+    "label": {
+      "padding-x": "{padding.p-1}",
+      "gap": "{gap.2}"
+    },
+    "step": {
+      "padding-x": "{padding.p-2}",
+      "gap": "{gap.1}"
+    }
+  }
+}

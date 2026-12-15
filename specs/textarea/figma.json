@@ -1,0 +1,73 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "textarea",
+  "title": "Paragraph (textarea)",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Input Fields"
+  },
+  "sets": [
+    {
+      "name": "Paragraph Size",
+      "node": "3677:6727",
+      "variants": 4,
+      "properties": {
+        "Show Label": "BOOLEAN",
+        "Show Mandatory": "BOOLEAN",
+        "Show (Optional)": "BOOLEAN",
+        "Show Info Icon": "BOOLEAN",
+        "Show Units": "BOOLEAN",
+        "Placeholder": "TEXT",
+        "Units": "TEXT",
+        "Show Icon": "BOOLEAN",
+        "Dropdown Text": "TEXT",
+        "Char Limit": "TEXT",
+        "Show Char Limit": "BOOLEAN",
+        "Size": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "size-s": {
+      "min-height": {
+        "value": 80,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-1-5}",
+      "padding-x": "{padding.p-3}",
+      "radius": "{radius.md}"
+    },
+    "size-m": {
+      "min-height": {
+        "value": 100,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-2}",
+      "padding-x": "{padding.p-3-5}",
+      "radius": "{radius.md}"
+    },
+    "size-l": {
+      "min-height": {
+        "value": 118,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-3}",
+      "padding-x": "{padding.p-4}",
+      "radius": "{radius.lg}"
+    },
+    "size-xl": {
+      "min-height": {
+        "value": 140,
+        "unit": "px"
+      },
+      "padding-y": "{padding.p-4}",
+      "padding-x": "{padding.p-5}",
+      "radius": "{radius.xl}"
+    }
+  }
+}

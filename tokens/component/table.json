@@ -1,0 +1,110 @@
+{
+  "table": {
+    "$description": "Data Table GENERATED from Figma Grow - DS page \"Data Tables\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "row": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Table Items",
+            "node": "876:1447",
+            "variant": "Type=List Item, State=Default, Stroked=False",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "gap/gap-3"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Table Items",
+            "node": "876:1447",
+            "variant": "Type=List Item, State=Default, Stroked=False",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "gap/gap-4"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Table Items",
+            "node": "876:1447",
+            "variant": "Type=List Item, State=Default, Stroked=False",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 8
+          }
+        }
+      },
+      "height": {
+        "$type": "dimension",
+        "$value": {
+          "value": 60,
+          "unit": "px"
+        },
+        "$extensions": {
+          "grow.figma": {
+            "set": "Table Items",
+            "node": "876:1447",
+            "variant": "Type=List Item, State=Default, Stroked=False",
+            "layer": "(variant)",
+            "field": "height",
+            "figma": 60
+          }
+        }
+      }
+    },
+    "header": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-3}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Table Header",
+            "node": "876:2313",
+            "variant": "Type=Title",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "gap/gap-3"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Table Header",
+            "node": "876:2313",
+            "variant": "Type=Title",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "gap/gap-4"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Table Header",
+            "node": "876:2313",
+            "variant": "Type=Title",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": 8
+          }
+        }
+      }
+    }
+  }
+}

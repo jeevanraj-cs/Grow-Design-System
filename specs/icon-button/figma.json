@@ -1,0 +1,103 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "icon-button",
+  "title": "Icon Button",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "Button"
+  },
+  "sets": [
+    {
+      "name": "Icon Button Base — Updated",
+      "node": "4073:1304",
+      "variants": 8,
+      "properties": {
+        "icon": "INSTANCE_SWAP",
+        "Size": [
+          "28",
+          "32",
+          "36",
+          "40",
+          "44",
+          "48",
+          "56",
+          "64"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "size-28": {
+      "size": {
+        "value": 28,
+        "unit": "px"
+      },
+      "padding": "{padding.p-1-5}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.16}"
+    },
+    "size-32": {
+      "size": {
+        "value": 32,
+        "unit": "px"
+      },
+      "padding": "{padding.p-2}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.16}"
+    },
+    "size-36": {
+      "size": {
+        "value": 36,
+        "unit": "px"
+      },
+      "padding": "{padding.p-2-5}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.16}"
+    },
+    "size-40": {
+      "size": {
+        "value": 40,
+        "unit": "px"
+      },
+      "padding": "{padding.p-2-5}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.20}"
+    },
+    "size-44": {
+      "size": {
+        "value": 44,
+        "unit": "px"
+      },
+      "padding": "{padding.p-3}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.20}"
+    },
+    "size-48": {
+      "size": {
+        "value": 48,
+        "unit": "px"
+      },
+      "padding": "{padding.p-3}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.24}"
+    },
+    "size-56": {
+      "size": {
+        "value": 56,
+        "unit": "px"
+      },
+      "padding": "{padding.p-4}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.24}"
+    },
+    "size-64": {
+      "size": {
+        "value": 64,
+        "unit": "px"
+      },
+      "padding": "{padding.p-4-5}",
+      "radius": "{radius.md}",
+      "icon-size": "{icon-size.28}"
+    }
+  }
+}

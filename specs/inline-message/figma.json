@@ -1,0 +1,61 @@
+{
+  "generated": "scripts/figma-components-to-dtcg.mjs — do not edit; write spec.md and meta.json by hand",
+  "component": "inline-message",
+  "title": "Inline Validation Message",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "page": "System Feedback"
+  },
+  "sets": [
+    {
+      "name": "Inline Validation Message",
+      "node": "1701:1123",
+      "variants": 12,
+      "properties": {
+        "Title Message": "TEXT",
+        "Show Description": "BOOLEAN",
+        "Description": "TEXT",
+        "Size": [
+          "s",
+          "m",
+          "l"
+        ],
+        "State": [
+          "success",
+          "error",
+          "info",
+          "warning"
+        ]
+      }
+    }
+  ],
+  "tokens": {
+    "size-s": {
+      "gap": "{gap.2}",
+      "icon-box": {
+        "value": 16,
+        "unit": "px"
+      },
+      "icon-size": "{icon-size.14}",
+      "text-gap": "{gap.0-5}"
+    },
+    "size-m": {
+      "gap": "{gap.2}",
+      "icon-box": {
+        "value": 20,
+        "unit": "px"
+      },
+      "icon-size": "{icon-size.16}",
+      "text-gap": "{gap.0-5}"
+    },
+    "size-l": {
+      "gap": "{gap.2}",
+      "icon-box": {
+        "value": 28,
+        "unit": "px"
+      },
+      "icon-size": "{icon-size.20}",
+      "text-gap": "{gap.0-5}"
+    }
+  }
+}

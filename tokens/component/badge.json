@@ -1,0 +1,309 @@
+{
+  "badge": {
+    "$description": "Badge — Status label. Shape \"rounded\" swaps the radius for radius.full. GENERATED from Figma Grow - DS page \"Badges\" by scripts/figma-components-to-dtcg.mjs. Do not edit.",
+    "size-s": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-0-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=S, State=Default",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "padding/p-0,5"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-1-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=S, State=Default",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "padding/p-1,5"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=S, State=Default",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-1"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=S, State=Default",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.10}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=S, State=Default",
+            "layer": ">arrow-down-01-round",
+            "field": "height",
+            "figma": "font-size/10"
+          }
+        }
+      }
+    },
+    "size-m": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=M, State=Default",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "gap/gap-1"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=M, State=Default",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=M, State=Default",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-1"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.md}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=M, State=Default",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-md"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.10}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=M, State=Default",
+            "layer": ">arrow-down-01-round",
+            "field": "height",
+            "figma": "font-size/10"
+          }
+        }
+      }
+    },
+    "size-l": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-1-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=L, State=Default",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "gap/gap-1,5"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-4}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=L, State=Default",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "gap/gap-4"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=L, State=Default",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-1"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=L, State=Default",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-lg"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.12}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=L, State=Default",
+            "layer": ">arrow-down-01-round",
+            "field": "height",
+            "figma": 12
+          }
+        }
+      }
+    },
+    "size-xl": {
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{padding.p-2}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=XL, State=Default",
+            "layer": "(variant)",
+            "field": "paddingTop",
+            "figma": "gap/gap-2"
+          }
+        }
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{padding.p-5}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=XL, State=Default",
+            "layer": "(variant)",
+            "field": "paddingRight",
+            "figma": "gap/gap-5"
+          }
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{gap.1}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=XL, State=Default",
+            "layer": "(variant)",
+            "field": "itemSpacing",
+            "figma": "gap/gap-1"
+          }
+        }
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.lg}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=XL, State=Default",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-lg"
+          }
+        }
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{icon-size.16}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=Rectangle, Size=XL, State=Default",
+            "layer": ">arrow-down-01-round",
+            "field": "height",
+            "figma": 16
+          }
+        }
+      }
+    },
+    "rounded": {
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.full}",
+        "$extensions": {
+          "grow.figma": {
+            "set": "Badge : Shape,Size,State",
+            "node": "3204:10115",
+            "variant": "Shape=rounded, Size=M, State=Default",
+            "layer": "(variant)",
+            "field": "cornerRadius",
+            "figma": "border-radius/rounded-full"
+          }
+        }
+      }
+    }
+  }
+}
