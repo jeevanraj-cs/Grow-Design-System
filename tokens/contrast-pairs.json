@@ -1,0 +1,38 @@
+{
+  "$description": "Foreground/background token pairs that must meet WCAG 2.2 AA. 'text' = 4.5:1 (normal text, 14px UI), 'large' = 3:1 (>=24px or >=18.66px bold), 'ui' = 3:1 (non-text: borders, icons, focus rings). Every pair is checked in every product x theme mode. Disabled tokens are exempt and are not listed.",
+  "surfaces": ["background.default", "layer.01", "layer.02", "layer.03"],
+  "pairs": [
+    { "rule": "text", "fg": ["text.primary", "text.secondary", "text.label", "text.placeholder", "text.helper", "text.error", "text.alert", "text.info", "text.success", "text.brand-primary", "link.primary", "link.visited", "link.brand-primary"], "bg": "$surfaces" },
+
+    { "rule": "text", "fg": ["text.on-color"], "bg": [
+      "button.solid.primary-default", "button.solid.primary-hover", "button.solid.primary-active",
+      "button.solid.error.danger-default", "button.solid.error.danger-hover", "button.solid.error.danger-active",
+      "button.solid.alert.alert-default", "button.solid.alert.alert-hover", "button.solid.alert.alert-active",
+      "button.solid.success.success-default", "button.solid.success.success-hover", "button.solid.success.success-active",
+      "button.solid.info.info-default", "button.solid.info.info-hover", "button.solid.info.info-active",
+      "button.solid.neutral.neutral-default", "button.solid.neutral.neutral-hover", "button.solid.neutral.neutral-active",
+      "chip.solid.bg-default", "chip.solid.error.bg-default", "chip.solid.alert.bg-default", "chip.solid.success.bg-default", "chip.solid.info.bg-default", "chip.solid.neutral.bg-default",
+      "layer.error-solid", "layer.alert-solid", "layer.success-solid", "layer.info-solid",
+      "background.brand-primary", "background.brand-solid"
+    ] },
+
+    { "rule": "text", "fg": ["text.brand-primary"], "bg": ["button.toned.primary-default", "button.toned.primary-hover", "chip.toned.bg-default", "background.brand-subtle", "background.brand-active"] },
+    { "rule": "text", "fg": ["text.error"], "bg": ["button.toned.error.danger-default", "chip.toned.error.bg-default", "layer.error-toned", "field.error", "support.error-background"] },
+    { "rule": "text", "fg": ["text.alert"], "bg": ["button.toned.alert.alert-default", "chip.toned.alert.bg-default", "layer.alert-toned", "support.alert-background"] },
+    { "rule": "text", "fg": ["text.success"], "bg": ["button.toned.success.success-default", "chip.toned.success.bg-default", "layer.success-toned", "field.success", "support.success-background"] },
+    { "rule": "text", "fg": ["text.info"], "bg": ["button.toned.info.info-default", "chip.toned.info.bg-default", "layer.info-toned", "support.info-background"] },
+    { "rule": "text", "fg": ["text.primary"], "bg": ["button.toned.neutral.neutral-default", "chip.toned.neutral.bg-default", "field.01", "field.02", "field.03", "background.selected", "layer.01-selected"] },
+    { "rule": "text", "fg": ["text.placeholder"], "bg": ["field.01", "field.02", "field.03"] },
+
+    { "rule": "text", "fg": ["support.teal-text"], "bg": ["support.teal-background"] },
+    { "rule": "text", "fg": ["support.violet-text"], "bg": ["support.violet-background"] },
+    { "rule": "text", "fg": ["support.sky-text"], "bg": ["support.sky-background"] },
+    { "rule": "text", "fg": ["support.indigo-text"], "bg": ["support.indigo-background"] },
+    { "rule": "text", "fg": ["support.orange-text"], "bg": ["support.orange-background"] },
+    { "rule": "text", "fg": ["support.fuchsia-text"], "bg": ["support.fuchsia-background"] },
+    { "rule": "text", "fg": ["support.emerald-text"], "bg": ["support.emerald-background"] },
+
+    { "rule": "ui", "fg": ["border.strong", "focus.blue", "focus.black", "focus.brand", "icon.primary", "icon.secondary", "icon.error", "icon.alert", "icon.info", "icon.success", "icon.brand-primary"], "bg": "$surfaces" },
+    { "rule": "ui", "fg": ["icon.on-color"], "bg": ["button.solid.primary-default", "button.solid.error.danger-default", "button.solid.alert.alert-default", "button.solid.success.success-default", "button.solid.info.info-default", "button.solid.neutral.neutral-default"] }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "color": {
+    "brand": {
+      "primary": {
+        "50": {
+          "$type": "color",
+          "$value": "#f5f6fc",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors/brand-primary/50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#e3e7f8",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors/brand-primary/100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#bec8ee",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors/brand-primary/200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#98a7e4",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors/brand-primary/300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#6d83da",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors/brand-primary/400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#405dce",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors/brand-primary/500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#2c46ac",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors/brand-primary/600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#223684",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors/brand-primary/700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#17255b",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors/brand-primary/800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#0f1739",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors/brand-primary/900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#070b1a",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors/brand-primary/950"
+            }
+          }
+        }
+      }
+    },
+    "brand-hover": {
+      "primary": {
+        "50": {
+          "$type": "color",
+          "$value": "#e1e4f6",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors-hover/brand-primary-hover/50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#cfd6f3",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors-hover/brand-primary-hover/100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#a6b3e8",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors-hover/brand-primary-hover/200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#8092de",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors-hover/brand-primary-hover/300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#516bd3",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors-hover/brand-primary-hover/400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#3351c7",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors-hover/brand-primary-hover/500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#2f4bb8",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors-hover/brand-primary-hover/600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#28409c",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors-hover/brand-primary-hover/700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#1c2d6f",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors-hover/brand-primary-hover/800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#172459",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors-hover/brand-primary-hover/900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#10193a",
+          "$extensions": {
+            "com.figma": {
+              "collection": "launch-pad",
+              "variable": "brand-colors-hover/brand-primary-hover/950"
+            }
+          }
+        }
+      }
+    }
+  }
+}

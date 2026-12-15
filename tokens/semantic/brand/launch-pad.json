@@ -1,0 +1,557 @@
+{
+  "focus": {
+    "brand": {
+      "$type": "color",
+      "$value": "{color.brand.primary.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "focus/brand",
+          "mode": "launch-pad"
+        }
+      }
+    }
+  },
+  "background": {
+    "brand-primary": {
+      "$type": "color",
+      "$value": "{color.brand.primary.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "background/background-brand-primary",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-hover": {
+      "$type": "color",
+      "$value": "{color.brand-hover.primary.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "background/background-brand-hover",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-active": {
+      "$type": "color",
+      "$value": "{color.brand.primary.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "background/background-brand-active",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-active-hover": {
+      "$type": "color",
+      "$value": "{color.brand-hover.primary.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "background/background-brand-active-hover",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-secondary": {
+      "$type": "color",
+      "$value": "#ffffff00",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "background/background-brand-secondary",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-accent": {
+      "$type": "color",
+      "$value": "#ffffff00",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "background/background-brand-accent",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-subtle": {
+      "$type": "color",
+      "$value": "{color.brand.primary.50}",
+      "$description": "Lightest brand background (brand 50): highlighted rows, brand icon tiles, subtle brand surfaces.",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "background/background-brand-subtle",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-solid": {
+      "$type": "color",
+      "$value": "{color.brand.primary.500}",
+      "$description": "Solid brand fill (brand 500): progress / loader bars, scroll thumbs, badges, indicators.",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "background/background-brand-solid",
+          "mode": "launch-pad"
+        }
+      }
+    }
+  },
+  "text": {
+    "brand-primary": {
+      "$type": "color",
+      "$value": "{color.brand.primary.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "text/text-brand-primary",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-secondary": {
+      "$type": "color",
+      "$value": "#ffffff00",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "text/text-brand-secondary",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-accent": {
+      "$type": "color",
+      "$value": "#ffffff00",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "text/text-brand-accent",
+          "mode": "launch-pad"
+        }
+      }
+    }
+  },
+  "border": {
+    "brand-dark": {
+      "$type": "color",
+      "$value": "{color.brand.primary.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "border/border-brand-dark",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-subtle": {
+      "$type": "color",
+      "$value": "{color.brand.primary.700}",
+      "$description": "Soft border on a dark brand surface (e.g. sidebar search outline).",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "border/border-brand-subtle",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-solid": {
+      "$type": "color",
+      "$value": "{color.brand.primary.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "border/border-brand-solid",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-toned": {
+      "$type": "color",
+      "$value": "{color.brand.primary.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "border/border-brand-toned",
+          "mode": "launch-pad"
+        }
+      }
+    }
+  },
+  "icon": {
+    "brand-primary": {
+      "$type": "color",
+      "$value": "{color.brand.primary.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "icon/icon-brand-primary",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-primary-bg": {
+      "$type": "color",
+      "$value": "{color.brand.primary.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "icon/icon-brand-primary-bg",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-secondary": {
+      "$type": "color",
+      "$value": "#ffffff00",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "icon/icon-brand-secondary",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-secondary-bg": {
+      "$type": "color",
+      "$value": "#ffffff00",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "icon/icon-brand-secondary-bg",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-accent": {
+      "$type": "color",
+      "$value": "#ffffff00",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "icon/icon-brand-accent",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-accent-bg": {
+      "$type": "color",
+      "$value": "#ffffff00",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "icon/icon-brand-accent-bg",
+          "mode": "launch-pad"
+        }
+      }
+    }
+  },
+  "button": {
+    "solid": {
+      "primary-default": {
+        "$type": "color",
+        "$value": "{color.brand.primary.500}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "button/solid/button-primary-default",
+            "mode": "launch-pad"
+          }
+        }
+      },
+      "primary-hover": {
+        "$type": "color",
+        "$value": "{color.brand-hover.primary.500}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "button/solid/button-primary-hover",
+            "mode": "launch-pad"
+          }
+        }
+      },
+      "primary-active": {
+        "$type": "color",
+        "$value": "{color.brand.primary.700}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "button/solid/button-primary-active",
+            "mode": "launch-pad"
+          }
+        }
+      },
+      "brand-disabled": {
+        "$type": "color",
+        "$value": "{color.brand.primary.100}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "button/solid/button-brand-disabled",
+            "mode": "launch-pad"
+          }
+        }
+      }
+    },
+    "toned": {
+      "primary-default": {
+        "$type": "color",
+        "$value": "{color.brand.primary.100}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "button/toned/button-primary-default",
+            "mode": "launch-pad"
+          }
+        }
+      },
+      "primary-active": {
+        "$type": "color",
+        "$value": "{color.brand.primary.300}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "button/toned/button-primary-active",
+            "mode": "launch-pad"
+          }
+        }
+      },
+      "primary-hover": {
+        "$type": "color",
+        "$value": "{color.brand-hover.primary.200}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "button/toned/button-primary-hover",
+            "mode": "launch-pad"
+          }
+        }
+      }
+    }
+  },
+  "chip": {
+    "solid": {
+      "bg-default": {
+        "$type": "color",
+        "$value": "{color.brand.primary.400}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "chip/solid/chip-bg-default",
+            "mode": "launch-pad"
+          }
+        }
+      },
+      "bg-hover": {
+        "$type": "color",
+        "$value": "{color.brand-hover.primary.400}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "chip/solid/chip-bg-hover",
+            "mode": "launch-pad"
+          }
+        }
+      },
+      "bg-active": {
+        "$type": "color",
+        "$value": "{color.brand.primary.500}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "chip/solid/chip-bg-active",
+            "mode": "launch-pad"
+          }
+        }
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.brand.primary.600}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "chip/solid/chip-border",
+            "mode": "launch-pad"
+          }
+        }
+      }
+    },
+    "toned": {
+      "bg-default": {
+        "$type": "color",
+        "$value": "{color.brand.primary.50}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "chip/toned/chip-bg-default",
+            "mode": "launch-pad"
+          }
+        }
+      },
+      "bg-hover": {
+        "$type": "color",
+        "$value": "{color.brand-hover.primary.100}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "chip/toned/chip-bg-hover",
+            "mode": "launch-pad"
+          }
+        }
+      },
+      "bg-active": {
+        "$type": "color",
+        "$value": "{color.brand.primary.300}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "chip/toned/chip-bg-active",
+            "mode": "launch-pad"
+          }
+        }
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.brand.primary.200}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "chip/toned/chip-border",
+            "mode": "launch-pad"
+          }
+        }
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "primary": {
+        "$type": "fontFamily",
+        "$value": "Manrope",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "fonts/primary-font",
+            "mode": "launch-pad"
+          }
+        }
+      },
+      "secondary": {
+        "$type": "fontFamily",
+        "$value": "Funnel Display",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "fonts/secondary-font",
+            "mode": "launch-pad"
+          }
+        }
+      },
+      "mono": {
+        "$type": "fontFamily",
+        "$value": "DM Mono",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Brand Tokens",
+            "variable": "fonts/mono-font",
+            "mode": "launch-pad"
+          }
+        }
+      }
+    }
+  },
+  "feature": {
+    "has-collapse-icon": {
+      "$type": "boolean",
+      "$value": true,
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "HasCollapseIcon",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "has-language-settings": {
+      "$type": "boolean",
+      "$value": true,
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "HasLanguageSettings",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "has-notification": {
+      "$type": "boolean",
+      "$value": true,
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "HasNotification",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "has-user-details": {
+      "$type": "boolean",
+      "$value": true,
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "HasUserDetails",
+          "mode": "launch-pad"
+        }
+      }
+    }
+  },
+  "link": {
+    "brand-primary": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.500}",
+      "$description": "Link colour per brand. FlowStax uses its brand purple; other brands use the standard link blue.",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "link/link-brand-primary",
+          "mode": "launch-pad"
+        }
+      }
+    },
+    "brand-primary-hover": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.700}",
+      "$description": "Hover colour for link-brand-primary.",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "link/link-brand-primary-hover",
+          "mode": "launch-pad"
+        }
+      }
+    }
+  },
+  "field": {
+    "brand": {
+      "$type": "color",
+      "$value": "{color.brand.primary.800}",
+      "$description": "Field / search background on a dark brand surface (e.g. sidebar search).",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Brand Tokens",
+          "variable": "field/field-brand",
+          "mode": "launch-pad"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  body { font: 12px/1.4 Inter, system-ui, sans-serif; margin: 12px; color: #1e293b; }
+  h1 { font-size: 13px; margin: 0 0 8px; }
+  #status { margin-bottom: 8px; }
+  textarea { width: 100%; height: 280px; font: 11px/1.3 ui-monospace, monospace; box-sizing: border-box; }
+  .row { display: flex; gap: 8px; margin-top: 8px; }
+  button { padding: 6px 12px; border-radius: 6px; border: 1px solid #cbd5e1; background: #fff; cursor: pointer; }
+  button.primary { background: #0f172a; color: #fff; border-color: #0f172a; }
+  .error { color: #ba1717; }
+</style>
+</head>
+<body>
+  <h1>Grow Token Export</h1>
+  <div id="status">Reading variables…</div>
+  <textarea id="out" readonly></textarea>
+  <div class="row">
+    <button class="primary" id="download" disabled>Download</button>
+    <button id="copy" disabled>Copy</button>
+    <button id="close">Close</button>
+  </div>
+<script>
+  let fileName = 'export.json';
+  const out = document.getElementById('out');
+  const status = document.getElementById('status');
+  onmessage = (event) => {
+    const msg = event.data.pluginMessage;
+    if (!msg) return;
+    if (msg.type === 'error') { status.textContent = 'Export failed: ' + msg.message; status.className = 'error'; return; }
+    fileName = msg.fileName;
+    out.value = msg.json;
+    status.textContent = msg.count + ' variables exported. Save as tokens/figma-export/' + fileName + ', then run: npm run tokens';
+    document.getElementById('download').disabled = false;
+    document.getElementById('copy').disabled = false;
+  };
+  document.getElementById('download').onclick = () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([out.value + '\n'], { type: 'application/json' }));
+    a.download = fileName;
+    a.click();
+  };
+  document.getElementById('copy').onclick = () => { out.select(); document.execCommand('copy'); };
+  document.getElementById('close').onclick = () => parent.postMessage({ pluginMessage: { type: 'close' } }, '*');
+</script>
+</body>
+</html>

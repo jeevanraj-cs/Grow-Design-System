@@ -1,0 +1,19 @@
+{
+  "name": "@grow/tokens",
+  "version": "0.0.0",
+  "description": "Grow design tokens: CSS variables, TypeScript and JSON, generated from Figma.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "files": ["dist"],
+  "exports": {
+    "./css": "./dist/css/grow.css",
+    "./json": "./dist/json/tokens.json",
+    ".": "./dist/js/index.js"
+  },
+  "scripts": {
+    "build": "echo \"Phase 1: Style Dictionary build not implemented yet\""
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}

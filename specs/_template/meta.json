@@ -1,0 +1,18 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "ComponentName",
+  "slug": "component-name",
+  "status": "draft",
+  "figma": { "file": "vXvACXdIkny3pptMBxRP4D", "node": "" },
+  "behaviour": { "source": "scratch", "primitive": null },
+  "description": "",
+  "useInstead": [],
+  "props": [
+    { "name": "size", "type": "enum", "values": [], "default": null, "description": "" }
+  ],
+  "slots": [],
+  "events": [],
+  "tokens": [],
+  "a11y": { "role": "", "keyboard": [], "contrastPairs": [] },
+  "platforms": { "vue": "GComponentName", "flutter": "GrowComponentName", "react": "ComponentName" }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@grow/icons",
+  "version": "0.0.0",
+  "description": "Grow icons: SVG source, Vue (and later React) components.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "files": ["dist", "svg"],
+  "scripts": {
+    "build": "echo \"Icon build not implemented yet — icon set to be confirmed\""
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}

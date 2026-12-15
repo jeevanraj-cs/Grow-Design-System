@@ -1,0 +1,31 @@
+{
+  "name": "@grow/vue",
+  "version": "0.0.0",
+  "description": "Grow Design System components for Vue 3.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "files": ["dist"],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "sideEffects": ["*.css"],
+  "scripts": {
+    "build": "echo \"Phase 2: Vite library build not implemented yet\""
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "dependencies": {
+    "@grow/css": "workspace:*",
+    "@grow/tokens": "workspace:*"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}

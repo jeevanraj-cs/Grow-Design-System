@@ -1,0 +1,15 @@
+{
+  "name": "grow-design-system",
+  "private": true,
+  "description": "Grow Design System — tokens, styles and components for Vue, Flutter and React.",
+  "type": "module",
+  "packageManager": "pnpm@10.0.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "tokens:import": "node scripts/figma-colors-to-dtcg.mjs && node scripts/figma-ds-to-dtcg.mjs",
+    "tokens:check": "node scripts/check-contrast.mjs",
+    "tokens": "npm run tokens:import && npm run tokens:check"
+  }
+}

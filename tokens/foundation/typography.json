@@ -1,0 +1,384 @@
+{
+  "font": {
+    "size": {
+      "10": {
+        "$type": "dimension",
+        "$value": {
+          "value": 10,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/10"
+          }
+        }
+      },
+      "12": {
+        "$type": "dimension",
+        "$value": {
+          "value": 12,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/12"
+          }
+        }
+      },
+      "14": {
+        "$type": "dimension",
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/14"
+          }
+        }
+      },
+      "16": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/16"
+          }
+        }
+      },
+      "18": {
+        "$type": "dimension",
+        "$value": {
+          "value": 18,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/18"
+          }
+        }
+      },
+      "20": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/20"
+          }
+        }
+      },
+      "24": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/24"
+          }
+        }
+      },
+      "28": {
+        "$type": "dimension",
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/28"
+          }
+        }
+      },
+      "32": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/32"
+          }
+        }
+      },
+      "36": {
+        "$type": "dimension",
+        "$value": {
+          "value": 36,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/36"
+          }
+        }
+      },
+      "40": {
+        "$type": "dimension",
+        "$value": {
+          "value": 40,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/40"
+          }
+        }
+      },
+      "48": {
+        "$type": "dimension",
+        "$value": {
+          "value": 48,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/48"
+          }
+        }
+      },
+      "56": {
+        "$type": "dimension",
+        "$value": {
+          "value": 56,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/56"
+          }
+        }
+      },
+      "64": {
+        "$type": "dimension",
+        "$value": {
+          "value": 64,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/64"
+          }
+        }
+      },
+      "72": {
+        "$type": "dimension",
+        "$value": {
+          "value": 72,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/72"
+          }
+        }
+      },
+      "80": {
+        "$type": "dimension",
+        "$value": {
+          "value": 80,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/80"
+          }
+        }
+      },
+      "88": {
+        "$type": "dimension",
+        "$value": {
+          "value": 88,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/88"
+          }
+        }
+      },
+      "96": {
+        "$type": "dimension",
+        "$value": {
+          "value": 96,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-size/96"
+          }
+        }
+      }
+    },
+    "style-unclear": {
+      "regular": {
+        "$type": "string",
+        "$value": "0",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-style/regular"
+          }
+        }
+      },
+      "medium": {
+        "$type": "string",
+        "$value": "120%",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-style/medium"
+          }
+        }
+      },
+      "semi-bold": {
+        "$type": "string",
+        "$value": "140%",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-style/semi-bold"
+          }
+        }
+      },
+      "bold": {
+        "$type": "string",
+        "$value": "150%",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-style/bold"
+          }
+        }
+      },
+      "extra-bold": {
+        "$type": "string",
+        "$value": "160%",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-style/extra-bold"
+          }
+        }
+      }
+    },
+    "weight": {
+      "thin": {
+        "$type": "fontWeight",
+        "$value": 100,
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-weight/font-thin"
+          }
+        }
+      },
+      "extralight": {
+        "$type": "fontWeight",
+        "$value": 200,
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-weight/font-extralight"
+          }
+        }
+      },
+      "light": {
+        "$type": "fontWeight",
+        "$value": 300,
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-weight/font-light"
+          }
+        }
+      },
+      "normal": {
+        "$type": "fontWeight",
+        "$value": 400,
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-weight/font-normal"
+          }
+        }
+      },
+      "medium": {
+        "$type": "fontWeight",
+        "$value": 500,
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-weight/font-medium"
+          }
+        }
+      },
+      "semibold": {
+        "$type": "fontWeight",
+        "$value": 600,
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-weight/font-semibold"
+          }
+        }
+      },
+      "bold": {
+        "$type": "fontWeight",
+        "$value": 700,
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-weight/font-bold"
+          }
+        }
+      },
+      "extrabold": {
+        "$type": "fontWeight",
+        "$value": 800,
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-weight/font-extrabold"
+          }
+        }
+      },
+      "black": {
+        "$type": "fontWeight",
+        "$value": 900,
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typograhy",
+            "variable": "font-weight/font-black"
+          }
+        }
+      }
+    }
+  }
+}

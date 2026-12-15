@@ -1,0 +1,2223 @@
+{
+  "focus": {
+    "blue": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "focus/blue",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "black": {
+      "$type": "color",
+      "$value": "{color.neutral.pure.black}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "focus/black",
+          "mode": "light-warm"
+        }
+      }
+    }
+  },
+  "background": {
+    "default": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "background/background",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "hover": {
+      "$type": "color",
+      "$value": "{color.neutral-hover.warm.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "background/background-hover",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "active": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "background/background-active",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "selected": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.200}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "background/background-selected",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "selected-hover": {
+      "$type": "color",
+      "$value": "{color.neutral-hover.warm.200}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "background/background-selected-hover",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "background/background-disabled",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "skeleton": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "background/background-skeleton",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "skeleton-element": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.200}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "background/background-skeleton-element",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "overlay": {
+      "$type": "color",
+      "$value": "{color.neutral.overlay.black-50}",
+      "$description": "Backdrop behind dialogs, drawers and panels (black 50%).",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "background/background-overlay",
+          "mode": "light-warm"
+        }
+      }
+    }
+  },
+  "layer": {
+    "01": {
+      "$type": "color",
+      "$value": "{color.neutral.pure.white}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-01",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "02": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-02",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "03": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-03",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "01-hover": {
+      "$type": "color",
+      "$value": "{color.neutral-hover.warm.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-01-hover",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "02-hover": {
+      "$type": "color",
+      "$value": "{color.neutral-hover.warm.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-02-hover",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "03-hover": {
+      "$type": "color",
+      "$value": "{color.neutral-hover.warm.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-03-hover",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "01-active": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.300}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-01-active",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "02-active": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.400}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-02-active",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "03-active": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-03-active",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "01-selected": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.200}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-01-selected",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "02-selected": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.300}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-02-selected",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "03-selected": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.400}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-03-selected",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "selected-inverted": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.900}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-selected-inverted",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "selected-disabled": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-selected-disabled",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "error-toned": {
+      "$type": "color",
+      "$value": "{color.semantic.red.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-error-toned",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "alert-toned": {
+      "$type": "color",
+      "$value": "{color.semantic.amber.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-alert-toned",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "success-toned": {
+      "$type": "color",
+      "$value": "{color.semantic.green.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-success-toned",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "info-toned": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-info-toned",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "error-solid": {
+      "$type": "color",
+      "$value": "{color.semantic.red.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-error-solid",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "alert-solid": {
+      "$type": "color",
+      "$value": "{color.semantic.amber.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-alert-solid",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "success-solid": {
+      "$type": "color",
+      "$value": "{color.semantic.green.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-success-solid",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "info-solid": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "layer/layer-info-solid",
+          "mode": "light-warm"
+        }
+      }
+    }
+  },
+  "text": {
+    "primary": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.900}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "text/text-primary",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.700}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "text/text-secondary",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "label": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.600}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "text/text-label",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "placeholder": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.400}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "text/text-placeholder",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "on-color": {
+      "$type": "color",
+      "$value": "{color.neutral.pure.white}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "text/text-on-color",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "on-color-disabled": {
+      "$type": "color",
+      "$value": "#ffffffb2",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "text/text-on-color-disabled",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.400}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "text/text-disabled",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "helper": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "text/text-helper",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{color.semantic.red.600}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "text/text-error",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "alert": {
+      "$type": "color",
+      "$value": "{color.semantic.amber.600}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "text/text-alert",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "info": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.600}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "text/text-info",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{color.semantic.green.600}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "text/text-success",
+          "mode": "light-warm"
+        }
+      }
+    }
+  },
+  "border": {
+    "subtle": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.200}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "border/border-subtle",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "strong": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.400}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "border/border-strong",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "tile": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.200}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "border/border-tile",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "inverse": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.900}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "border/border-inverse",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.200}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "border/border-disabled",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{color.semantic.red.400}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "border/border-error",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "alert": {
+      "$type": "color",
+      "$value": "{color.semantic.amber.400}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "border/border-alert",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "info": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.400}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "border/border-info",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{color.semantic.green.400}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "border/border-success",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "on-color": {
+      "$type": "color",
+      "$value": "{color.neutral.pure.white}",
+      "$description": "Border on dark or brand surfaces and images (white).",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "border/border-on-color",
+          "mode": "light-warm"
+        }
+      }
+    }
+  },
+  "field": {
+    "01": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "field/field-01",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "02": {
+      "$type": "color",
+      "$value": "{color.neutral.pure.white}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "field/field-02",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "03": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "field/field-03",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "01-hover": {
+      "$type": "color",
+      "$value": "{color.neutral-hover.warm.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "field/field-01-hover",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "02-hover": {
+      "$type": "color",
+      "$value": "{color.neutral-hover.warm.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "field/field-02-hover",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "03-hover": {
+      "$type": "color",
+      "$value": "{color.neutral-hover.warm.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "field/field-03-hover",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "field/field-disabled",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "focused-blue": {
+      "$type": "color",
+      "$value": "{focus.blue}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "field/field-focused-blue",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "focused-black": {
+      "$type": "color",
+      "$value": "{focus.black}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "field/field-focused-black",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{color.semantic.red.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "field/field-error",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{color.semantic.green.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "field/field-success",
+          "mode": "light-warm"
+        }
+      }
+    }
+  },
+  "link": {
+    "primary": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "link/link-primary",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "primary-hover": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.700}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "link/link-primary-hover",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "link/link-secondary",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "secondary-hover": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "link/link-secondary-hover",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "visited": {
+      "$type": "color",
+      "$value": "{color.supporting.purple.600}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "link/link-visited",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "visited-inverse": {
+      "$type": "color",
+      "$value": "{color.supporting.purple.300}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "link/link-visited-inverse",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.400}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "link/link-disabled",
+          "mode": "light-warm"
+        }
+      }
+    }
+  },
+  "icon": {
+    "primary": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.700}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-primary",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "primary-bg": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.200}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-primary-bg",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-secondary",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "secondary-bg": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-secondary-bg",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "placeholder": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.400}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-placeholder",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "on-color": {
+      "$type": "color",
+      "$value": "{color.neutral.pure.white}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-on-color",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "on-color-disabled": {
+      "$type": "color",
+      "$value": "#ffffffb2",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-on-color-disabled",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.300}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-disabled",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{color.semantic.red.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-error",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "error-bg": {
+      "$type": "color",
+      "$value": "{color.semantic.red.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-error-bg",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "alert": {
+      "$type": "color",
+      "$value": "{color.semantic.amber.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-alert",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "alert-bg": {
+      "$type": "color",
+      "$value": "{color.semantic.amber.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-alert-bg",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "info": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-info",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "info-bg": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-info-bg",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{color.semantic.green.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-success",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "success-bg": {
+      "$type": "color",
+      "$value": "{color.semantic.green.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "icon/icon-success-bg",
+          "mode": "light-warm"
+        }
+      }
+    }
+  },
+  "button": {
+    "neutral-disabled": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "button/button-neutral-disabled",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "focused-blue": {
+      "$type": "color",
+      "$value": "{focus.blue}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "button/button-focused-blue",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "focused-black": {
+      "$type": "color",
+      "$value": "{focus.black}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "button/button-focused-black",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "solid": {
+      "error": {
+        "danger-default": {
+          "$type": "color",
+          "$value": "{color.semantic.red.500}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/error/button-danger-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "danger-hover": {
+          "$type": "color",
+          "$value": "{color.semantic-hover.red.500}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/error/button-danger-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "danger-active": {
+          "$type": "color",
+          "$value": "{color.semantic.red.700}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/error/button-danger-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "alert": {
+        "alert-default": {
+          "$type": "color",
+          "$value": "{color.semantic.amber.500}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/alert/button-alert-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "alert-hover": {
+          "$type": "color",
+          "$value": "{color.semantic-hover.amber.500}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/alert/button-alert-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "alert-active": {
+          "$type": "color",
+          "$value": "{color.semantic.amber.700}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/alert/button-alert-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "success": {
+        "success-default": {
+          "$type": "color",
+          "$value": "{color.semantic.green.500}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/success/button-success-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "success-hover": {
+          "$type": "color",
+          "$value": "{color.semantic-hover.green.500}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/success/button-success-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "success-active": {
+          "$type": "color",
+          "$value": "{color.semantic.green.700}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/success/button-success-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "info": {
+        "info-default": {
+          "$type": "color",
+          "$value": "{color.semantic.blue.500}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/info/button-info-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "info-hover": {
+          "$type": "color",
+          "$value": "{color.semantic-hover.blue.500}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/info/button-info-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "info-active": {
+          "$type": "color",
+          "$value": "{color.semantic.blue.700}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/info/button-info-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "neutral": {
+        "neutral-default": {
+          "$type": "color",
+          "$value": "{color.neutral.warm.800}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/neutral/button-neutral-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "neutral-hover": {
+          "$type": "color",
+          "$value": "{color.neutral-hover.warm.800}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/neutral/button-neutral-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "neutral-active": {
+          "$type": "color",
+          "$value": "{color.neutral.warm.900}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/solid/neutral/button-neutral-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      }
+    },
+    "toned": {
+      "error": {
+        "danger-default": {
+          "$type": "color",
+          "$value": "{color.semantic.red.100}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/error/button-danger-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "danger-hover": {
+          "$type": "color",
+          "$value": "{color.semantic.red.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/error/button-danger-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "danger-active": {
+          "$type": "color",
+          "$value": "{color.semantic.red.300}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/error/button-danger-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "alert": {
+        "alert-default": {
+          "$type": "color",
+          "$value": "{color.semantic.amber.100}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/alert/button-alert-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "alert-hover": {
+          "$type": "color",
+          "$value": "{color.semantic.amber.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/alert/button-alert-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "alert-active": {
+          "$type": "color",
+          "$value": "{color.semantic.amber.300}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/alert/button-alert-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "success": {
+        "success-default": {
+          "$type": "color",
+          "$value": "{color.semantic.green.100}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/success/button-success-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "success-hover": {
+          "$type": "color",
+          "$value": "{color.semantic.green.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/success/button-success-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "success-active": {
+          "$type": "color",
+          "$value": "{color.semantic.green.300}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/success/button-success-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "info": {
+        "info-default": {
+          "$type": "color",
+          "$value": "{color.semantic.blue.100}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/info/button-info-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "info-hover": {
+          "$type": "color",
+          "$value": "{color.semantic.blue.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/info/button-info-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "info-active": {
+          "$type": "color",
+          "$value": "{color.semantic.blue.300}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/info/button-info-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "neutral": {
+        "neutral-default": {
+          "$type": "color",
+          "$value": "{color.neutral.warm.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/neutral/button-neutral-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "neutral-hover": {
+          "$type": "color",
+          "$value": "{color.neutral.warm.300}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/neutral/button-neutral-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "neutral-active": {
+          "$type": "color",
+          "$value": "{color.neutral.warm.400}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "button/toned/neutral/button-neutral-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      }
+    }
+  },
+  "separator": {
+    "subtle": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.200}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "separator/subtle",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "strong": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.400}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "separator/strong",
+          "mode": "light-warm"
+        }
+      }
+    }
+  },
+  "chip": {
+    "solid": {
+      "error": {
+        "bg-default": {
+          "$type": "color",
+          "$value": "{color.semantic.red.400}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/error/chip-bg-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{color.semantic-hover.red.400}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/error/chip-bg-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{color.semantic.red.500}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/error/chip-bg-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "alert": {
+        "bg-default": {
+          "$type": "color",
+          "$value": "{color.semantic.amber.400}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/alert/chip-bg-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{color.semantic-hover.amber.400}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/alert/chip-bg-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{color.semantic.amber.500}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/alert/chip-bg-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "success": {
+        "bg-default": {
+          "$type": "color",
+          "$value": "{color.semantic.green.600}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/success/chip-bg-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{color.semantic-hover.green.600}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/success/chip-bg-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{color.semantic.green.700}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/success/chip-bg-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "info": {
+        "bg-default": {
+          "$type": "color",
+          "$value": "{color.semantic.blue.400}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/info/chip-bg-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{color.semantic-hover.blue.400}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/info/chip-bg-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{color.semantic.blue.500}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/info/chip-bg-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "neutral": {
+        "bg-default": {
+          "$type": "color",
+          "$value": "{color.neutral.warm.800}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/neutral/chip-bg-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{color.neutral-hover.warm.800}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/neutral/chip-bg-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{color.neutral.warm.900}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/neutral/chip-bg-active",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "disabled": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.neutral.grey.100}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/disabled/chip-bg",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.neutral.grey.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/solid/disabled/chip-border",
+              "mode": "light-warm"
+            }
+          }
+        }
+      }
+    },
+    "toned": {
+      "error": {
+        "bg-default": {
+          "$type": "color",
+          "$value": "{color.semantic.red.50}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/error/chip-bg-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{color.semantic.red.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/error/chip-bg-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{color.semantic.red.300}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/error/chip-bg-active",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.semantic.red.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/error/chip-border",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "alert": {
+        "bg-default": {
+          "$type": "color",
+          "$value": "{color.semantic.amber.50}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/alert/chip-bg-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{color.semantic.amber.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/alert/chip-bg-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{color.semantic.amber.300}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/alert/chip-bg-active",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.semantic.amber.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/alert/chip-border",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "success": {
+        "bg-default": {
+          "$type": "color",
+          "$value": "{color.semantic.green.50}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/success/chip-bg-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{color.semantic.green.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/success/chip-bg-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{color.semantic.green.300}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/success/chip-bg-active",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.semantic.green.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/success/chip-border",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "info": {
+        "bg-default": {
+          "$type": "color",
+          "$value": "{color.semantic.blue.50}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/info/chip-bg-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{color.semantic.blue.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/info/chip-bg-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{color.semantic.blue.300}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/info/chip-bg-active",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.semantic.blue.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/info/chip-border",
+              "mode": "light-warm"
+            }
+          }
+        }
+      },
+      "neutral": {
+        "bg-default": {
+          "$type": "color",
+          "$value": "{color.neutral.warm.200}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/neutral/chip-bg-default",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{color.neutral.warm.300}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/neutral/chip-bg-hover",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "bg-active": {
+          "$type": "color",
+          "$value": "{color.neutral.warm.400}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/neutral/chip-bg-active",
+              "mode": "light-warm"
+            }
+          }
+        },
+        "border": {
+          "$type": "color",
+          "$value": "{color.neutral.warm.300}",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Theme Tokens",
+              "variable": "chip/toned/neutral/chip-border",
+              "mode": "light-warm"
+            }
+          }
+        }
+      }
+    }
+  },
+  "support": {
+    "error": {
+      "$type": "color",
+      "$value": "{color.semantic.red.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-error",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "error-background": {
+      "$type": "color",
+      "$value": "{color.semantic.red.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-error-background",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "error-border": {
+      "$type": "color",
+      "$value": "{color.semantic.red.300}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-error-border",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{color.semantic.green.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-success",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "success-background": {
+      "$type": "color",
+      "$value": "{color.semantic.green.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-success-background",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "success-border": {
+      "$type": "color",
+      "$value": "{color.semantic.green.300}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-success-border",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "alert": {
+      "$type": "color",
+      "$value": "{color.semantic.amber.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-alert",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "alert-background": {
+      "$type": "color",
+      "$value": "{color.semantic.amber.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-alert-background",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "alert-border": {
+      "$type": "color",
+      "$value": "{color.semantic.amber.300}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-alert-border",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "info": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-info",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "info-background": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-info-background",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "info-border": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.300}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-info-border",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "teal": {
+      "$type": "color",
+      "$value": "{color.supporting.teal.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-teal",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "teal-background": {
+      "$type": "color",
+      "$value": "{color.supporting.teal.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-teal-background",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "teal-border": {
+      "$type": "color",
+      "$value": "{color.supporting.teal.300}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-teal-border",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "pink": {
+      "$type": "color",
+      "$value": "{color.supporting.pink.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-pink",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "pink-background": {
+      "$type": "color",
+      "$value": "{color.supporting.pink.100}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-pink-background",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "pink-border": {
+      "$type": "color",
+      "$value": "{color.supporting.pink.300}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-pink-border",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "violet": {
+      "$type": "color",
+      "$value": "{color.supporting.violet.500}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-violet",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "violet-background": {
+      "$type": "color",
+      "$value": "{color.supporting.violet.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-violet-background",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "violet-border": {
+      "$type": "color",
+      "$value": "{color.supporting.violet.300}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-violet-border",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "sky-background": {
+      "$type": "color",
+      "$value": "{color.supporting.sky.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-sky-background",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "indigo-background": {
+      "$type": "color",
+      "$value": "{color.supporting.indigo.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-indigo-background",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "orange-background": {
+      "$type": "color",
+      "$value": "{color.supporting.orange.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-orange-background",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "fuchsia-background": {
+      "$type": "color",
+      "$value": "{color.supporting.fuchsia.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-fuchsia-background",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "emerald-background": {
+      "$type": "color",
+      "$value": "{color.supporting.emerald.50}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-emerald-background",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "teal-text": {
+      "$type": "color",
+      "$value": "{color.supporting.teal.700}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-teal-text",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "violet-text": {
+      "$type": "color",
+      "$value": "{color.supporting.violet.700}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-violet-text",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "sky-text": {
+      "$type": "color",
+      "$value": "{color.semantic.blue.700}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-sky-text",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "indigo-text": {
+      "$type": "color",
+      "$value": "{color.supporting.indigo.700}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-indigo-text",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "orange-text": {
+      "$type": "color",
+      "$value": "{color.supporting.orange.700}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-orange-text",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "fuchsia-text": {
+      "$type": "color",
+      "$value": "{color.supporting.fuchsia.700}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-fuchsia-text",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "emerald-text": {
+      "$type": "color",
+      "$value": "{color.semantic.green.700}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-emerald-text",
+          "mode": "light-warm"
+        }
+      }
+    },
+    "neutral-text": {
+      "$type": "color",
+      "$value": "{color.neutral.warm.700}",
+      "$extensions": {
+        "com.figma": {
+          "collection": "Theme Tokens",
+          "variable": "support/support-neutral-text",
+          "mode": "light-warm"
+        }
+      }
+    }
+  }
+}

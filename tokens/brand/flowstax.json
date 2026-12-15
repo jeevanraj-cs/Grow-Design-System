@@ -1,0 +1,232 @@
+{
+  "color": {
+    "brand": {
+      "primary": {
+        "50": {
+          "$type": "color",
+          "$value": "#f5f2fd",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors/brand-primary/50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#e6defb",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors/brand-primary/100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#cab7f7",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors/brand-primary/200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#ad8cf2",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors/brand-primary/300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#531c98",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors/brand-primary/400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#3a037f",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors/brand-primary/500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#2d0263",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors/brand-primary/600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#260254",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors/brand-primary/700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#1a0138",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors/brand-primary/800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#13012a",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors/brand-primary/900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#0d011c",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors/brand-primary/950"
+            }
+          }
+        }
+      }
+    },
+    "brand-hover": {
+      "primary": {
+        "50": {
+          "$type": "color",
+          "$value": "#e4dcfa",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors-hover/brand-primary-hover/50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#d5c7f8",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors-hover/brand-primary-hover/100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#b69bf4",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors-hover/brand-primary-hover/200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#9971ef",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors-hover/brand-primary-hover/300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#43167a",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors-hover/brand-primary-hover/400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#31036b",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors-hover/brand-primary-hover/500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#340272",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors-hover/brand-primary-hover/600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#340372",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors-hover/brand-primary-hover/700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#250154",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors-hover/brand-primary-hover/800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#250252",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors-hover/brand-primary-hover/900"
+            }
+          }
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#1f0243",
+          "$extensions": {
+            "com.figma": {
+              "collection": "flowstax",
+              "variable": "brand-colors-hover/brand-primary-hover/950"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@grow/css",
+  "version": "0.0.0",
+  "description": "Framework-agnostic Grow component styles. Uses @grow/tokens CSS variables only.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "files": ["dist", "src"],
+  "style": "dist/grow.css",
+  "exports": {
+    ".": "./dist/grow.css",
+    "./*": "./dist/components/*.css"
+  },
+  "scripts": {
+    "build": "echo \"Phase 2: component CSS build not implemented yet\""
+  },
+  "dependencies": {
+    "@grow/tokens": "workspace:*"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
