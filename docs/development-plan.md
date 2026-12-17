@@ -1,6 +1,6 @@
 # Grow Design System — development plan
 
-Last updated: 2026-12-15 · Phases 0 and 1 done · **next: Phase 2**
+Last updated: 2026-12-15 · Phases 0 and 1 done · Phase 2 core components 2.1–2.18 done · Phase 3: Tabs, Accordion, Collapsible, Dialog, Combobox, Calendar, Pagination, Stepper, OTP, File Upload, Snackbar, Inline Message, Breadcrumb done (Phase 3 complete), Phase 4: Table, Side Nav, Top Nav done (Phase 4 complete) · **next: Phase 5 (React, AI layer, Code Connect)**
 
 This plan is written so that any developer or AI model (the default coding model is **Claude Sonnet 5.5, medium effort**) can continue the work **without guessing**. When this plan, `AGENTS.md` and the ADRs agree, follow them exactly. When something is not covered, **stop and ask the user** (see §12) instead of inventing.
 
@@ -228,7 +228,7 @@ The library's copy-code buttons already generate snippets with these rules (`app
 
 | Tool | Status on the main dev machine (Windows) | Action |
 |---|---|---|
-| Node | v26 installed (needs ≥ 20) | — |
+| Node | v26 installed (needs ≥ 22.12) | — |
 | pnpm | **not installed** | `corepack enable` then `corepack prepare pnpm@10.0.0 --activate` (or `npm i -g pnpm@10`). Ask the user before installing global tools. |
 | Flutter / Dart | **not installed** | Ask the user to install Flutter ≥ 3.24, or rely on CI. Never claim Dart code compiles without running it. |
 | git | repo with remote `origin` | Commit/push only when asked; branch first. |
@@ -261,37 +261,41 @@ Tick with `[x]` and a date. Do them in order unless the user says otherwise.
 - [x] Guide: Introduction, About, Quickstart, Rules, Colour, Theme (with live theme matrix), Changelog, License (2026-12-15)
 
 ### Phase 2 — Setup (do before any component)
-- [ ] **2.1 Workspace.** Install pnpm (ask first). Root `package.json` keeps the npm scripts; add `"build": "pnpm -r build"`, `"test": "pnpm -r test"`. `pnpm install` works. `.npmrc` with `save-exact=true`.
-- [ ] **2.2 @grow/css build.** `packages/css/src/index.css` imports `components/*.css`; build = concatenate to `dist/grow-components.css` with a small Node script (no dependency). Add Stylelint with `color-no-hex` and a rule banning raw px in components.
-- [ ] **2.3 @grow/vue build.** Vite library mode, `vue` external, `vite-plugin-dts` for types, outputs `dist/index.js`, `dist/index.d.ts`, `dist/style.css` (= @grow/css). Vitest + @vue/test-utils + happy-dom. Pin all versions exactly. Add `reka-ui` (exact) only when the first interactive component starts.
-- [ ] **2.4 Storybook** in `apps/docs` for Vue 3 + Vite, toolbar for product and theme that sets `data-g-product` / `data-g-theme` on `<html>`, loads `grow.css` + `grow-components.css`, `@storybook/addon-a11y`.
-- [ ] **2.5 Flutter setup.** `lib/src/widgets/`, `test/`, analysis options with `flutter_lints`; one smoke test that builds `GrowTheme`.
-- [ ] **2.6 CI** `.github/workflows/ci.yml`: Node 20, pnpm, `npm run tokens:build`, `pnpm -r build`, `pnpm -r test`; contrast check as a separate job with `continue-on-error: true` until the Figma colour fixes land; Flutter job with `subosito/flutter-action` (`flutter test`).
+- [x] (2026-12-15) **2.1 Workspace.** Install pnpm (ask first). Root `package.json` keeps the npm scripts; add `"build": "pnpm -r build"`, `"test": "pnpm -r test"`. `pnpm install` works. `.npmrc` with `save-exact=true`.
+- [x] (2026-12-15) **2.2 @grow/css build.** `packages/css/src/index.css` imports `components/*.css`; build = concatenate to `dist/grow-components.css` with a small Node script (no dependency). Add Stylelint with `color-no-hex` and a rule banning raw px in components.
+- [x] (2026-12-15) **2.3 @grow/vue build.** Vite library mode, `vue` external, `vite-plugin-dts` for types, outputs `dist/index.js`, `dist/index.d.ts`, `dist/style.css` (= @grow/css). Vitest + @vue/test-utils + happy-dom. Pin all versions exactly. Add `reka-ui` (exact) only when the first interactive component starts.
+- [x] (2026-12-15) **2.4 Storybook** in `apps/docs` for Vue 3 + Vite, toolbar for product and theme that sets `data-g-product` / `data-g-theme` on `<html>`, loads `grow.css` + `grow-components.css`, `@storybook/addon-a11y`.
+- [x] (2026-12-15, tests not run — Flutter not installed) **2.5 Flutter setup.** `lib/src/widgets/`, `test/`, analysis options with `flutter_lints`; one smoke test that builds `GrowTheme`.
+- [x] (2026-12-15, workflow not run — needs GitHub) **2.6 CI** `.github/workflows/ci.yml`: Node 22 (vitest 5 needs ≥22.12), pnpm, `npm run tokens:build`, `pnpm -r build`, `pnpm -r test`; contrast check as a separate job with `continue-on-error: true` until the Figma colour fixes land; Flutter job with `subosito/flutter-action` (`flutter test`).
 
 ### Phase 2 — Core components (one per session, in this order)
 | # | Component | slug | Behaviour | Notes |
 |---|---|---|---|---|
-| - [ ] 2.7 | Button | `button` | scratch | sizes 28–64, intents, variants, loading |
-| - [ ] 2.8 | Icon Button | `icon-button` | scratch | requires `aria-label` prop |
-| - [ ] 2.9 | Button Group | `button-group` | scratch | |
-| - [ ] 2.10 | Badge | `badge` | scratch | |
-| - [ ] 2.11 | Count Badge | `count-badge` | scratch | |
-| - [ ] 2.12 | Avatar (+ group) | `avatar` | scratch | `src` / initials fallback |
-| - [ ] 2.13 | Separator | `separator` | scratch | |
-| - [ ] 2.14 | Input / Textarea / Searchbar | `input`, `textarea`, `searchbar` | scratch | shared field CSS |
-| - [ ] 2.15 | Checkbox, Radio, Switch | `checkbox`, `switch` | Reka `Checkbox`, `RadioGroup`, `Switch` | Figma has one set "Form Control - Items" |
-| - [ ] 2.16 | Form Control (label row) | `form-control` | scratch | |
-| - [ ] 2.17 | Tooltip | `tooltip` | Reka `Tooltip` | |
-| - [ ] 2.18 | Card, Metric Card | `card`, `metric-card` | scratch | |
+| - [x] 2.7 (2026-12-15, Flutter not run) | Button | `button` | scratch | sizes 28–64, intents, variants, loading |
+| - [x] 2.8 (2026-12-15, Flutter not run) | Icon Button | `icon-button` | scratch | requires `aria-label` prop |
+| - [x] 2.9 (2026-12-15, Flutter not run) | Button Group | `button-group` | scratch | |
+| - [x] 2.10 (2026-12-15, Flutter not run) | Badge | `badge` | scratch | |
+| - [x] 2.11 (2026-12-15, Flutter not run) | Count Badge | `count-badge` | scratch | |
+| - [x] 2.12 (2026-12-15, Flutter not run) | Avatar (+ group) | `avatar` | scratch | `src` / initials fallback |
+| - [x] 2.13 (2026-12-15, Flutter not run) | Separator | `separator` | scratch | |
+| - [x] 2.14 (2026-12-15, Flutter not run) | Input / Textarea / Searchbar | `input`, `textarea`, `searchbar` | scratch | shared field CSS |
+| - [x] 2.15 (2026-12-15, Flutter not run) | Checkbox, Radio, Switch | `checkbox`, `switch` | Reka `Checkbox`, `RadioGroup`, `Switch` | Figma has one set "Form Control - Items" |
+| - [x] 2.16 (2026-12-15, Flutter not run) | Form Control (label row) | `form-control` | scratch | |
+| - [x] 2.17 (2026-12-15, Flutter not run) | Tooltip | `tooltip` | Reka `Tooltip` | |
+| - [x] 2.18 (2026-12-15, Flutter not run) | Card, Metric Card | `card`, `metric-card` | scratch | |
 
 ### Phase 3 — Interactive components
-- [ ] Tabs (Reka `Tabs`) · Accordion (`Accordion`) · Collapsible (`Collapsible`) · Dialog (`Dialog`) · Combobox (`Combobox`) · Calendar / Date Picker (`Calendar`, `DatePicker`) · Pagination (`Pagination`) · Stepper (`Stepper`) · OTP (`PinInput`) · File Upload (scratch) · Snackbar (`Toast`) · Inline Message (scratch) · Breadcrumb (scratch)
+- [ ] ~~Tabs~~ **done 2026-12-15 (Flutter not run)** · ~~Accordion~~ **done 2026-12-15 (Flutter not run)** · ~~Collapsible~~ **done 2026-12-17 (Flutter not run)** · ~~Dialog~~ **done 2026-12-17 (Flutter not run)** · ~~Combobox~~ **done 2026-12-17 (Flutter not run)** · ~~Calendar~~ **done 2026-12-17 (Flutter not run; date field with pop-up not built)** (`Calendar`, `DatePicker`) · ~~Pagination~~ **done 2026-12-17 (Flutter not run; items-per-page select not built)** · ~~Stepper~~ **done 2026-12-17 (Flutter not run; horizontal only)** · ~~OTP~~ **done 2026-12-17 (Flutter not run)** · ~~File Upload~~ **done 2026-12-17 (Flutter not run; no picker or drop in Flutter)** · ~~Snackbar~~ **done 2026-12-17 (Flutter not run)** · ~~Inline Message~~ **done 2026-12-17 (Flutter not run)** · ~~Breadcrumb~~ **done 2026-12-17 (Flutter not run)**
 
 ### Phase 4 — Data and navigation
-- [ ] Table (TanStack Table, exact version) · Side Nav · Top Nav — review the Figma components with the user first.
+- [x] ~~Table~~ **done 2026-12-17 (Flutter not run; TanStack Table 9.3.1 pinned; core only)** · ~~Side Nav~~ **done 2026-12-17 (Flutter not run; three looks, collapse rail; no mobile drawer)** · ~~Top Nav~~ **done 2026-12-17 (Flutter not run; no notification panel)** — review the Figma components with the user first.
 
 ### Phase 5 — React + AI layer
-- [ ] `@grow/react` on Radix with the same API · `ai/components.json` generated from `specs/*/meta.json` · Figma Code Connect.
+Planned in detail in **`docs/phase-5.md`** (order: 5.0 prerequisites, 5.1 AI layer, 5.2 React in three waves, 5.3 Code Connect). Open questions there must be answered before the step that needs them.
+- [ ] 5.0 ~~Run Flutter once (5.0.1)~~ **done 2026-12-17** · commit Phases 0–4 · ~~validate `meta.json` files against the schema~~ **done 2026-12-17 (`npm run specs:check`)**
+- [x] 5.1 ~~`ai/components.json` + `ai/tokens.json` generated from `specs/*/meta.json`~~ **done 2026-12-17 (`npm run ai`, CI `ai:check`)**
+- [ ] 5.2 `@grow/react` on Radix with the same API (waves W1, W2, W3) · parity script
+- [ ] 5.3 Figma Code Connect
 
 ### Figma (designers — not code tasks; track only)
 - [ ] Colour fixes in `docs/figma-fix-list.md` §A–B (unblocks the contrast check)
