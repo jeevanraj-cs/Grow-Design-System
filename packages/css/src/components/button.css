@@ -1,0 +1,148 @@
+/* Button — spec: specs/button/spec.md. Layout tokens: tokens/component/button.json. */
+.g-button {
+  --_bg: transparent;
+  --_bg-hover: var(--_bg);
+  --_bg-active: var(--_bg);
+  --_fg: var(--g-text-primary);
+  --_bd: transparent;
+  position: relative;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  max-width: 100%;
+  font-family: var(--g-font-family-primary);
+  font-weight: var(--g-font-weight-medium);
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  color: var(--_fg);
+  background: var(--_bg);
+  border: var(--g-button-outlined-border-width) solid var(--_bd);
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+.g-button:where(:not(:disabled, [aria-disabled='true'])):hover { background: var(--_bg-hover); }
+.g-button:where(:not(:disabled, [aria-disabled='true'])):active { background: var(--_bg-active); }
+.g-button:focus-visible { outline: 2px solid var(--g-focus-blue); outline-offset: 2px; }
+
+/* Sizes */
+.g-button--size-28 {
+  height: var(--g-button-size-28-height);
+  padding: var(--g-button-size-28-padding-y) var(--g-button-size-28-padding-x);
+  gap: var(--g-button-size-28-gap);
+  border-radius: var(--g-button-size-28-radius);
+  font-size: var(--g-font-size-12);
+  --_icon: var(--g-button-size-28-icon-size);
+}
+.g-button--size-32 {
+  height: var(--g-button-size-32-height);
+  padding: var(--g-button-size-32-padding-y) var(--g-button-size-32-padding-x);
+  gap: var(--g-button-size-32-gap);
+  border-radius: var(--g-button-size-32-radius);
+  font-size: var(--g-font-size-14);
+  --_icon: var(--g-button-size-32-icon-size);
+}
+.g-button--size-36 {
+  height: var(--g-button-size-36-height);
+  padding: var(--g-button-size-36-padding-y) var(--g-button-size-36-padding-x);
+  gap: var(--g-button-size-36-gap);
+  border-radius: var(--g-button-size-36-radius);
+  font-size: var(--g-font-size-14);
+  --_icon: var(--g-button-size-36-icon-size);
+}
+.g-button--size-40 {
+  height: var(--g-button-size-40-height);
+  padding: var(--g-button-size-40-padding-y) var(--g-button-size-40-padding-x);
+  gap: var(--g-button-size-40-gap);
+  border-radius: var(--g-button-size-40-radius);
+  font-size: var(--g-font-size-14);
+  --_icon: var(--g-button-size-40-icon-size);
+}
+.g-button--size-44 {
+  height: var(--g-button-size-44-height);
+  padding: var(--g-button-size-44-padding-y) var(--g-button-size-44-padding-x);
+  gap: var(--g-button-size-44-gap);
+  border-radius: var(--g-button-size-44-radius);
+  font-size: var(--g-font-size-16);
+  --_icon: var(--g-button-size-44-icon-size);
+}
+.g-button--size-48 {
+  height: var(--g-button-size-48-height);
+  padding: var(--g-button-size-48-padding-y) var(--g-button-size-48-padding-x);
+  gap: var(--g-button-size-48-gap);
+  border-radius: var(--g-button-size-48-radius);
+  font-size: var(--g-font-size-16);
+  --_icon: var(--g-button-size-48-icon-size);
+}
+.g-button--size-56 {
+  height: var(--g-button-size-56-height);
+  padding: var(--g-button-size-56-padding-y) var(--g-button-size-56-padding-x);
+  gap: var(--g-button-size-56-gap);
+  border-radius: var(--g-button-size-56-radius);
+  font-size: var(--g-font-size-18);
+  --_icon: var(--g-button-size-56-icon-size);
+}
+.g-button--size-64 {
+  height: var(--g-button-size-64-height);
+  padding: var(--g-button-size-64-padding-y) var(--g-button-size-64-padding-x);
+  gap: var(--g-button-size-64-gap);
+  border-radius: var(--g-button-size-64-radius);
+  font-size: var(--g-font-size-20);
+  --_icon: var(--g-button-size-64-icon-size);
+}
+
+.g-button__icon,
+.g-button__spinner { display: inline-flex; flex: none; width: var(--_icon); height: var(--_icon); }
+.g-button__icon > * { width: 100%; height: 100%; }
+.g-button__label { overflow: hidden; text-overflow: ellipsis; }
+
+/* Variants x intents. Brand uses the "primary" token names (plan §4). */
+.g-button--solid.g-button--brand { --_bg: var(--g-button-solid-primary-default); --_bg-hover: var(--g-button-solid-primary-hover); --_bg-active: var(--g-button-solid-primary-active); --_fg: var(--g-text-on-color); }
+.g-button--toned.g-button--brand { --_bg: var(--g-button-toned-primary-default); --_bg-hover: var(--g-button-toned-primary-hover); --_bg-active: var(--g-button-toned-primary-active); --_fg: var(--g-text-brand-primary); }
+.g-button--solid.g-button--neutral { --_bg: var(--g-button-solid-neutral-neutral-default); --_bg-hover: var(--g-button-solid-neutral-neutral-hover); --_bg-active: var(--g-button-solid-neutral-neutral-active); --_fg: var(--g-text-on-color); }
+.g-button--toned.g-button--neutral { --_bg: var(--g-button-toned-neutral-neutral-default); --_bg-hover: var(--g-button-toned-neutral-neutral-hover); --_bg-active: var(--g-button-toned-neutral-neutral-active); --_fg: var(--g-text-primary); }
+.g-button--solid.g-button--danger { --_bg: var(--g-button-solid-error-danger-default); --_bg-hover: var(--g-button-solid-error-danger-hover); --_bg-active: var(--g-button-solid-error-danger-active); --_fg: var(--g-text-on-color); }
+.g-button--toned.g-button--danger { --_bg: var(--g-button-toned-error-danger-default); --_bg-hover: var(--g-button-toned-error-danger-hover); --_bg-active: var(--g-button-toned-error-danger-active); --_fg: var(--g-text-primary); }
+.g-button--solid.g-button--warning { --_bg: var(--g-button-solid-alert-alert-default); --_bg-hover: var(--g-button-solid-alert-alert-hover); --_bg-active: var(--g-button-solid-alert-alert-active); --_fg: var(--g-text-on-color); }
+.g-button--toned.g-button--warning { --_bg: var(--g-button-toned-alert-alert-default); --_bg-hover: var(--g-button-toned-alert-alert-hover); --_bg-active: var(--g-button-toned-alert-alert-active); --_fg: var(--g-text-primary); }
+.g-button--solid.g-button--success { --_bg: var(--g-button-solid-success-success-default); --_bg-hover: var(--g-button-solid-success-success-hover); --_bg-active: var(--g-button-solid-success-success-active); --_fg: var(--g-text-on-color); }
+.g-button--toned.g-button--success { --_bg: var(--g-button-toned-success-success-default); --_bg-hover: var(--g-button-toned-success-success-hover); --_bg-active: var(--g-button-toned-success-success-active); --_fg: var(--g-text-primary); }
+.g-button--solid.g-button--info { --_bg: var(--g-button-solid-info-info-default); --_bg-hover: var(--g-button-solid-info-info-hover); --_bg-active: var(--g-button-solid-info-info-active); --_fg: var(--g-text-on-color); }
+.g-button--toned.g-button--info { --_bg: var(--g-button-toned-info-info-default); --_bg-hover: var(--g-button-toned-info-info-hover); --_bg-active: var(--g-button-toned-info-info-active); --_fg: var(--g-text-primary); }
+.g-button--outlined { --_bg: var(--g-layer-01); --_bg-hover: var(--g-layer-01-hover); --_bg-active: var(--g-layer-01-active); --_bd: var(--g-border-strong); --_fg: var(--g-text-primary); }
+.g-button--outlined.g-button--brand { --_fg: var(--g-text-brand-primary); }
+.g-button--ghost { --_bg: transparent; --_bg-hover: var(--g-layer-01-hover); --_bg-active: var(--g-layer-01-active); --_fg: var(--g-text-primary); }
+.g-button--ghost.g-button--brand { --_fg: var(--g-text-brand-primary); }
+
+/* Disabled */
+.g-button:disabled,
+.g-button[aria-disabled='true']:not([data-loading]) { cursor: not-allowed; --_fg: var(--g-text-disabled); }
+.g-button--solid:disabled,
+.g-button--toned:disabled,
+.g-button--solid[aria-disabled='true']:not([data-loading]),
+.g-button--toned[aria-disabled='true']:not([data-loading]) { --_bg: var(--g-button-neutral-disabled); }
+.g-button--solid.g-button--brand:disabled,
+.g-button--solid.g-button--brand[aria-disabled='true']:not([data-loading]) { --_bg: var(--g-button-solid-brand-disabled); }
+.g-button--outlined:disabled,
+.g-button--outlined[aria-disabled='true']:not([data-loading]) { --_bd: var(--g-border-subtle); }
+
+/* Loading: keeps its colours, blocks interaction, spinner replaces the icons. */
+.g-button[data-loading] { cursor: progress; }
+.g-button[data-loading] .g-button__icon { display: none; }
+.g-button__spinner {
+  box-sizing: border-box;
+  border: var(--g-border-width-2) solid currentcolor;
+  border-inline-end-color: transparent;
+  border-radius: 50%;
+  animation: g-button-spin 800ms linear infinite;
+}
+@keyframes g-button-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .g-button { transition: none; }
+  .g-button__spinner { animation-duration: 2400ms; }
+}

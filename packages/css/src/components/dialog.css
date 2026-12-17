@@ -1,0 +1,61 @@
+/* Dialog — spec: specs/dialog/spec.md. Layout tokens: tokens/component/dialog.json (base, header, body, footer). */
+.g-dialog-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000; /* no z-index token yet */
+  background: var(--g-background-overlay);
+  animation: g-dialog-fade 150ms ease;
+}
+
+.g-dialog {
+  position: fixed;
+  z-index: 1001;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: min(calc(100% - var(--g-gap-8)), var(--g-dialog-base-width));
+  max-height: calc(100% - var(--g-gap-8));
+  overflow: hidden;
+  border-radius: var(--g-dialog-base-radius);
+  background: var(--g-layer-01);
+  color: var(--g-text-primary);
+  animation: g-dialog-fade 150ms ease;
+}
+.g-dialog:focus { outline: none; }
+
+.g-dialog__header {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--g-dialog-header-gap);
+  padding: var(--g-dialog-header-padding-top) var(--g-dialog-header-padding-right) var(--g-dialog-header-padding-bottom) var(--g-dialog-header-padding-left);
+  border-bottom: var(--g-border-width-1) solid var(--g-border-subtle);
+}
+.g-dialog__title { flex: 1; min-width: 0; margin: 0; font-size: var(--g-font-size-18); font-weight: var(--g-font-weight-semibold); line-height: 1.25; }
+
+.g-dialog__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--g-dialog-body-gap);
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--g-dialog-body-padding-y) var(--g-dialog-body-padding-x);
+}
+.g-dialog__description { margin: 0; color: var(--g-text-secondary); font-size: var(--g-font-size-14); line-height: 1.4; }
+
+.g-dialog__footer {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--g-dialog-footer-gap);
+  padding: var(--g-dialog-footer-padding-y) var(--g-dialog-footer-padding-x);
+  border-top: var(--g-border-width-1) solid var(--g-border-subtle);
+}
+
+@keyframes g-dialog-fade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .g-dialog-overlay, .g-dialog { animation: none; } }

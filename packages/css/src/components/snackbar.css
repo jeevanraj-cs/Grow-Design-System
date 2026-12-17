@@ -1,0 +1,117 @@
+/* Snackbar — spec: specs/snackbar/spec.md. Layout tokens: tokens/component/snackbar.json (base, side-stroke, loader). */
+.g-snackbar-viewport {
+  position: fixed;
+  z-index: 1100;
+  display: flex;
+  flex-direction: column;
+  gap: var(--g-gap-3);
+  margin: 0;
+  padding: var(--g-gap-4);
+  list-style: none;
+  max-width: 100vw;
+  outline: none;
+}
+.g-snackbar-viewport--bottom-right { right: 0; bottom: 0; align-items: flex-end; }
+.g-snackbar-viewport--bottom-center { bottom: 0; left: 50%; transform: translateX(-50%); align-items: center; }
+.g-snackbar-viewport--top-right { top: 0; right: 0; align-items: flex-end; }
+.g-snackbar-viewport--top-center { top: 0; left: 50%; transform: translateX(-50%); align-items: center; }
+
+.g-snackbar {
+  --_bg: var(--g-layer-01);
+  --_bd: var(--g-border-subtle);
+  --_fg: var(--g-text-primary);
+  --_fg2: var(--g-text-secondary);
+  --_icon: var(--g-icon-brand-primary);
+  --_accent: var(--g-icon-brand-primary);
+  --_duration: 5000ms;
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: var(--g-snackbar-base-gap);
+  max-width: calc(100vw - 2 * var(--g-gap-4));
+  padding: var(--g-snackbar-base-padding-y) var(--g-snackbar-base-padding-x);
+  border: var(--g-border-width-1) solid var(--_bd);
+  border-radius: var(--g-snackbar-base-radius);
+  background: var(--_bg);
+  color: var(--_fg);
+  font-family: var(--g-font-family-primary);
+  font-size: var(--g-font-size-14);
+  overflow: hidden;
+}
+.g-snackbar--error { --_icon: var(--g-icon-error); --_accent: var(--g-support-error); }
+.g-snackbar--warning { --_icon: var(--g-icon-alert); --_accent: var(--g-support-alert); }
+.g-snackbar--success { --_icon: var(--g-icon-success); --_accent: var(--g-support-success); }
+.g-snackbar--info { --_icon: var(--g-icon-info); --_accent: var(--g-support-info); }
+
+/* Toned (default, also the base of loader / side-stroke / solid-icon) */
+.g-snackbar--error:not(.g-snackbar--solid) { --_bg: var(--g-support-error-background); --_bd: var(--g-support-error-border); }
+.g-snackbar--warning:not(.g-snackbar--solid) { --_bg: var(--g-support-alert-background); --_bd: var(--g-support-alert-border); }
+.g-snackbar--success:not(.g-snackbar--solid) { --_bg: var(--g-support-success-background); --_bd: var(--g-support-success-border); }
+.g-snackbar--info:not(.g-snackbar--solid) { --_bg: var(--g-support-info-background); --_bd: var(--g-support-info-border); }
+
+/* Solid */
+.g-snackbar--solid { --_fg: var(--g-text-on-color); --_fg2: var(--g-text-on-color); --_icon: var(--g-icon-on-color); border-color: transparent; }
+.g-snackbar--solid.g-snackbar--error { --_bg: var(--g-chip-solid-error-bg-default); }
+.g-snackbar--solid.g-snackbar--warning { --_bg: var(--g-chip-solid-alert-bg-default); }
+.g-snackbar--solid.g-snackbar--success { --_bg: var(--g-chip-solid-success-bg-default); }
+.g-snackbar--solid.g-snackbar--info { --_bg: var(--g-chip-solid-info-bg-default); }
+
+/* Side stroke */
+.g-snackbar--side-stroke {
+  padding-inline-start: var(--g-snackbar-side-stroke-padding-left);
+  border-start-start-radius: var(--g-snackbar-side-stroke-radius-start);
+  border-end-start-radius: var(--g-snackbar-side-stroke-radius-start);
+}
+.g-snackbar--side-stroke::before { content: ''; position: absolute; inset-block: 0; inset-inline-start: 0; width: var(--g-border-width-4); background: var(--_accent); }
+
+/* Loader: time left, drawn along the bottom edge */
+.g-snackbar--loader::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: var(--g-snackbar-loader-bar-height);
+  background: var(--_accent);
+  transform-origin: left center;
+  animation: g-snackbar-loader var(--_duration) linear forwards;
+}
+.g-snackbar--persistent::after { animation: none; }
+.g-snackbar--loader:hover::after, .g-snackbar--loader:focus-within::after { animation-play-state: paused; }
+@keyframes g-snackbar-loader { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+
+.g-snackbar__icon { display: inline-flex; flex: none; color: var(--_icon); }
+.g-snackbar__icon > svg { width: var(--g-snackbar-base-close-icon-size); height: var(--g-snackbar-base-close-icon-size); }
+.g-snackbar--solid-icon .g-snackbar__icon { align-items: center; justify-content: center; border-radius: 50%; background: var(--_accent); color: var(--g-icon-on-color); padding: var(--g-gap-1); }
+.g-snackbar--solid-icon .g-snackbar__icon > svg { width: var(--g-icon-size-16); height: var(--g-icon-size-16); }
+
+.g-snackbar__text { display: flex; flex: 1; flex-direction: column; gap: var(--g-gap-1); min-width: 0; }
+.g-snackbar__title { margin: 0; font-weight: var(--g-font-weight-semibold); }
+.g-snackbar__description { margin: 0; color: var(--_fg2); font-size: var(--g-font-size-12); }
+.g-snackbar__title + .g-snackbar__description { color: var(--_fg2); }
+
+.g-snackbar__actions { display: flex; flex: none; align-items: center; gap: var(--g-snackbar-base-actions-gap); }
+.g-snackbar__action, .g-snackbar__close {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
+  border-radius: var(--g-radius-sm);
+}
+.g-snackbar__action { gap: var(--g-snackbar-base-button-gap); font-weight: var(--g-font-weight-semibold); text-decoration: underline; }
+.g-snackbar__action--secondary { font-weight: var(--g-font-weight-normal); text-decoration: none; }
+.g-snackbar__close > svg { width: var(--g-snackbar-base-close-icon-size); height: var(--g-snackbar-base-close-icon-size); }
+.g-snackbar__action:focus-visible, .g-snackbar__close:focus-visible { outline: 2px solid var(--g-focus-blue); outline-offset: 2px; }
+
+.g-snackbar[data-state='open'] { animation: g-snackbar-in 180ms ease-out; }
+.g-snackbar[data-state='closed'] { animation: g-snackbar-out 120ms ease-in forwards; }
+.g-snackbar[data-swipe='move'] { transform: translateX(var(--reka-toast-swipe-move-x)); }
+.g-snackbar[data-swipe='cancel'] { transform: translateX(0); transition: transform 150ms ease-out; }
+@keyframes g-snackbar-in { from { opacity: 0; transform: translateY(var(--g-gap-2)); } to { opacity: 1; transform: translateY(0); } }
+@keyframes g-snackbar-out { from { opacity: 1; } to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .g-snackbar, .g-snackbar::after { animation: none !important; transition: none !important; } }

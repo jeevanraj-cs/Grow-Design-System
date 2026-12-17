@@ -1,0 +1,38 @@
+/* Count Badge — spec: specs/count-badge/spec.md. Layout tokens: tokens/component/count-badge.json. */
+.g-count-badge {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.5em;
+  font-family: var(--g-font-family-primary);
+  font-weight: var(--g-font-weight-medium);
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--g-text-on-color);
+  background: var(--g-background-brand-primary);
+}
+
+.g-count-badge--size-s {
+  padding-inline: var(--g-count-badge-size-s-padding-x);
+  border-radius: var(--g-count-badge-size-s-radius);
+  font-size: var(--g-font-size-10);
+}
+.g-count-badge--size-m {
+  padding-inline: var(--g-count-badge-size-m-padding-x);
+  border-radius: var(--g-count-badge-size-m-radius);
+  font-size: var(--g-font-size-12);
+}
+.g-count-badge--size-l {
+  padding-inline: var(--g-count-badge-size-l-padding-x);
+  border-radius: var(--g-count-badge-size-l-radius);
+  font-size: var(--g-font-size-12);
+}
+.g-count-badge--size-xl {
+  padding-inline: var(--g-count-badge-size-xl-padding-x);
+  border-radius: var(--g-count-badge-size-xl-radius);
+  font-size: var(--g-font-size-14);
+}
+
+.g-count-badge--fully-rounded { border-radius: var(--g-radius-full); }

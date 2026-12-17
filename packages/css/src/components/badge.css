@@ -1,0 +1,67 @@
+/* Badge — spec: specs/badge/spec.md. Layout tokens: tokens/component/badge.json. */
+.g-badge {
+  --_bg: transparent;
+  --_fg: var(--g-text-primary);
+  --_bd: transparent;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  font-family: var(--g-font-family-primary);
+  font-weight: var(--g-font-weight-medium);
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--_fg);
+  background: var(--_bg);
+  border: var(--g-border-width-1) solid var(--_bd);
+}
+
+/* Sizes */
+.g-badge--size-s {
+  padding: var(--g-badge-size-s-padding-y) var(--g-badge-size-s-padding-x);
+  gap: var(--g-badge-size-s-gap);
+  border-radius: var(--g-badge-size-s-radius);
+  font-size: var(--g-font-size-10);
+  --_icon: var(--g-badge-size-s-icon-size);
+}
+.g-badge--size-m {
+  padding: var(--g-badge-size-m-padding-y) var(--g-badge-size-m-padding-x);
+  gap: var(--g-badge-size-m-gap);
+  border-radius: var(--g-badge-size-m-radius);
+  font-size: var(--g-font-size-12);
+  --_icon: var(--g-badge-size-m-icon-size);
+}
+.g-badge--size-l {
+  padding: var(--g-badge-size-l-padding-y) var(--g-badge-size-l-padding-x);
+  gap: var(--g-badge-size-l-gap);
+  border-radius: var(--g-badge-size-l-radius);
+  font-size: var(--g-font-size-14);
+  --_icon: var(--g-badge-size-l-icon-size);
+}
+.g-badge--size-xl {
+  padding: var(--g-badge-size-xl-padding-y) var(--g-badge-size-xl-padding-x);
+  gap: var(--g-badge-size-xl-gap);
+  border-radius: var(--g-badge-size-xl-radius);
+  font-size: var(--g-font-size-16);
+  --_icon: var(--g-badge-size-xl-icon-size);
+}
+.g-badge--rounded { border-radius: var(--g-badge-rounded-radius); }
+
+.g-badge__icon { display: inline-flex; flex: none; width: var(--_icon); height: var(--_icon); }
+.g-badge__icon > * { width: 100%; height: 100%; }
+.g-badge__label { overflow: hidden; text-overflow: ellipsis; }
+
+/* Variants x intents. Brand uses the unprefixed chip tokens (plan §4). */
+.g-badge--solid.g-badge--brand { --_bg: var(--g-chip-solid-bg-default); --_fg: var(--g-text-on-color); }
+.g-badge--toned.g-badge--brand { --_bg: var(--g-chip-toned-bg-default); --_bd: var(--g-chip-toned-border); --_fg: var(--g-text-brand-primary); }
+.g-badge--solid.g-badge--neutral { --_bg: var(--g-chip-solid-neutral-bg-default); --_fg: var(--g-text-on-color); }
+.g-badge--toned.g-badge--neutral { --_bg: var(--g-chip-toned-neutral-bg-default); --_bd: var(--g-chip-toned-neutral-border); --_fg: var(--g-text-primary); }
+.g-badge--solid.g-badge--danger { --_bg: var(--g-chip-solid-error-bg-default); --_fg: var(--g-text-on-color); }
+.g-badge--toned.g-badge--danger { --_bg: var(--g-chip-toned-error-bg-default); --_bd: var(--g-chip-toned-error-border); --_fg: var(--g-text-primary); }
+.g-badge--solid.g-badge--warning { --_bg: var(--g-chip-solid-alert-bg-default); --_fg: var(--g-text-on-color); }
+.g-badge--toned.g-badge--warning { --_bg: var(--g-chip-toned-alert-bg-default); --_bd: var(--g-chip-toned-alert-border); --_fg: var(--g-text-primary); }
+.g-badge--solid.g-badge--success { --_bg: var(--g-chip-solid-success-bg-default); --_fg: var(--g-text-on-color); }
+.g-badge--toned.g-badge--success { --_bg: var(--g-chip-toned-success-bg-default); --_bd: var(--g-chip-toned-success-border); --_fg: var(--g-text-primary); }
+.g-badge--solid.g-badge--info { --_bg: var(--g-chip-solid-info-bg-default); --_fg: var(--g-text-on-color); }
+.g-badge--toned.g-badge--info { --_bg: var(--g-chip-toned-info-bg-default); --_bd: var(--g-chip-toned-info-border); --_fg: var(--g-text-primary); }

@@ -1,0 +1,24 @@
+/* Tooltip — spec: specs/tooltip/spec.md. Layout tokens: tokens/component/tooltip.json.
+   Reka renders the content in a portal on <body>, so the .g-tooltip rules do not depend on the parent. */
+.g-tooltip {
+  --_bg: var(--g-layer-selected-inverted);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: var(--g-gap-1);
+  max-width: var(--g-tooltip-base-max-width);
+  padding: var(--g-tooltip-base-padding-y) var(--g-tooltip-base-padding-x);
+  border-radius: var(--g-tooltip-base-radius);
+  background: var(--_bg);
+  color: var(--g-layer-01); /* the page surface colour is the exact inverse of layer-selected-inverted in every theme */
+  font-size: var(--g-font-size-12);
+  line-height: 1.25;
+  z-index: 1000; /* no z-index token yet */
+  animation: g-tooltip-in 120ms ease;
+}
+.g-tooltip__title { font-size: var(--g-font-size-14); font-weight: var(--g-font-weight-medium); }
+.g-tooltip__description { font-weight: var(--g-font-weight-normal); }
+.g-tooltip__arrow { fill: var(--_bg); }
+
+@keyframes g-tooltip-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .g-tooltip { animation: none; } }

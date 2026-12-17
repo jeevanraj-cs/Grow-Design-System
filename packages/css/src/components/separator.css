@@ -1,0 +1,13 @@
+/* Separator — spec: specs/separator/spec.md. Layout token: tokens/component/separator.json. */
+.g-separator {
+  --_color: var(--g-separator-subtle);
+  box-sizing: border-box;
+  flex: none;
+  margin: 0;
+  border: 0;
+  background: var(--_color);
+}
+.g-separator--strong { --_color: var(--g-separator-strong); }
+
+.g-separator--horizontal { width: 100%; height: var(--g-border-width-1); }
+.g-separator--vertical { width: var(--g-border-width-1); height: var(--g-separator-vertical-length); }

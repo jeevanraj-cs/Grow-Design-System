@@ -1,0 +1,29 @@
+/* Inline Message — spec: specs/inline-message/spec.md. Layout tokens: tokens/component/inline-message.json (size-s / m / l). */
+.g-inline-message {
+  --_gap: var(--g-inline-message-size-m-gap);
+  --_box: var(--g-inline-message-size-m-icon-box);
+  --_icon: var(--g-inline-message-size-m-icon-size);
+  --_text-gap: var(--g-inline-message-size-m-text-gap);
+  --_fs: var(--g-font-size-14);
+  --_fs2: var(--g-font-size-12);
+  --_color: var(--g-text-info);
+  --_icon-color: var(--g-icon-info);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--_gap);
+  margin: 0;
+  font-family: var(--g-font-family-primary);
+  font-size: var(--_fs);
+  color: var(--_color);
+}
+.g-inline-message--s { --_gap: var(--g-inline-message-size-s-gap); --_box: var(--g-inline-message-size-s-icon-box); --_icon: var(--g-inline-message-size-s-icon-size); --_text-gap: var(--g-inline-message-size-s-text-gap); --_fs: var(--g-font-size-12); }
+.g-inline-message--l { --_gap: var(--g-inline-message-size-l-gap); --_box: var(--g-inline-message-size-l-icon-box); --_icon: var(--g-inline-message-size-l-icon-size); --_text-gap: var(--g-inline-message-size-l-text-gap); --_fs: var(--g-font-size-16); --_fs2: var(--g-font-size-14); }
+.g-inline-message--success { --_color: var(--g-text-success); --_icon-color: var(--g-icon-success); }
+.g-inline-message--error { --_color: var(--g-text-error); --_icon-color: var(--g-icon-error); }
+.g-inline-message--warning { --_color: var(--g-text-alert); --_icon-color: var(--g-icon-alert); }
+
+.g-inline-message__icon { display: inline-flex; flex: none; align-items: center; justify-content: center; width: var(--_box); height: var(--_box); color: var(--_icon-color); }
+.g-inline-message__icon > svg { width: var(--_icon); height: var(--_icon); }
+.g-inline-message__text { display: flex; flex-direction: column; gap: var(--_text-gap); min-width: 0; padding-block: calc((var(--_box) - var(--_fs) * 1.4) / 2); }
+.g-inline-message__title { font-size: var(--_fs); font-weight: var(--g-font-weight-medium); line-height: 1.4; }
+.g-inline-message__description { font-size: var(--_fs2); line-height: 1.4; color: var(--g-text-secondary); }

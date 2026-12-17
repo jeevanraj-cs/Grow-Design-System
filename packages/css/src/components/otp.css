@@ -1,0 +1,15 @@
+/* OTP — spec: specs/otp/spec.md. Layout tokens: tokens/component/otp.json (base). The cells are .g-field boxes sized like Input. */
+.g-otp { display: flex; flex-direction: column; gap: var(--g-otp-base-section-gap); font-family: var(--g-font-family-primary); color: var(--g-text-primary); }
+.g-otp__header { display: flex; flex-direction: column; gap: var(--g-gap-1); }
+.g-otp__label { font-size: var(--g-font-size-14); font-weight: var(--g-font-weight-medium); }
+.g-otp__description { font-size: var(--g-font-size-12); color: var(--g-text-secondary); }
+.g-otp__cells { display: flex; gap: var(--g-otp-base-gap); }
+
+.g-otp__cell { padding: 0; justify-content: center; text-align: center; }
+.g-otp__cell.g-input--size-s { width: var(--g-input-size-s-height); min-width: 0; }
+.g-otp__cell.g-input--size-m { width: var(--g-input-size-m-height); min-width: 0; }
+.g-otp__cell.g-input--size-l { width: var(--g-input-size-l-height); min-width: 0; font-size: var(--g-font-size-20); }
+.g-otp__cell.g-input--size-xl { width: var(--g-input-size-xl-height); min-width: 0; font-size: var(--g-font-size-20); }
+.g-otp__cell { outline: none; }
+.g-otp__cell:focus { --_bd: var(--g-field-focused-blue); outline: 2px solid var(--g-field-focused-blue); outline-offset: 0; }
+.g-otp__cell:disabled { --_bg: var(--g-field-disabled); --_bd: var(--g-border-disabled); --_fg: var(--g-text-disabled); cursor: not-allowed; }

@@ -1,0 +1,23 @@
+/* Button Group — spec: specs/button-group/spec.md.
+   Joins .g-button / .g-icon-button children. Inner corners are square, outer corners use the group radius. */
+.g-button-group {
+  display: inline-flex;
+  align-items: stretch;
+  max-width: 100%;
+}
+
+.g-button-group > .g-button { border-radius: 0; }
+.g-button-group > .g-button:first-child {
+  border-start-start-radius: var(--g-button-group-base-radius);
+  border-end-start-radius: var(--g-button-group-base-radius);
+}
+.g-button-group > .g-button:last-child {
+  border-start-end-radius: var(--g-button-group-base-radius);
+  border-end-end-radius: var(--g-button-group-base-radius);
+}
+
+/* Outlined: overlap borders so neighbours share one line. Others: a divider in the page background. */
+.g-button-group > .g-button:not(:first-child) { margin-inline-start: calc(-1 * var(--g-button-outlined-border-width)); }
+.g-button-group > .g-button:not(:first-child):not(.g-button--outlined) { border-inline-start-color: var(--g-background); }
+.g-button-group > .g-button:hover,
+.g-button-group > .g-button:focus-visible { z-index: 1; }

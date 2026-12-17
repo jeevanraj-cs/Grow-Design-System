@@ -1,0 +1,37 @@
+/* Collapsible — spec: specs/collapsible/spec.md. Layout tokens: tokens/component/collapsible.json (base-*). */
+.g-collapsible { display: flex; flex-direction: column; gap: var(--g-collapsible-base-gap); width: 100%; }
+
+.g-collapsible__header { display: flex; align-items: center; justify-content: space-between; gap: var(--g-collapsible-base-trigger-gap); padding: 0 var(--g-collapsible-base-trigger-padding-x); }
+.g-collapsible__title { margin: 0; font-size: var(--g-font-size-14); font-weight: var(--g-font-weight-semibold); line-height: 1.25; color: var(--g-text-primary); }
+
+.g-collapsible__trigger {
+  all: unset;
+  box-sizing: border-box;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: var(--g-icon-size-16);
+  height: var(--g-icon-size-16);
+  color: var(--g-icon-secondary);
+  cursor: pointer;
+  border-radius: var(--g-radius-sm);
+}
+.g-collapsible__trigger:hover:not([data-disabled]) { color: var(--g-icon-primary); }
+.g-collapsible__trigger:focus-visible { outline: 2px solid var(--g-focus-blue); outline-offset: 2px; }
+.g-collapsible__trigger[data-disabled] { color: var(--g-icon-disabled); cursor: not-allowed; }
+.g-collapsible__chevron { width: 100%; height: 100%; transition: transform 150ms ease; }
+.g-collapsible__trigger[data-state='open'] .g-collapsible__chevron { transform: rotate(180deg); }
+
+.g-collapsible__preview { display: flex; flex-direction: column; gap: var(--g-collapsible-base-gap); }
+.g-collapsible__content { overflow: hidden; }
+.g-collapsible__content[data-state='open'] { animation: g-collapsible-down 150ms ease; }
+.g-collapsible__content[data-state='closed'] { animation: g-collapsible-up 150ms ease; }
+.g-collapsible__body { display: flex; flex-direction: column; gap: var(--g-collapsible-base-gap); }
+
+@keyframes g-collapsible-down { from { height: 0; } to { height: var(--reka-collapsible-content-height); } }
+@keyframes g-collapsible-up { from { height: var(--reka-collapsible-content-height); } to { height: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .g-collapsible__content[data-state] { animation: none; }
+  .g-collapsible__chevron { transition: none; }
+}

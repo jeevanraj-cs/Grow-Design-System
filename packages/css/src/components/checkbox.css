@@ -1,0 +1,99 @@
+/* Checkbox, Radio and Switch share this file's "control" box — spec: specs/checkbox/spec.md.
+   Layout tokens: tokens/component/checkbox.json (box) and switch.json. */
+.g-checkbox,
+.g-radio {
+  --_bg: var(--g-field-01);
+  --_bd: var(--g-border-strong);
+  --_fg: var(--g-icon-on-color);
+  all: unset;
+  box-sizing: border-box;
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: var(--_size);
+  height: var(--_size);
+  color: var(--_fg);
+  background: var(--_bg);
+  border: var(--_bw) solid var(--_bd);
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+.g-checkbox { border-radius: var(--_radius); }
+.g-radio { border-radius: var(--g-radius-full); }
+
+.g-checkbox--size-20, .g-radio--size-20 {
+  --_size: var(--g-checkbox-size-20-size); --_radius: var(--g-checkbox-size-20-radius); --_bw: var(--g-checkbox-size-20-border-width);
+}
+.g-checkbox--size-24, .g-radio--size-24 {
+  --_size: var(--g-checkbox-size-24-size); --_radius: var(--g-checkbox-size-24-radius); --_bw: var(--g-checkbox-size-24-border-width);
+}
+
+.g-checkbox:hover:not([data-disabled]), .g-radio:hover:not([data-disabled]) { --_bg: var(--g-field-01-hover); }
+
+.g-checkbox[data-state='checked'], .g-checkbox[data-state='indeterminate'], .g-radio[data-state='checked'] {
+  --_bg: var(--g-background-brand-primary);
+  --_bd: var(--g-background-brand-primary);
+}
+.g-checkbox[data-state='checked']:hover:not([data-disabled]), .g-checkbox[data-state='indeterminate']:hover:not([data-disabled]), .g-radio[data-state='checked']:hover:not([data-disabled]) {
+  --_bg: var(--g-button-solid-primary-hover);
+  --_bd: var(--g-button-solid-primary-hover);
+}
+.g-checkbox[data-state='checked']:active:not([data-disabled]), .g-checkbox[data-state='indeterminate']:active:not([data-disabled]), .g-radio[data-state='checked']:active:not([data-disabled]) {
+  --_bg: var(--g-button-solid-primary-active);
+  --_bd: var(--g-button-solid-primary-active);
+}
+
+.g-checkbox[data-disabled], .g-radio[data-disabled] { --_bg: var(--g-field-disabled); --_bd: var(--g-border-disabled); --_fg: var(--g-icon-on-color-disabled); cursor: not-allowed; }
+.g-checkbox[data-disabled][data-state='checked'], .g-checkbox[data-disabled][data-state='indeterminate'], .g-radio[data-disabled][data-state='checked'] { --_bg: var(--g-button-solid-brand-disabled); --_bd: var(--g-button-solid-brand-disabled); }
+
+.g-checkbox:focus-visible, .g-radio:focus-visible, .g-switch:focus-visible { outline: 2px solid var(--g-focus-blue); outline-offset: 2px; }
+
+.g-control__indicator { display: grid; place-items: center; width: 100%; height: 100%; }
+.g-checkbox__icon { width: 70%; height: 70%; }
+.g-radio__dot { width: 40%; height: 40%; border-radius: var(--g-radius-full); background: currentcolor; }
+
+/* Invalid */
+.g-checkbox[data-invalid], .g-radio[data-invalid] { --_bd: var(--g-border-error); }
+
+/* Switch */
+.g-switch {
+  --_track: var(--g-border-strong);
+  all: unset;
+  box-sizing: border-box;
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  width: var(--_width);
+  height: var(--_height);
+  padding: calc((var(--_height) - var(--_thumb)) / 2);
+  border-radius: var(--g-radius-full);
+  background: var(--_track);
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+.g-switch--size-20 { --_width: var(--g-switch-size-20-width); --_height: var(--g-switch-size-20-height); --_thumb: var(--g-switch-size-20-thumb-size); }
+.g-switch--size-24 { --_width: var(--g-switch-size-24-width); --_height: var(--g-switch-size-24-height); --_thumb: var(--g-switch-size-24-thumb-size); }
+.g-switch[data-state='checked'] { --_track: var(--g-background-brand-primary); }
+.g-switch:hover:not([data-disabled])[data-state='checked'] { --_track: var(--g-button-solid-primary-hover); }
+.g-switch:active:not([data-disabled])[data-state='checked'] { --_track: var(--g-button-solid-primary-active); }
+.g-switch[data-disabled] { --_track: var(--g-border-disabled); cursor: not-allowed; }
+.g-switch[data-disabled][data-state='checked'] { --_track: var(--g-button-solid-brand-disabled); }
+
+.g-switch__thumb {
+  display: block;
+  width: var(--_thumb);
+  height: var(--_thumb);
+  border-radius: var(--g-radius-full);
+  background: var(--g-layer-01);
+  transition: transform 120ms ease;
+}
+.g-switch__thumb[data-state='checked'] { transform: translateX(calc(var(--_width) - var(--_height))); }
+
+@media (prefers-reduced-motion: reduce) {
+  .g-checkbox, .g-radio, .g-switch, .g-switch__thumb { transition: none; }
+}
+
+/* Radio group layout: not in Figma; spacing uses the Form Control item gap (gap.3). */
+.g-radio-group { display: flex; flex-direction: column; gap: var(--g-gap-3); }
+.g-radio-group--horizontal { flex-direction: row; flex-wrap: wrap; }

@@ -1,0 +1,41 @@
+/* Textarea — spec: specs/textarea/spec.md. Layout tokens: tokens/component/textarea.json. */
+.g-textarea--size-s {
+  --_pad-y: var(--g-textarea-size-s-padding-y);
+  --_pad-x: var(--g-textarea-size-s-padding-x);
+  --_radius: var(--g-textarea-size-s-radius);
+  width: var(--g-input-size-s-width);
+  min-width: var(--g-input-size-s-min-width);
+  min-height: var(--g-textarea-size-s-min-height);
+  align-items: flex-start;
+  font-size: var(--g-font-size-12);
+}
+.g-textarea--size-m {
+  --_pad-y: var(--g-textarea-size-m-padding-y);
+  --_pad-x: var(--g-textarea-size-m-padding-x);
+  --_radius: var(--g-textarea-size-m-radius);
+  width: var(--g-input-size-m-width);
+  min-width: var(--g-input-size-m-min-width);
+  min-height: var(--g-textarea-size-m-min-height);
+  align-items: flex-start;
+  font-size: var(--g-font-size-14);
+}
+.g-textarea--size-l {
+  --_pad-y: var(--g-textarea-size-l-padding-y);
+  --_pad-x: var(--g-textarea-size-l-padding-x);
+  --_radius: var(--g-textarea-size-l-radius);
+  width: var(--g-input-size-l-width);
+  min-width: var(--g-input-size-l-min-width);
+  min-height: var(--g-textarea-size-l-min-height);
+  align-items: flex-start;
+  font-size: var(--g-font-size-14);
+}
+.g-textarea--size-xl {
+  --_pad-y: var(--g-textarea-size-xl-padding-y);
+  --_pad-x: var(--g-textarea-size-xl-padding-x);
+  --_radius: var(--g-textarea-size-xl-radius);
+  width: var(--g-input-size-xl-width);
+  min-width: var(--g-input-size-xl-min-width);
+  min-height: var(--g-textarea-size-xl-min-height);
+  align-items: flex-start;
+  font-size: var(--g-font-size-16);
+}

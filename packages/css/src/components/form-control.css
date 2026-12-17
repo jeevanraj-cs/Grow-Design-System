@@ -1,0 +1,40 @@
+/* Form Control — spec: specs/form-control/spec.md. Tokens: tokens/component/input.json (label-gap, hint-gap, hint-icon-size)
+   and form-control.json (item gap). */
+.g-form-control {
+  --_font-size: var(--g-font-size-14);
+  --_hint-size: var(--g-font-size-12);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--_label-gap);
+  max-width: 100%;
+}
+.g-form-control--size-s { --_label-gap: var(--g-input-size-s-label-gap); --_hint-gap: var(--g-input-size-s-hint-gap); --_hint-icon: var(--g-input-size-s-hint-icon-size); --_font-size: var(--g-font-size-12); }
+.g-form-control--size-m { --_label-gap: var(--g-input-size-m-label-gap); --_hint-gap: var(--g-input-size-m-hint-gap); --_hint-icon: var(--g-input-size-m-hint-icon-size); }
+.g-form-control--size-l { --_label-gap: var(--g-input-size-l-label-gap); --_hint-gap: var(--g-input-size-l-hint-gap); --_hint-icon: var(--g-input-size-l-hint-icon-size); --_hint-size: var(--g-font-size-14); }
+.g-form-control--size-xl { --_label-gap: var(--g-input-size-xl-label-gap); --_hint-gap: var(--g-input-size-xl-hint-gap); --_hint-icon: var(--g-input-size-xl-hint-icon-size); --_font-size: var(--g-font-size-16); --_hint-size: var(--g-font-size-14); }
+
+.g-form-control__label-row { display: flex; align-items: center; gap: var(--g-gap-1); font-size: var(--_font-size); line-height: 1.25; }
+.g-form-control__label { color: var(--g-text-label); font-weight: var(--g-font-weight-medium); }
+.g-form-control__mandatory { margin-inline-start: var(--g-gap-1); color: var(--g-text-error); }
+.g-form-control__optional { margin-inline-start: var(--g-gap-1); color: var(--g-text-helper); font-weight: var(--g-font-weight-normal); }
+.g-form-control__info { display: inline-flex; color: var(--g-icon-info); }
+.g-form-control--disabled .g-form-control__label { color: var(--g-text-disabled); }
+
+.g-form-control__hint-row { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--g-gap-3); align-self: stretch; margin-top: calc(var(--_hint-gap) - var(--_label-gap)); font-size: var(--_hint-size); }
+.g-form-control__hint { display: flex; align-items: flex-start; gap: var(--_hint-gap); margin: 0; color: var(--g-text-helper); line-height: 1.25; }
+.g-form-control__hint--error { color: var(--g-text-error); }
+.g-form-control__hint-icon { flex: none; width: var(--_hint-icon); height: var(--_hint-icon); color: var(--g-icon-error); }
+.g-form-control__count { margin-inline-start: auto; color: var(--g-text-helper); font-variant-numeric: tabular-nums; }
+.g-form-control__count--over { color: var(--g-text-error); }
+
+/* Item layout: checkbox / radio / switch with a title and description */
+.g-form-item { display: inline-flex; align-items: flex-start; gap: var(--g-form-control-base-gap); cursor: pointer; }
+.g-form-item__control { display: inline-flex; flex: none; }
+.g-form-item__text { display: flex; flex-direction: column; gap: var(--g-gap-1); font-size: var(--g-font-size-14); line-height: 1.25; }
+.g-form-item__title { color: var(--g-text-primary); font-weight: var(--g-font-weight-medium); }
+.g-form-item__description { color: var(--g-text-helper); }
+.g-form-item--disabled { cursor: not-allowed; }
+.g-form-item--disabled .g-form-item__title, .g-form-item--disabled .g-form-item__description { color: var(--g-text-disabled); }
+
+.g-visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }

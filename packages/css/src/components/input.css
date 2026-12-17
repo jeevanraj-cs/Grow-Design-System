@@ -1,0 +1,41 @@
+/* Input — spec: specs/input/spec.md. Layout tokens: tokens/component/input.json. */
+.g-input--size-s {
+  --_pad-y: var(--g-input-size-s-padding-y);
+  --_pad-x: var(--g-input-size-s-padding-x);
+  --_radius: var(--g-input-size-s-radius);
+  --_icon: var(--g-icon-size-16);
+  width: var(--g-input-size-s-width);
+  min-width: var(--g-input-size-s-min-width);
+  height: var(--g-input-size-s-height);
+  font-size: var(--g-font-size-12);
+}
+.g-input--size-m {
+  --_pad-y: var(--g-input-size-m-padding-y);
+  --_pad-x: var(--g-input-size-m-padding-x);
+  --_radius: var(--g-input-size-m-radius);
+  --_icon: var(--g-icon-size-16);
+  width: var(--g-input-size-m-width);
+  min-width: var(--g-input-size-m-min-width);
+  height: var(--g-input-size-m-height);
+  font-size: var(--g-font-size-14);
+}
+.g-input--size-l {
+  --_pad-y: var(--g-input-size-l-padding-y);
+  --_pad-x: var(--g-input-size-l-padding-x);
+  --_radius: var(--g-input-size-l-radius);
+  --_icon: var(--g-icon-size-20);
+  width: var(--g-input-size-l-width);
+  min-width: var(--g-input-size-l-min-width);
+  height: var(--g-input-size-l-height);
+  font-size: var(--g-font-size-14);
+}
+.g-input--size-xl {
+  --_pad-y: var(--g-input-size-xl-padding-y);
+  --_pad-x: var(--g-input-size-xl-padding-x);
+  --_radius: var(--g-input-size-xl-radius);
+  --_icon: var(--g-icon-size-20);
+  width: var(--g-input-size-xl-width);
+  min-width: var(--g-input-size-xl-min-width);
+  height: var(--g-input-size-xl-height);
+  font-size: var(--g-font-size-16);
+}

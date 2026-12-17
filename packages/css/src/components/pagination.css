@@ -1,0 +1,29 @@
+/* Pagination — spec: specs/pagination/spec.md. Layout tokens: tokens/component/pagination.json (section, pages). */
+.g-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--g-pagination-section-gap);
+  width: 100%;
+  color: var(--g-text-primary);
+  font-family: var(--g-font-family-primary);
+  font-size: var(--g-font-size-14);
+}
+.g-pagination--load-more { justify-content: center; flex-direction: column; }
+
+.g-pagination__section {
+  display: flex;
+  align-items: center;
+  gap: var(--g-pagination-section-gap);
+  padding: var(--g-pagination-section-padding-y) var(--g-pagination-section-padding-x);
+}
+.g-pagination__summary { margin: 0; color: var(--g-text-secondary); }
+
+.g-pagination__pages { display: flex; align-items: center; gap: var(--g-pagination-pages-gap); }
+.g-pagination__numbers { display: flex; align-items: center; gap: var(--g-pagination-pages-number-gap); margin: 0; padding: 0; list-style: none; }
+.g-pagination__number { min-width: var(--g-icon-size-32); }
+.g-pagination__ellipsis { display: inline-grid; place-items: center; min-width: var(--g-icon-size-32); height: var(--g-icon-size-32); color: var(--g-text-secondary); }
+
+.g-pagination__entry { display: flex; align-items: center; gap: var(--g-pagination-pages-gap); color: var(--g-text-secondary); }
+.g-pagination .g-pagination__entry-input { width: var(--g-icon-size-64); min-width: 0; }

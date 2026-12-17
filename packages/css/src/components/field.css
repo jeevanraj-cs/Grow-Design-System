@@ -1,0 +1,49 @@
+/* Field — shared by Input, Textarea and Searchbar (specs/input, specs/textarea, specs/searchbar).
+   A component sets --_pad-y, --_pad-x, --_radius, --_icon and font-size; this file draws the box and its states. */
+.g-field {
+  --_bg: var(--g-field-01);
+  --_bd: var(--g-border-strong);
+  --_fg: var(--g-text-primary);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: var(--g-gap-2);
+  max-width: 100%;
+  padding: var(--_pad-y) var(--_pad-x);
+  border-radius: var(--_radius);
+  border: var(--g-border-width-1) solid var(--_bd);
+  background: var(--_bg);
+  color: var(--_fg);
+  font-family: var(--g-font-family-primary);
+  line-height: 1.25;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+.g-field:hover { --_bg: var(--g-field-01-hover); }
+.g-field:focus-within { --_bd: var(--g-field-focused-blue); outline: 2px solid var(--g-field-focused-blue); outline-offset: 0; }
+
+.g-field--invalid { --_bg: var(--g-field-error); --_bd: var(--g-border-error); }
+.g-field--invalid:hover { --_bg: var(--g-field-error); }
+.g-field--disabled,
+.g-field--disabled:hover { --_bg: var(--g-field-disabled); --_bd: var(--g-border-disabled); --_fg: var(--g-text-disabled); cursor: not-allowed; }
+
+.g-field__control {
+  all: unset;
+  box-sizing: border-box;
+  flex: 1;
+  min-width: 0;
+  color: var(--_fg);
+  font: inherit;
+  line-height: inherit;
+  cursor: inherit;
+}
+.g-field__control::placeholder { color: var(--g-text-placeholder); opacity: 1; }
+.g-field--disabled .g-field__control::placeholder { color: var(--g-text-disabled); }
+textarea.g-field__control { display: block; align-self: stretch; resize: vertical; overflow: auto; white-space: pre-wrap; }
+
+.g-field__icon { display: inline-flex; flex: none; width: var(--_icon); height: var(--_icon); color: var(--g-icon-secondary); }
+.g-field__icon > * { width: 100%; height: 100%; }
+.g-field--disabled .g-field__icon { color: var(--g-icon-disabled); }
+.g-field__units { flex: none; color: var(--g-text-helper); }
+
+@media (prefers-reduced-motion: reduce) { .g-field { transition: none; } }
+.g-field__control::-webkit-search-cancel-button { display: none; }

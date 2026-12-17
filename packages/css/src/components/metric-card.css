@@ -1,0 +1,45 @@
+/* Metric Card — spec: specs/metric-card/spec.md. Layout tokens: tokens/component/metric-card.json (base, icon-box, indicator). */
+.g-metric-card {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: var(--g-metric-card-base-gap);
+  padding: var(--g-metric-card-base-padding);
+  border: var(--g-metric-card-base-border-width) solid var(--g-border-subtle);
+  border-radius: var(--g-metric-card-base-radius);
+  background: var(--g-layer-01);
+  color: var(--g-text-primary);
+}
+.g-metric-card__icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  padding: var(--g-metric-card-icon-box-padding);
+  border-radius: var(--g-metric-card-icon-box-radius);
+  background: var(--g-icon-brand-primary-bg);
+  color: var(--g-icon-brand-primary);
+}
+.g-metric-card__icon > * { width: var(--g-metric-card-icon-box-icon-size); height: var(--g-metric-card-icon-box-icon-size); }
+.g-metric-card__main { display: flex; flex: 1; flex-direction: column; gap: var(--g-gap-1); min-width: 0; }
+.g-metric-card__title-row { display: flex; align-items: center; gap: var(--g-gap-1); color: var(--g-text-secondary); font-size: var(--g-font-size-12); line-height: 1.25; }
+.g-metric-card__info { display: inline-flex; color: var(--g-icon-info); }
+.g-metric-card__value-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--g-gap-2); }
+.g-metric-card__value { font-size: var(--g-font-size-24); font-weight: var(--g-font-weight-semibold); line-height: 1.2; font-variant-numeric: tabular-nums; }
+.g-metric-card__graph { flex: none; align-self: stretch; display: flex; align-items: center; }
+
+.g-trend {
+  --_fg: var(--g-text-success);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--g-metric-card-indicator-gap);
+  padding: var(--g-metric-card-indicator-padding-y) var(--g-metric-card-indicator-padding-x);
+  border-radius: var(--g-metric-card-indicator-radius);
+  color: var(--_fg);
+  font-size: var(--g-font-size-12);
+  font-weight: var(--g-font-weight-medium);
+  line-height: 1.25;
+}
+.g-trend--positive.g-trend--filled { background: var(--g-support-success-background); }
+.g-trend--negative { --_fg: var(--g-text-error); }
+.g-trend--negative.g-trend--filled { background: var(--g-support-error-background); }
+.g-trend__icon { width: var(--g-icon-size-12); height: var(--g-icon-size-12); }
