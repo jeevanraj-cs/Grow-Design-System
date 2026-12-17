@@ -21,7 +21,7 @@ This repo builds the Grow Design System: tokens, styles and components for **Vue
 - `scripts/` — Figma import, contrast check (Node, no dependencies)
 - `tools/figma-token-export/` — Figma plugin that exports variables and component layout
 - `packages/{tokens,css,icons,vue,react,flutter}` — published packages
-- `apps/` — Storybook docs, Flutter gallery
+- `apps/` — Storybook docs, Flutter gallery (`apps/flutter-gallery`, run with `flutter run -d chrome` or `flutter build web`)
 - `specs/` — component specs
 - `apps/library/` — component library (`npm run preview`)
 - `ai/` — generated machine-readable component and token manifest

@@ -7,6 +7,7 @@ How to add an entry: put it under **Unreleased** in the right group (Added, Chan
 ## [Unreleased]
 
 ### Added
+- **Flutter gallery** (`apps/flutter-gallery`): one page showing the Flutter widgets in light and dark, runs in Chrome.
 - **Flutter checked for the first time:** all Flutter widgets now pass `flutter analyze` (no issues) and `flutter test` (100 tests).
 - **AI layer:** `ai/components.json` and `ai/tokens.json` generated from the component specs and tokens (`npm run ai`), with `ai/README.md`; `npm run specs:check` validates every `meta.json` (schema extended for free-form prop types, spaces in names, `behaviour.notes`, `subcomponents`).
 - **Top Nav** (`GTopNav`, `GTopNavNotification`, `GTopNavUser`, `GTopNavMenuItem` Vue; `GrowTopNav`, `GrowTopNavNotification`, `GrowTopNavUser` Flutter): top bar with start, search and actions areas, a notification bell with a dot, and a user block (avatar and name, name only, avatar only) with an optional menu (Reka DropdownMenu).

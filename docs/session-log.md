@@ -414,3 +414,14 @@ Every working session (human or AI) adds **one entry at the bottom** before it e
 - Not done: visual check of Flutter (emulator or gallery app); earlier "Flutter not run" lines in this log and the plan are now outdated.
 - Next: 5.0.2 commit (Flutter is no longer a CI risk), then 5.2 React.
 - Commit: not committed
+
+## 2026-12-17 — Flutter visual verification
+- Who / model: Claude Sonnet 5.5
+- Task: user asked to verify Flutter once installed (PR and React postponed). Flutter doctor: Chrome OK; Android SDK and Visual Studio not complete, so the check runs on Flutter web.
+- Done: new `apps/flutter-gallery` (web only; depends on `packages/flutter` by path; one page with button, badge, avatar, cards, fields, selection controls, tabs, accordion, inline message, snackbar, stepper, pagination, breadcrumb, calendar, combobox, OTP, file upload, table, tooltip, separator, side nav, top nav; light/dark switch). Built with `flutter build web` and viewed in the browser pane.
+- Found and fixed: **Button stretched to the full row width** inside a Wrap or any loose parent (`Container(alignment: center)` expands); now it hugs its content. Gallery bug fixed too (no Overlay: `WidgetsApp` needs `home:`, a `builder` that ignores `child` removes the Navigator).
+- Looked right: all sections render, user menu opens under the button, side nav collapses to the rail, dark mode switches.
+- Known, not Flutter bugs: brand text/icon colours are the same dark purple in dark themes (Figma values, already in `docs/figma-fix-list.md`), so "outlined brand" and "ghost brand" are hard to read in dark mode.
+- Not checked: phone or emulator, keyboard focus rings by hand, tooltip hover, Snackbar overlay (`showGrowSnackbar`), Dialog.
+- Checks: `flutter analyze` no issues; `flutter test` 100/100.
+- Commit: not committed
