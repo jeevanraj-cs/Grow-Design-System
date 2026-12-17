@@ -11,4 +11,6 @@ import { GButton } from '@grow/vue'
 import '@grow/vue/style.css'
 ```
 
-Reka UI is added in Phase 2 with `pnpm add reka-ui --save-exact`.
+Reka UI is added with `pnpm add reka-ui --save-exact` when the first interactive component starts.
+
+Commands: `pnpm --filter @grow/vue build` (needs @grow/css built; `pnpm -r build` orders it), `test` (Vitest + happy-dom), `typecheck` (vue-tsc). TypeScript is pinned to 5.x because `vite-plugin-dts` needs `typescript<7`.

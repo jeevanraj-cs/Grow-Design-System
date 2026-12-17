@@ -1,0 +1,5 @@
+export { default as GTabs } from './GTabs.vue'
+export { default as GTabsList } from './GTabsList.vue'
+export { default as GTab } from './GTab.vue'
+export { default as GTabsPanel } from './GTabsPanel.vue'
+export type { GTabsShape, GTabsSize, GTabsVariant } from './GTabs.vue'

@@ -1,0 +1,6 @@
+export { default as GSideNav } from './GSideNav.vue'
+export { default as GSideNavItem } from './GSideNavItem.vue'
+export { default as GSideNavSubItem } from './GSideNavSubItem.vue'
+export { default as GSideNavHeading } from './GSideNavHeading.vue'
+export { default as GSideNavSeparator } from './GSideNavSeparator.vue'
+export type { GSideNavVariant } from './context'
