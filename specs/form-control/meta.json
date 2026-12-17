@@ -1,0 +1,171 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Form Control",
+  "slug": "form-control",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "188:262"
+  },
+  "behaviour": {
+    "source": "scratch",
+    "primitive": null
+  },
+  "description": "Wraps a field with a label, mandatory / optional marker, info icon, helper or error text and a character counter. GFormItem lays out a checkbox, radio or switch with a title and description.",
+  "useInstead": [
+    {
+      "when": "A single control without text around it",
+      "component": "Input / Textarea / Searchbar / Checkbox / Switch"
+    }
+  ],
+  "props": [
+    {
+      "name": "label",
+      "type": "string",
+      "description": "Label text. Figma Show Label."
+    },
+    {
+      "name": "size",
+      "type": "enum",
+      "values": [
+        "s",
+        "m",
+        "l",
+        "xl"
+      ],
+      "default": "m",
+      "description": "Match the field size. Sets gaps and hint icon size from input tokens."
+    },
+    {
+      "name": "mandatory",
+      "type": "boolean",
+      "default": false,
+      "description": "Red * after the label plus a screen-reader word. Figma Show Mandatory."
+    },
+    {
+      "name": "optional",
+      "type": "boolean",
+      "default": false,
+      "description": "Shows \"(Optional)\". Ignored when mandatory. Figma Show (Optional)."
+    },
+    {
+      "name": "helper",
+      "type": "string",
+      "description": "Helper text under the field."
+    },
+    {
+      "name": "error",
+      "type": "string",
+      "description": "Error text. Replaces helper, shows an icon, marks the field invalid."
+    },
+    {
+      "name": "count",
+      "type": "number",
+      "description": "Current character count."
+    },
+    {
+      "name": "charLimit",
+      "type": "number",
+      "description": "Shows count/limit. Figma Show Char Limit / Char Limit."
+    },
+    {
+      "name": "optionalText",
+      "type": "string",
+      "default": "(Optional)",
+      "description": "Translate this."
+    },
+    {
+      "name": "mandatoryLabel",
+      "type": "string",
+      "default": "required",
+      "description": "Screen-reader word for mandatory. Translate this."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Dims the label. The field is disabled on its own."
+    }
+  ],
+  "slots": [
+    {
+      "name": "default",
+      "description": "The field (GInput, GTextarea, GSearchbar)."
+    },
+    {
+      "name": "label",
+      "description": "Replaces the label text."
+    },
+    {
+      "name": "info",
+      "description": "Info icon after the label. Figma Show Info Icon."
+    },
+    {
+      "name": "helper",
+      "description": "Replaces the helper text."
+    }
+  ],
+  "events": [],
+  "tokens": [
+    {
+      "part": "label to field",
+      "property": "gap",
+      "token": "input.size-<size>.label-gap"
+    },
+    {
+      "part": "field to hint",
+      "property": "gap",
+      "token": "input.size-<size>.hint-gap"
+    },
+    {
+      "part": "hint icon",
+      "property": "size",
+      "token": "input.size-<size>.hint-icon-size"
+    },
+    {
+      "part": "item",
+      "property": "gap",
+      "token": "form-control.base.gap"
+    },
+    {
+      "part": "label",
+      "property": "colour",
+      "token": "text.label"
+    },
+    {
+      "part": "helper, counter, optional",
+      "property": "colour",
+      "token": "text.helper"
+    },
+    {
+      "part": "error, mandatory *, counter over limit",
+      "property": "colour",
+      "token": "text.error"
+    },
+    {
+      "part": "info icon",
+      "property": "colour",
+      "token": "icon.info"
+    },
+    {
+      "part": "error icon",
+      "property": "colour",
+      "token": "icon.error"
+    }
+  ],
+  "a11y": {
+    "role": "label[for] + described field",
+    "keyboard": [
+      "Click the label focuses the field",
+      "Click the item title toggles the control"
+    ],
+    "contrastPairs": [
+      "text.label, text.helper, text.error on background (existing pairs)"
+    ]
+  },
+  "platforms": {
+    "vue": "GFormControl + GFormItem",
+    "flutter": "GrowFormControl + GrowFormItem",
+    "react": "FormControl + FormItem"
+  }
+}

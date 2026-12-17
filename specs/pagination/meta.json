@@ -1,0 +1,133 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Pagination",
+  "slug": "pagination",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "1808:7816"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "PaginationRoot, PaginationList, PaginationListItem, PaginationEllipsis, PaginationPrev, PaginationNext"
+  },
+  "description": "Controls for moving through pages of a long list or table, with a summary of what is shown.",
+  "useInstead": [
+    {
+      "when": "Switching between a few views",
+      "component": "Tabs"
+    },
+    {
+      "when": "Steps of a process",
+      "component": "Stepper"
+    }
+  ],
+  "props": [
+    {
+      "name": "page",
+      "type": "number",
+      "default": 1,
+      "description": "Current page, starting at 1 (v-model:page). Flutter: page + onPageChanged."
+    },
+    {
+      "name": "total",
+      "type": "number",
+      "required": true,
+      "description": "Number of items in all pages. Figma Total Results."
+    },
+    {
+      "name": "pageSize",
+      "type": "number",
+      "default": 10,
+      "description": "Items per page. Figma Items Per Page."
+    },
+    {
+      "name": "variant",
+      "type": "numbers | entry | load-more",
+      "default": "numbers",
+      "description": "Figma Variant: Page Numbers, Page Entry, Load More. Flutter: GrowPaginationVariant."
+    },
+    {
+      "name": "siblingCount",
+      "type": "number",
+      "default": 1,
+      "description": "Page numbers shown each side of the current one."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Flutter: enabled."
+    },
+    {
+      "name": "formatSummary",
+      "type": "(range) => string",
+      "description": "Text on the left. Default 1–10 of 240. Flutter: summary string."
+    },
+    {
+      "name": "hideSummary",
+      "type": "boolean",
+      "default": false,
+      "description": "Hide the text on the left."
+    },
+    {
+      "name": "prevLabel, nextLabel, ellipsisLabel, pageLabel, entryLabel, ofLabel, loadMoreLabel",
+      "type": "string | function",
+      "description": "Translatable texts."
+    }
+  ],
+  "slots": [
+    {
+      "name": "page-size",
+      "description": "Items-per-page control next to the summary (Figma Items Per Page select). A Select component is not built yet."
+    }
+  ],
+  "events": [
+    {
+      "name": "update:page",
+      "description": "Page changed."
+    },
+    {
+      "name": "loadMore",
+      "description": "Load more clicked (load-more variant)."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "section",
+      "property": "padding, gap",
+      "token": "pagination.section.{padding-y,padding-x,gap}"
+    },
+    {
+      "part": "pages",
+      "property": "gap between arrows and numbers, between numbers",
+      "token": "pagination.pages.{gap,number-gap}"
+    },
+    {
+      "part": "buttons",
+      "property": "look",
+      "token": "Button / Icon Button tokens (outlined neutral arrows, ghost numbers, toned brand current page)"
+    },
+    {
+      "part": "text",
+      "property": "colour",
+      "token": "text.secondary"
+    }
+  ],
+  "a11y": {
+    "role": "nav-like group of buttons; current page has aria-current=\"page\" (Reka)",
+    "keyboard": [
+      "Tab through arrows and numbers",
+      "Enter / Space activate",
+      "Entry variant: type a number, Enter or leave the box to go"
+    ],
+    "contrastPairs": [
+      "text.secondary on background (existing); buttons reuse Button pairs"
+    ]
+  },
+  "platforms": {
+    "vue": "GPagination",
+    "flutter": "GrowPagination",
+    "react": "Pagination"
+  }
+}

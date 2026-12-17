@@ -1,0 +1,115 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Metric Card",
+  "slug": "metric-card",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "942:380"
+  },
+  "behaviour": {
+    "source": "scratch",
+    "primitive": null
+  },
+  "description": "Shows one number with a title and an optional trend. The icon, info and graph slots cover the Figma variations.",
+  "useInstead": [
+    {
+      "when": "Text and actions about a topic",
+      "component": "Card"
+    }
+  ],
+  "props": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": true,
+      "description": "Figma TItle."
+    },
+    {
+      "name": "value",
+      "type": "string | number",
+      "required": true,
+      "description": "Figma Value. Format it yourself (12,480, $4.2k)."
+    },
+    {
+      "name": "trend",
+      "type": "enum",
+      "values": [
+        "positive",
+        "negative"
+      ],
+      "description": "Figma Growth Indicator on + Type +ve / -ve. Omit to hide the indicator."
+    },
+    {
+      "name": "trendValue",
+      "type": "string",
+      "description": "Text in the indicator, e.g. 8.2%."
+    },
+    {
+      "name": "trendFilled",
+      "type": "boolean",
+      "default": true,
+      "description": "Figma HasFill."
+    },
+    {
+      "name": "trendIcon",
+      "type": "boolean",
+      "default": true,
+      "description": "Figma Icon (arrow) in the indicator."
+    },
+    {
+      "name": "trendLabel",
+      "type": "string",
+      "description": "Screen-reader word for the arrow. Default Increase / Decrease. Translate this."
+    }
+  ],
+  "slots": [
+    {
+      "name": "icon",
+      "description": "32px icon in a tinted box. Figma Variation=Icon."
+    },
+    {
+      "name": "info",
+      "description": "Info icon after the title. Figma Variation=Info."
+    },
+    {
+      "name": "graph",
+      "description": "Small chart on the right. Figma Variation=Graph."
+    }
+  ],
+  "events": [],
+  "tokens": [
+    {
+      "part": "card",
+      "property": "padding, gap, radius, border-width",
+      "token": "metric-card.base.*"
+    },
+    {
+      "part": "icon box",
+      "property": "padding, radius, icon size",
+      "token": "metric-card.icon-box.*"
+    },
+    {
+      "part": "indicator",
+      "property": "padding, gap, radius",
+      "token": "metric-card.indicator.*"
+    },
+    {
+      "part": "indicator",
+      "property": "colour",
+      "token": "text.success / text.error on support.success-background / support.error-background"
+    }
+  ],
+  "a11y": {
+    "role": "group of plain text",
+    "keyboard": [],
+    "contrastPairs": [
+      "text.success on support.success-background (existing, passes)"
+    ]
+  },
+  "platforms": {
+    "vue": "GMetricCard",
+    "flutter": "GrowMetricCard",
+    "react": "MetricCard"
+  }
+}

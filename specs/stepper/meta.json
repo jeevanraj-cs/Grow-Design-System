@@ -1,0 +1,128 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Stepper",
+  "slug": "stepper",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "954:97"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "StepperRoot, StepperItem, StepperTrigger, StepperIndicator, StepperTitle, StepperDescription, StepperSeparator"
+  },
+  "description": "Shows progress through a numbered process (sign-up, checkout) and lets people go back to earlier steps.",
+  "useInstead": [
+    {
+      "when": "Switching between peer views",
+      "component": "Tabs"
+    },
+    {
+      "when": "Many pages of results",
+      "component": "Pagination"
+    }
+  ],
+  "props": [
+    {
+      "name": "modelValue",
+      "type": "number",
+      "default": 1,
+      "description": "Current step, starting at 1 (v-model). Flutter: current + onChanged."
+    },
+    {
+      "name": "shape",
+      "type": "circled | squared",
+      "default": "circled",
+      "description": "Figma Type."
+    },
+    {
+      "name": "indicator",
+      "type": "number | icon | dot",
+      "default": "number",
+      "description": "Figma Model: Numbers, Icon, Blank (dot). FlowStax model not built."
+    },
+    {
+      "name": "linear",
+      "type": "boolean",
+      "default": true,
+      "description": "Only the next step can be chosen, not further ahead."
+    },
+    {
+      "name": "GStepperItem.step",
+      "type": "number",
+      "required": true,
+      "description": "Position, starting at 1. Flutter: order in GrowStepper.steps."
+    },
+    {
+      "name": "GStepperItem.title / description",
+      "type": "string",
+      "description": "Figma Heading-text / Supporting-text."
+    },
+    {
+      "name": "GStepperItem.disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Flutter: GrowStep.enabled."
+    }
+  ],
+  "slots": [
+    {
+      "name": "GStepperItem icon",
+      "description": "Icon in the indicator for the Icon model (not completed steps)."
+    },
+    {
+      "name": "GStepperItem title / description",
+      "description": "Replace the texts."
+    }
+  ],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "A step was chosen."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "indicator",
+      "property": "size, radius (circled), radius (squared)",
+      "token": "stepper.indicator.{size,radius}, stepper.indicator-squared.radius"
+    },
+    {
+      "part": "step",
+      "property": "padding, gap indicator to text",
+      "token": "stepper.step.{padding-x,gap}"
+    },
+    {
+      "part": "label",
+      "property": "padding, gap title to description",
+      "token": "stepper.label.{padding-x,gap}"
+    },
+    {
+      "part": "indicator",
+      "property": "colours by state",
+      "token": "completed: background.brand-primary + text.on-color; active: border.brand-solid + text.brand-primary; muted: border.strong + text.secondary"
+    },
+    {
+      "part": "line",
+      "property": "colour",
+      "token": "border.subtle (before a completed step: border.brand-solid)"
+    }
+  ],
+  "a11y": {
+    "role": "buttons with title and description as the name (Reka); the current step has data-state active",
+    "keyboard": [
+      "Tab to each reachable step",
+      "Enter / Space choose it",
+      "Arrow keys move between steps (Reka)"
+    ],
+    "contrastPairs": [
+      "text.on-color on background.brand-primary (added with Calendar)",
+      "text.brand-primary and border.brand-solid on layer.01 (existing)"
+    ]
+  },
+  "platforms": {
+    "vue": "GStepper + GStepperItem",
+    "flutter": "GrowStepper(steps: [GrowStep])",
+    "react": "Stepper + StepperItem"
+  }
+}

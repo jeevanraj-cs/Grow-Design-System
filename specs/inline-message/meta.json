@@ -1,0 +1,91 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Inline Message",
+  "slug": "inline-message",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "1701:1123"
+  },
+  "behaviour": {
+    "source": "scratch",
+    "primitive": "div with role status / alert"
+  },
+  "description": "A short coloured message with an icon that sits next to what it is about, for example under a field (\"Email is already used\"). It has no box or background.",
+  "useInstead": [
+    {
+      "when": "A message that disappears by itself",
+      "component": "Snackbar"
+    },
+    {
+      "when": "Helper or error text that belongs to one input",
+      "component": "Form Control (its own helper / error)"
+    }
+  ],
+  "props": [
+    {
+      "name": "intent",
+      "type": "info | success | warning | error",
+      "default": "info",
+      "description": "Figma State info / success / warning / error."
+    },
+    {
+      "name": "size",
+      "type": "s | m | l",
+      "default": "m",
+      "description": "Figma Size."
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "description": "Figma Title Message."
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "description": "Figma Description (Show Description). The default slot can replace it."
+    },
+    {
+      "name": "role",
+      "type": "alert | status | none",
+      "description": "Default alert for error, status otherwise. Vue only; Flutter: live (bool)."
+    }
+  ],
+  "slots": [
+    {
+      "name": "icon",
+      "description": "Replaces the intent icon."
+    },
+    {
+      "name": "default",
+      "description": "Replaces description (for example text with a link)."
+    }
+  ],
+  "events": [],
+  "tokens": [
+    {
+      "part": "root",
+      "property": "gap, icon box, icon size, text gap",
+      "token": "inline-message.size-{s,m,l}.{gap,icon-box,icon-size,text-gap}"
+    },
+    {
+      "part": "colours",
+      "property": "title and icon",
+      "token": "text.{info,success,alert,error}, icon.{info,success,alert,error}; description text.secondary"
+    }
+  ],
+  "a11y": {
+    "role": "status (polite) or alert (assertive, errors); icon is decorative",
+    "keyboard": [],
+    "contrastPairs": [
+      "text.info / success / alert / error on surfaces (existing)",
+      "icon.* on surfaces (existing)",
+      "text.secondary on surfaces (existing)"
+    ]
+  },
+  "platforms": {
+    "vue": "GInlineMessage",
+    "flutter": "GrowInlineMessage",
+    "react": "InlineMessage"
+  }
+}

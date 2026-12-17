@@ -1,0 +1,120 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Radio",
+  "slug": "radio",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "188:391"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "RadioGroupRoot, RadioGroupItem, RadioGroupIndicator"
+  },
+  "description": "One option in a group where exactly one can be chosen. Use RadioGroup to hold the options.",
+  "useInstead": [
+    {
+      "when": "Several choices can be selected",
+      "component": "Checkbox"
+    },
+    {
+      "when": "More than about 5 options",
+      "component": "Combobox"
+    }
+  ],
+  "props": [
+    {
+      "name": "size",
+      "type": "enum",
+      "values": [
+        "20",
+        "24"
+      ],
+      "default": "24",
+      "description": "Figma Size 20 / 24 (box size in px)."
+    },
+    {
+      "name": "value",
+      "type": "string",
+      "required": true,
+      "description": "Value of this option."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Not interactive, dimmed. Figma State=Disabled."
+    },
+    {
+      "name": "invalid",
+      "type": "boolean",
+      "default": false,
+      "description": "Error state."
+    }
+  ],
+  "slots": [],
+  "events": [],
+  "tokens": [
+    {
+      "part": "circle",
+      "property": "size, border-width",
+      "token": "checkbox.size-<20|24>.{size,border-width}"
+    },
+    {
+      "part": "circle",
+      "property": "radius",
+      "token": "radius.full"
+    },
+    {
+      "part": "box",
+      "state": "unchecked",
+      "property": "background, border",
+      "token": "field.01, border.strong"
+    },
+    {
+      "part": "box",
+      "state": "hover",
+      "property": "background",
+      "token": "field.01-hover"
+    },
+    {
+      "part": "box",
+      "state": "checked",
+      "property": "background, border",
+      "token": "background.brand-primary (hover: button.solid.primary-hover, pressed: button.solid.primary-active)"
+    },
+    {
+      "part": "mark",
+      "property": "colour",
+      "token": "icon.on-color"
+    },
+    {
+      "part": "box",
+      "state": "disabled",
+      "property": "background, border, mark",
+      "token": "field.disabled, border.disabled, icon.on-color-disabled (checked: button.solid.brand-disabled)"
+    },
+    {
+      "part": "box",
+      "state": "focus-visible",
+      "property": "outline",
+      "token": "focus.blue"
+    }
+  ],
+  "a11y": {
+    "role": "radio inside radiogroup (Reka RadioGroupItem)",
+    "keyboard": [
+      "Arrow keys move and select",
+      "Tab enters and leaves the group (roving focus)",
+      "Space selects"
+    ],
+    "contrastPairs": [
+      "same as Checkbox"
+    ]
+  },
+  "platforms": {
+    "vue": "GRadio + GRadioGroup",
+    "flutter": "GrowRadio + GrowRadioGroup",
+    "react": "Radio + RadioGroup"
+  }
+}

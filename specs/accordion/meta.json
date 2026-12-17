@@ -1,0 +1,138 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Accordion",
+  "slug": "accordion",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "110:501"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "AccordionRoot, AccordionItem, AccordionHeader, AccordionTrigger, AccordionContent"
+  },
+  "description": "A stack of sections whose content opens and closes. One open at a time, or several.",
+  "useInstead": [
+    {
+      "when": "One section only",
+      "component": "Collapsible"
+    },
+    {
+      "when": "Switching between views",
+      "component": "Tabs"
+    }
+  ],
+  "props": [
+    {
+      "name": "modelValue",
+      "type": "string | string[]",
+      "description": "Open item value(s) (v-model); an array when multiple. Flutter: openValues + onChanged(Set)."
+    },
+    {
+      "name": "multiple",
+      "type": "boolean",
+      "default": false,
+      "description": "Several items open at once."
+    },
+    {
+      "name": "collapsible",
+      "type": "boolean",
+      "default": true,
+      "description": "Single mode: the open item can be closed."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Disables every item (Vue)."
+    },
+    {
+      "name": "GAccordionItem.value",
+      "type": "string",
+      "required": true,
+      "description": "Identifies the item."
+    },
+    {
+      "name": "GAccordionItem.title",
+      "type": "string",
+      "description": "Figma Title."
+    },
+    {
+      "name": "GAccordionItem.disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "This item cannot toggle."
+    }
+  ],
+  "slots": [
+    {
+      "name": "GAccordionItem default",
+      "description": "Content. Figma Content."
+    },
+    {
+      "name": "icon",
+      "description": "Leading icon. Figma Display Icon."
+    },
+    {
+      "name": "avatar",
+      "description": "Figma Show Avatar (use an Avatar)."
+    },
+    {
+      "name": "badge",
+      "description": "Figma Badge."
+    },
+    {
+      "name": "title",
+      "description": "Replaces the title text."
+    }
+  ],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "Open items changed."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "item",
+      "property": "padding, radius, gap (header to content), title gap, icon size",
+      "token": "accordion.item.{padding,radius,gap,title-gap,icon-size}"
+    },
+    {
+      "part": "item",
+      "property": "background, border",
+      "token": "layer.01, border.subtle"
+    },
+    {
+      "part": "title",
+      "property": "colour",
+      "token": "text.primary (disabled text.disabled)"
+    },
+    {
+      "part": "content",
+      "property": "colour",
+      "token": "text.secondary"
+    },
+    {
+      "part": "chevron, icons",
+      "property": "colour",
+      "token": "icon.secondary (disabled icon.disabled)"
+    }
+  ],
+  "a11y": {
+    "role": "h3 > button[aria-expanded], region (Reka)",
+    "keyboard": [
+      "Enter / Space toggles",
+      "Arrow Up/Down, Home/End move between headers",
+      "Tab moves through headers"
+    ],
+    "contrastPairs": [
+      "text.primary / text.secondary on layer.01 (existing)"
+    ]
+  },
+  "platforms": {
+    "vue": "GAccordion + GAccordionItem",
+    "flutter": "GrowAccordion(items: [GrowAccordionItem])",
+    "react": "Accordion + AccordionItem"
+  }
+}

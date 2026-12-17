@@ -1,0 +1,139 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "File Upload",
+  "slug": "file-upload",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "194:1757"
+  },
+  "behaviour": {
+    "source": "scratch",
+    "primitive": "label + visually hidden input[type=file] with drag and drop"
+  },
+  "description": "A dropzone to choose or drop files, and a list of the files with their state. It selects and checks files; sending them is the app's job.",
+  "useInstead": [
+    {
+      "when": "A single image or avatar picker",
+      "component": "(not built)"
+    },
+    {
+      "when": "Typing text",
+      "component": "Input"
+    }
+  ],
+  "props": [
+    {
+      "name": "files",
+      "type": "{ id, name, size?, status?, message? }[]",
+      "default": "[]",
+      "description": "Rows under the zone. status uploaded | error (Figma Upload State Uploaded / Error). Flutter: GrowUploadFile."
+    },
+    {
+      "name": "accept",
+      "type": "string",
+      "description": "HTML accept list: \".pdf,image/*\". Vue only."
+    },
+    {
+      "name": "multiple",
+      "type": "boolean",
+      "default": true,
+      "description": "Allow several files. Vue only."
+    },
+    {
+      "name": "maxSize",
+      "type": "number",
+      "description": "Largest file in bytes. Vue only."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Flutter: enabled."
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "default": "Drop files or browse",
+      "description": "Figma Title."
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "description": "Figma Description, for example \"PDF, PNG up to 10 MB\"."
+    },
+    {
+      "name": "removeLabel",
+      "type": "(name) => string",
+      "default": "Remove {name}",
+      "description": "Name of the remove button. Translate."
+    },
+    {
+      "name": "formatSize",
+      "type": "(bytes) => string",
+      "default": "2.0 KB",
+      "description": "Size text."
+    }
+  ],
+  "slots": [
+    {
+      "name": "icon",
+      "description": "Replaces the upload arrow. Figma Leading Icon."
+    }
+  ],
+  "events": [
+    {
+      "name": "select",
+      "description": "Valid files were chosen or dropped (File[]). Flutter: onBrowse opens your own picker."
+    },
+    {
+      "name": "reject",
+      "description": "Files refused: [{ file, reason: type | size }]."
+    },
+    {
+      "name": "remove",
+      "description": "Remove clicked; gives the file id."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "dropzone",
+      "property": "padding, gap, radius, border width, max width, icon size, text gap",
+      "token": "file-upload.dropzone.{padding,gap,radius,border-width,width,icon-size,text-gap}"
+    },
+    {
+      "part": "file row",
+      "property": "gap, icon box size / padding / radius, gap between rows",
+      "token": "file-upload.file.{gap,icon-box,icon-box-padding,icon-box-radius,list-gap}"
+    },
+    {
+      "part": "dropzone",
+      "property": "colours",
+      "token": "border.strong (dashed), layer.01, hover layer.01-hover, drag layer.01-selected + border.brand-solid, disabled field.disabled"
+    },
+    {
+      "part": "file row",
+      "property": "colours",
+      "token": "uploaded: icon.brand-primary on icon.brand-primary-bg; error: icon.error on layer.error-toned, border.error, text.error"
+    }
+  ],
+  "a11y": {
+    "role": "The zone is a label for a real file input (focusable, Enter / Space open the picker); each row has a named remove button",
+    "keyboard": [
+      "Tab to the zone",
+      "Enter or Space opens the file picker",
+      "Tab to a remove button, Enter removes"
+    ],
+    "contrastPairs": [
+      "icon.brand-primary on icon.brand-primary-bg (new)",
+      "icon.error on layer.error-toned (new)",
+      "text.primary / secondary on layer.01-hover and -selected (new)",
+      "text.error on layer.01 (existing)"
+    ]
+  },
+  "platforms": {
+    "vue": "GFileUpload",
+    "flutter": "GrowFileUpload (tap calls onBrowse; no picker or desktop drop built in)",
+    "react": "FileUpload"
+  }
+}

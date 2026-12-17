@@ -1,0 +1,137 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Calendar",
+  "slug": "calendar",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "1819:6058"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "CalendarRoot / RangeCalendarRoot and their Header, Heading, Prev, Next, Grid, GridHead, GridRow, HeadCell, GridBody, Cell, CellTrigger"
+  },
+  "description": "A month grid for picking one day or a range of days.",
+  "useInstead": [
+    {
+      "when": "Typing a date",
+      "component": "Input"
+    },
+    {
+      "when": "A date field that opens a calendar",
+      "component": "Date Picker field (not built; needs Popover)"
+    }
+  ],
+  "props": [
+    {
+      "name": "modelValue",
+      "type": "string | { start?, end? }",
+      "description": "Day as YYYY-MM-DD; a range as { start, end }. Flutter: value / range (DateTime)."
+    },
+    {
+      "name": "range",
+      "type": "boolean",
+      "default": false,
+      "description": "Pick a range. Figma State Date Range. Flutter: isRange."
+    },
+    {
+      "name": "min / max",
+      "type": "string",
+      "description": "Earliest and latest pickable day (YYYY-MM-DD)."
+    },
+    {
+      "name": "isDateDisabled",
+      "type": "(date: string) => boolean",
+      "description": "Disable single days, for example weekends or holidays."
+    },
+    {
+      "name": "disabled / readonly",
+      "type": "boolean",
+      "default": false,
+      "description": "Flutter: enabled."
+    },
+    {
+      "name": "locale",
+      "type": "string",
+      "default": "en-US",
+      "description": "Month and weekday names. Flutter: monthNames, weekdayNames."
+    },
+    {
+      "name": "weekStartsOn",
+      "type": "0–6",
+      "description": "0 = Sunday. Default from the locale."
+    },
+    {
+      "name": "showActions",
+      "type": "boolean",
+      "default": false,
+      "description": "Cancel and Apply buttons. Figma Button Apply / Button Cancel."
+    },
+    {
+      "name": "label, applyLabel, cancelLabel, prevLabel, nextLabel",
+      "type": "string",
+      "description": "Translatable texts."
+    }
+  ],
+  "slots": [
+    {
+      "name": "presets",
+      "description": "Shortcuts above the grid (for example Today, Last 7 days). Figma State With Presets."
+    }
+  ],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "A day or range was picked."
+    },
+    {
+      "name": "apply",
+      "description": "Apply clicked; gives the value."
+    },
+    {
+      "name": "cancel",
+      "description": "Cancel clicked."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "surface",
+      "property": "padding, gap, radius, border width, width",
+      "token": "calendar.base.{padding,gap,radius,border-width,width}"
+    },
+    {
+      "part": "day",
+      "property": "size, radius, border width",
+      "token": "calendar.day.{size,radius,border-width}"
+    },
+    {
+      "part": "day",
+      "property": "colours",
+      "token": "text.primary, layer.01-hover / -active / -selected, background.brand-primary + text.on-color (selected), border.brand-solid + text.brand-primary (today), text.disabled"
+    },
+    {
+      "part": "surface",
+      "property": "background, border",
+      "token": "layer.01, border.subtle"
+    }
+  ],
+  "a11y": {
+    "role": "Reka calendar: grid with a labelled button per day, heading with aria-live",
+    "keyboard": [
+      "Arrow keys move by day / week",
+      "PageUp / PageDown change month",
+      "Home / End start or end of week",
+      "Enter / Space pick",
+      "Tab leaves the grid"
+    ],
+    "contrastPairs": [
+      "text.on-color on background.brand-primary (new)",
+      "text on layer.01-hover / -active / -selected (added with Combobox)"
+    ]
+  },
+  "platforms": {
+    "vue": "GCalendar",
+    "flutter": "GrowCalendar (no arrow-key navigation yet)",
+    "react": "Calendar"
+  }
+}

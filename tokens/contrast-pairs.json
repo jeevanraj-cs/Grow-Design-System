@@ -23,6 +23,18 @@
     { "rule": "text", "fg": ["text.info"], "bg": ["button.toned.info.info-default", "chip.toned.info.bg-default", "layer.info-toned", "support.info-background"] },
     { "rule": "text", "fg": ["text.primary"], "bg": ["button.toned.neutral.neutral-default", "chip.toned.neutral.bg-default", "field.01", "field.02", "field.03", "background.selected", "layer.01-selected"] },
     { "rule": "text", "fg": ["text.placeholder"], "bg": ["field.01", "field.02", "field.03"] },
+    { "rule": "text", "fg": ["text.primary"], "bg": ["field.01-hover", "field.error"] },
+    { "rule": "text", "fg": ["text.placeholder"], "bg": ["field.01-hover"] },
+    { "rule": "text", "fg": ["text.primary"], "bg": [
+      "button.toned.error.danger-default", "button.toned.error.danger-hover", "button.toned.error.danger-active",
+      "button.toned.alert.alert-default", "button.toned.alert.alert-hover", "button.toned.alert.alert-active",
+      "button.toned.success.success-default", "button.toned.success.success-hover", "button.toned.success.success-active",
+      "button.toned.info.info-default", "button.toned.info.info-hover", "button.toned.info.info-active",
+      "button.toned.neutral.neutral-hover", "button.toned.neutral.neutral-active",
+      "layer.01-hover", "layer.01-active"
+    ] },
+    { "rule": "text", "fg": ["text.brand-primary"], "bg": ["button.toned.primary-active", "layer.01-hover", "layer.01-active"] },
+    { "rule": "text", "fg": ["text.primary"], "bg": ["chip.toned.error.bg-default", "chip.toned.alert.bg-default", "chip.toned.success.bg-default", "chip.toned.info.bg-default"] },
 
     { "rule": "text", "fg": ["support.teal-text"], "bg": ["support.teal-background"] },
     { "rule": "text", "fg": ["support.violet-text"], "bg": ["support.violet-background"] },
@@ -33,6 +45,14 @@
     { "rule": "text", "fg": ["support.emerald-text"], "bg": ["support.emerald-background"] },
 
     { "rule": "ui", "fg": ["border.strong", "focus.blue", "focus.black", "focus.brand", "icon.primary", "icon.secondary", "icon.error", "icon.alert", "icon.info", "icon.success", "icon.brand-primary"], "bg": "$surfaces" },
-    { "rule": "ui", "fg": ["icon.on-color"], "bg": ["button.solid.primary-default", "button.solid.error.danger-default", "button.solid.alert.alert-default", "button.solid.success.success-default", "button.solid.info.info-default", "button.solid.neutral.neutral-default"] }
+    { "rule": "ui", "fg": ["border.strong", "field.focused-blue", "border.error", "icon.primary", "icon.secondary"], "bg": ["field.01", "field.01-hover", "field.error"] },
+    { "rule": "text", "fg": ["layer.01"], "bg": ["layer.selected-inverted"] },
+    { "rule": "text", "fg": ["text.secondary", "text.primary", "text.brand-primary"], "bg": ["layer.02", "layer.01"] },
+    { "rule": "ui", "fg": ["border.brand-solid"], "bg": ["layer.01"] },
+    { "rule": "ui", "fg": ["icon.on-color", "layer.01"], "bg": ["background.brand-primary"] },
+    { "rule": "ui", "fg": ["layer.01"], "bg": ["border.strong"] },
+    { "rule": "ui", "fg": ["icon.on-color"], "bg": ["button.solid.primary-default", "button.solid.error.danger-default", "button.solid.alert.alert-default", "button.solid.success.success-default", "button.solid.info.info-default", "button.solid.neutral.neutral-default"] },
+    { "rule": "text", "fg": ["text.secondary", "text.primary", "text.brand-primary"], "bg": ["layer.01-hover", "layer.01-selected", "layer.01-active"] },
+    { "rule": "ui", "fg": ["icon.brand-primary"], "bg": ["layer.01-selected"] }
   ]
 }

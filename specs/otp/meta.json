@@ -1,0 +1,130 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "OTP",
+  "slug": "otp",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "3705:7929"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "PinInputRoot, PinInputInput"
+  },
+  "description": "A row of single-character boxes for a one-time code (SMS, email, authenticator). Typing moves on by itself, pasting fills every box.",
+  "useInstead": [
+    {
+      "when": "A normal single line of text",
+      "component": "Input"
+    },
+    {
+      "when": "A password",
+      "component": "Input (type password)"
+    }
+  ],
+  "props": [
+    {
+      "name": "modelValue",
+      "type": "string",
+      "default": "",
+      "description": "The code so far, for example \"48\". Flutter: value + onChanged."
+    },
+    {
+      "name": "length",
+      "type": "number",
+      "default": 6,
+      "description": "Number of boxes."
+    },
+    {
+      "name": "type",
+      "type": "numeric | text",
+      "default": "numeric",
+      "description": "Digits only with a number keypad, or any characters. Flutter: numeric (bool)."
+    },
+    {
+      "name": "mask",
+      "type": "boolean",
+      "default": false,
+      "description": "Hide the typed characters."
+    },
+    {
+      "name": "size",
+      "type": "s | m | l | xl",
+      "default": "l",
+      "description": "Figma Size S / M / L / XL (same heights as Input)."
+    },
+    {
+      "name": "invalid",
+      "type": "boolean",
+      "default": false,
+      "description": "Error state."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Flutter: enabled."
+    },
+    {
+      "name": "label / description",
+      "type": "string",
+      "description": "Figma Title Label / Description above the boxes."
+    },
+    {
+      "name": "ariaLabel",
+      "type": "string",
+      "description": "Name of the group when there is no visible label."
+    },
+    {
+      "name": "cellLabel",
+      "type": "(index, length) => string",
+      "default": "Character 1 of 6",
+      "description": "Name of one box. Translate."
+    }
+  ],
+  "slots": [],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "The code changed."
+    },
+    {
+      "name": "complete",
+      "description": "Every box is filled; gives the code."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "row",
+      "property": "gap between boxes",
+      "token": "otp.base.gap"
+    },
+    {
+      "part": "root",
+      "property": "gap between label block and boxes",
+      "token": "otp.base.section-gap"
+    },
+    {
+      "part": "box",
+      "property": "size, radius, font, states",
+      "token": "input.size-* height and radius; field.* colours (same as Input)"
+    }
+  ],
+  "a11y": {
+    "role": "group named by the label; each box is a text input named \"Character n of N\"; the boxes have autocomplete one-time-code",
+    "keyboard": [
+      "Type to fill and move on",
+      "Backspace clears and moves back",
+      "Arrow keys move between boxes",
+      "Paste fills all boxes"
+    ],
+    "contrastPairs": [
+      "text and border pairs shared with Input (existing)"
+    ]
+  },
+  "platforms": {
+    "vue": "GOtp",
+    "flutter": "GrowOtp (one hidden text field behind the boxes)",
+    "react": "Otp"
+  }
+}

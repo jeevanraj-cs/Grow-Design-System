@@ -1,0 +1,158 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Snackbar",
+  "slug": "snackbar",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "1099:1911"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "ToastProvider, ToastViewport, ToastRoot, ToastTitle, ToastDescription, ToastAction, ToastClose"
+  },
+  "description": "A short message that appears over the page, then goes away by itself. It can offer one or two actions.",
+  "useInstead": [
+    {
+      "when": "A message that stays in the page next to the content",
+      "component": "Inline Message"
+    },
+    {
+      "when": "The user must answer before going on",
+      "component": "Dialog"
+    }
+  ],
+  "props": [
+    {
+      "name": "open",
+      "type": "boolean",
+      "default": true,
+      "description": "v-model:open. Set false to hide."
+    },
+    {
+      "name": "intent",
+      "type": "info | success | warning | error",
+      "default": "info",
+      "description": "Figma State Info / Success / Alert / Error (Alert = warning, as in Badge)."
+    },
+    {
+      "name": "variant",
+      "type": "toned | solid | loader | side-stroke | solid-icon",
+      "default": "toned",
+      "description": "Figma Style Toned / Solid / Toned - Loader / Toned - Side Stroke / Toned - Solid Icon."
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "description": "Figma Title Message (Has Title Message)."
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "description": "Figma Description (Show Description). The default slot can replace it."
+    },
+    {
+      "name": "duration",
+      "type": "number (ms)",
+      "default": "5000",
+      "description": "0 keeps it until closed. Provider sets the default; with 0 the loader bar stays full."
+    },
+    {
+      "name": "actionLabel / secondaryActionLabel",
+      "type": "string",
+      "description": "Figma Has primary-btn / Has secondary-btn."
+    },
+    {
+      "name": "closable",
+      "type": "boolean",
+      "default": true,
+      "description": "Figma Has close-btn."
+    },
+    {
+      "name": "closeLabel",
+      "type": "string",
+      "default": "Close",
+      "description": "Name of the close button. Translate."
+    },
+    {
+      "name": "politeness",
+      "type": "polite | assertive",
+      "description": "Default: assertive for error, polite otherwise."
+    }
+  ],
+  "slots": [
+    {
+      "name": "icon",
+      "description": "Replaces the intent icon."
+    },
+    {
+      "name": "default",
+      "description": "Replaces description."
+    }
+  ],
+  "events": [
+    {
+      "name": "update:open",
+      "description": "Shown or hidden (timeout, close, action)."
+    },
+    {
+      "name": "action",
+      "description": "Primary action clicked."
+    },
+    {
+      "name": "secondaryAction",
+      "description": "Secondary action clicked."
+    }
+  ],
+  "provider": {
+    "name": "GSnackbarProvider",
+    "props": "position bottom-right | bottom-center | top-right | top-center (default bottom-right), duration (5000), label (Notifications)",
+    "note": "Put it once near the app root and render GSnackbar inside it."
+  },
+  "tokens": [
+    {
+      "part": "root",
+      "property": "padding, gap, radius",
+      "token": "snackbar.base.{padding-y,padding-x,gap,radius}"
+    },
+    {
+      "part": "actions",
+      "property": "gaps, close icon",
+      "token": "snackbar.base.{actions-gap,button-gap,close-icon-size}"
+    },
+    {
+      "part": "side stroke",
+      "property": "left padding, start radius",
+      "token": "snackbar.side-stroke.{padding-left,radius-start}"
+    },
+    {
+      "part": "loader",
+      "property": "bar height",
+      "token": "snackbar.loader.bar-height"
+    },
+    {
+      "part": "colours",
+      "property": "toned / solid",
+      "token": "support.{error,alert,success,info}-{background,border}; chip.solid.*.bg-default; text.on-color; icon.*"
+    }
+  ],
+  "a11y": {
+    "role": "Reka region (aria-label \"Notifications (F8)\") with each toast announced through a live region; errors are assertive",
+    "keyboard": [
+      "F8 moves focus to the notifications",
+      "Tab reaches the actions and close",
+      "Esc closes the focused one",
+      "Swipe right dismisses on touch"
+    ],
+    "contrastPairs": [
+      "text.primary / secondary on support.*-background (new)",
+      "icon.* on support.*-background (new)",
+      "text.on-color on chip.solid.*.bg-default (new)"
+    ]
+  },
+  "platforms": {
+    "vue": "GSnackbar + GSnackbarProvider",
+    "flutter": "GrowSnackbar + showGrowSnackbar()",
+    "react": "Snackbar"
+  }
+}

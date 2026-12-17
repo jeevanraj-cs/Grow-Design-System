@@ -1,0 +1,113 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Switch",
+  "slug": "switch",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "188:391"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "SwitchRoot, SwitchThumb"
+  },
+  "description": "Toggle for a setting that takes effect immediately.",
+  "useInstead": [
+    {
+      "when": "The choice is submitted later with a form",
+      "component": "Checkbox"
+    }
+  ],
+  "props": [
+    {
+      "name": "size",
+      "type": "enum",
+      "values": [
+        "20",
+        "24"
+      ],
+      "default": "24",
+      "description": "Figma Size 20 / 24 (box size in px)."
+    },
+    {
+      "name": "modelValue",
+      "type": "boolean",
+      "default": false,
+      "description": "v-model."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Not interactive, dimmed. Figma State=Disabled."
+    },
+    {
+      "name": "required",
+      "type": "boolean",
+      "default": false,
+      "description": "Form validation."
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "Form field name."
+    }
+  ],
+  "slots": [],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "v-model. Flutter: onChanged(bool)."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "track",
+      "property": "width, height",
+      "token": "switch.size-<20|24>.{width,height}"
+    },
+    {
+      "part": "thumb",
+      "property": "size",
+      "token": "switch.size-<20|24>.thumb-size"
+    },
+    {
+      "part": "track",
+      "state": "off",
+      "property": "background",
+      "token": "border.strong"
+    },
+    {
+      "part": "track",
+      "state": "on",
+      "property": "background",
+      "token": "background.brand-primary (hover: button.solid.primary-hover)"
+    },
+    {
+      "part": "thumb",
+      "property": "background",
+      "token": "layer.01"
+    },
+    {
+      "part": "track",
+      "state": "disabled",
+      "property": "background",
+      "token": "border.disabled (on: button.solid.brand-disabled)"
+    }
+  ],
+  "a11y": {
+    "role": "switch (Reka SwitchRoot)",
+    "keyboard": [
+      "Space (and Enter) toggles",
+      "Tab focuses"
+    ],
+    "contrastPairs": [
+      "layer.01 (thumb) on border.strong (fails: Figma colour) and on background.brand-primary (passes in light, fails in dark brand)"
+    ]
+  },
+  "platforms": {
+    "vue": "GSwitch",
+    "flutter": "GrowSwitch",
+    "react": "Switch"
+  }
+}

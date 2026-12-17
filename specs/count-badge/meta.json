@@ -1,0 +1,28 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "CountBadge",
+  "slug": "count-badge",
+  "status": "ready",
+  "figma": { "file": "vXvACXdIkny3pptMBxRP4D", "node": "4150:2340" },
+  "behaviour": { "source": "scratch", "primitive": null },
+  "description": "Small brand-coloured pill with a number, e.g. unread or item counts. Static.",
+  "useInstead": [{ "when": "The label is text, not a number", "component": "Badge" }],
+  "props": [
+    { "name": "size", "type": "enum", "values": ["s", "m", "l", "xl"], "default": "m", "description": "Figma set Count Badge / S, M, L, XL." },
+    { "name": "shape", "type": "enum", "values": ["standard", "fully-rounded"], "default": "standard", "description": "Figma Shape." }
+  ],
+  "slots": [{ "name": "default", "description": "The count (text or number). Figma Count." }],
+  "events": [],
+  "tokens": [
+    { "part": "container", "property": "padding-inline, radius", "token": "count-badge.size-<size>.{padding-x,radius}" },
+    { "part": "container", "state": "fully-rounded", "property": "radius", "token": "radius.full" },
+    { "part": "container", "property": "background", "token": "background.brand-primary" },
+    { "part": "label", "property": "color", "token": "text.on-color" }
+  ],
+  "a11y": {
+    "role": "none (inline text)",
+    "keyboard": [],
+    "contrastPairs": ["existing: text.on-color on background.brand-primary"]
+  },
+  "platforms": { "vue": "GCountBadge", "flutter": "GrowCountBadge", "react": "CountBadge" }
+}

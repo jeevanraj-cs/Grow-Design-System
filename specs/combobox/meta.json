@@ -1,0 +1,160 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Combobox",
+  "slug": "combobox",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "424:1964"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "ComboboxRoot, ComboboxAnchor, ComboboxInput, ComboboxTrigger, ComboboxPortal, ComboboxContent, ComboboxViewport, ComboboxItem, ComboboxGroup, ComboboxLabel, ComboboxEmpty"
+  },
+  "description": "A text field with a list of options that filters as you type. Pick one value or several.",
+  "useInstead": [
+    {
+      "when": "Free text with no fixed choices",
+      "component": "Input"
+    },
+    {
+      "when": "Two to five choices, all visible",
+      "component": "Radio / Checkbox"
+    },
+    {
+      "when": "Search with results elsewhere on the page",
+      "component": "Searchbar"
+    }
+  ],
+  "props": [
+    {
+      "name": "modelValue",
+      "type": "string | string[]",
+      "description": "Selected value(s) (v-model); array when multiple. Flutter: values + onChanged(Set)."
+    },
+    {
+      "name": "options",
+      "type": "{ value, label, description?, disabled?, group? }[]",
+      "required": true,
+      "description": "The choices. Flutter: GrowComboboxOption (enabled, leading, trailing too)."
+    },
+    {
+      "name": "multiple",
+      "type": "boolean",
+      "default": false,
+      "description": "Several values. Figma Show Checkbox."
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "description": "Text when empty."
+    },
+    {
+      "name": "size",
+      "type": "s | m | l | xl",
+      "default": "m",
+      "description": "Same as Input."
+    },
+    {
+      "name": "invalid",
+      "type": "boolean",
+      "default": false,
+      "description": "Error state (also from Form Control)."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Flutter: enabled."
+    },
+    {
+      "name": "open",
+      "type": "boolean",
+      "default": false,
+      "description": "v-model:open."
+    },
+    {
+      "name": "emptyText",
+      "type": "string",
+      "default": "No results",
+      "description": "Shown when nothing matches. Translate."
+    },
+    {
+      "name": "toggleLabel",
+      "type": "string",
+      "default": "Show options",
+      "description": "Accessible name of the chevron button. Translate."
+    }
+  ],
+  "slots": [
+    {
+      "name": "option-leading",
+      "description": "Icon, avatar or image before the option text. Scope: { option }. Figma Option Icon / Has Image."
+    },
+    {
+      "name": "option-trailing",
+      "description": "Badge or other trailing content. Scope: { option }. Figma Has Badge."
+    }
+  ],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "Selection changed."
+    },
+    {
+      "name": "update:open",
+      "description": "List opened or closed."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "panel",
+      "property": "padding, gap, radius, border width",
+      "token": "combobox.panel.{padding,gap,radius,border-width}"
+    },
+    {
+      "part": "item",
+      "property": "padding, gap, radius",
+      "token": "combobox.item.{padding-y,padding-x,gap,radius}"
+    },
+    {
+      "part": "field",
+      "property": "box, sizes, states",
+      "token": "input.size-* + field.* (same as Input)"
+    },
+    {
+      "part": "item",
+      "property": "hover, active, selected background",
+      "token": "layer.01-hover, layer.01-active, layer.01-selected"
+    },
+    {
+      "part": "item",
+      "property": "text",
+      "token": "text.secondary (hover text.primary, selected text.brand-primary, disabled text.disabled)"
+    },
+    {
+      "part": "panel",
+      "property": "surface, border",
+      "token": "layer.01, border.subtle"
+    }
+  ],
+  "a11y": {
+    "role": "input role=combobox with aria-expanded / aria-controls; list role=listbox; options role=option (Reka)",
+    "keyboard": [
+      "Type to filter",
+      "Arrow Up/Down move the highlight",
+      "Enter picks",
+      "Esc closes",
+      "Chevron button opens the list"
+    ],
+    "contrastPairs": [
+      "text.secondary / primary / brand-primary on layer.01-hover, -active, -selected (new)",
+      "icon.brand-primary on layer.01-selected (new)"
+    ]
+  },
+  "platforms": {
+    "vue": "GCombobox",
+    "flutter": "GrowCombobox (no arrow-key navigation yet)",
+    "react": "Combobox"
+  }
+}

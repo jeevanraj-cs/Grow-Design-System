@@ -1,0 +1,156 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Tabs",
+  "slug": "tabs",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "3782:3219"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "TabsRoot, TabsList, TabsTrigger, TabsContent"
+  },
+  "description": "Switches between views of the same content. Filled (toned, in a tray) or stroked (underline) style, with optional icon and badge per tab.",
+  "useInstead": [
+    {
+      "when": "Steps in a fixed order",
+      "component": "Stepper"
+    },
+    {
+      "when": "Navigating to other pages",
+      "component": "Top Nav / Side Nav"
+    },
+    {
+      "when": "Show and hide one section",
+      "component": "Accordion / Collapsible"
+    }
+  ],
+  "props": [
+    {
+      "name": "modelValue",
+      "type": "string",
+      "description": "Value of the selected tab (v-model). Flutter: value + onChanged."
+    },
+    {
+      "name": "variant",
+      "type": "enum",
+      "values": [
+        "filled",
+        "stroked"
+      ],
+      "default": "filled",
+      "description": "Figma Tab Molecule State Toned / Filled Stroke."
+    },
+    {
+      "name": "shape",
+      "type": "enum",
+      "values": [
+        "cornered",
+        "rounded"
+      ],
+      "default": "cornered",
+      "description": "Filled only. Figma Tab.Type Cornered / Rounded."
+    },
+    {
+      "name": "size",
+      "type": "enum",
+      "values": [
+        "s",
+        "m",
+        "l",
+        "xl"
+      ],
+      "default": "m",
+      "description": "Figma Size."
+    },
+    {
+      "name": "GTab.value",
+      "type": "string",
+      "required": true,
+      "description": "Identifies the tab and its panel."
+    },
+    {
+      "name": "GTab.disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Not selectable."
+    },
+    {
+      "name": "GTabsPanel.value",
+      "type": "string",
+      "required": true,
+      "description": "Tab it belongs to."
+    }
+  ],
+  "slots": [
+    {
+      "name": "GTab default",
+      "description": "Tab title. Figma Tab Title."
+    },
+    {
+      "name": "GTab icon",
+      "description": "Figma HasIcon."
+    },
+    {
+      "name": "GTab badge",
+      "description": "Figma HasBadge (use a Count Badge)."
+    }
+  ],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "Selected tab changed."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "filled tab",
+      "property": "padding, gap, radius, icon size",
+      "token": "tabs.filled-<s|m|l|xl>.*; rounded: tabs.filled-rounded.radius"
+    },
+    {
+      "part": "stroked tab",
+      "property": "padding, gap, icon size",
+      "token": "tabs.stroked-<s|m|l|xl>.*"
+    },
+    {
+      "part": "filled tray",
+      "property": "padding, gap, radius, border",
+      "token": "tabs.list.*, layer.02, border.subtle"
+    },
+    {
+      "part": "selected filled",
+      "property": "background, text",
+      "token": "layer.01, text.primary"
+    },
+    {
+      "part": "selected stroked",
+      "property": "underline, text",
+      "token": "border.brand-solid (border-width.2), text.brand-primary"
+    },
+    {
+      "part": "inactive",
+      "property": "text",
+      "token": "text.secondary (hover text.primary, disabled text.disabled)"
+    }
+  ],
+  "a11y": {
+    "role": "tablist, tab, tabpanel (Reka)",
+    "keyboard": [
+      "Arrow Left/Right move and select",
+      "Home / End first / last",
+      "Tab moves into the panel",
+      "Disabled tabs are skipped"
+    ],
+    "contrastPairs": [
+      "text.secondary / primary / brand-primary on layer.01 and layer.02",
+      "border.brand-solid on layer.01"
+    ]
+  },
+  "platforms": {
+    "vue": "GTabs + GTabsList + GTab + GTabsPanel",
+    "flutter": "GrowTabs(tabs: [GrowTab], panels: {})",
+    "react": "Tabs + TabsList + Tab + TabsPanel"
+  }
+}

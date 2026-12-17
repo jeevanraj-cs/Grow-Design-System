@@ -1,0 +1,39 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Badge",
+  "slug": "badge",
+  "status": "ready",
+  "figma": { "file": "vXvACXdIkny3pptMBxRP4D", "node": "3204:10115" },
+  "behaviour": { "source": "scratch", "primitive": null },
+  "description": "Small static label that shows a status, category or tag. Not interactive.",
+  "useInstead": [
+    { "when": "A number counts unread items on another element", "component": "CountBadge" },
+    { "when": "The label can be clicked or removed", "component": "a chip component (not yet in Grow DS)" }
+  ],
+  "props": [
+    { "name": "variant", "type": "enum", "values": ["solid", "toned"], "default": "toned", "description": "Visual weight. Chip tokens exist for solid and toned." },
+    { "name": "intent", "type": "enum", "values": ["brand", "neutral", "danger", "warning", "success", "info"], "default": "brand", "description": "Colour meaning." },
+    { "name": "size", "type": "enum", "values": ["s", "m", "l", "xl"], "default": "m", "description": "Figma Size S/M/L/XL." },
+    { "name": "shape", "type": "enum", "values": ["rectangle", "rounded"], "default": "rectangle", "description": "Figma Shape. rounded = fully rounded ends." }
+  ],
+  "slots": [
+    { "name": "default", "description": "Label. Figma Label." },
+    { "name": "icon-left", "description": "Leading icon." },
+    { "name": "icon-right", "description": "Trailing icon." }
+  ],
+  "events": [],
+  "tokens": [
+    { "part": "container", "property": "padding, gap, radius", "token": "badge.size-<size>.{padding-y,padding-x,gap,radius}; badge.rounded.radius" },
+    { "part": "icon", "property": "size", "token": "badge.size-<size>.icon-size" },
+    { "part": "container", "state": "solid", "property": "background", "token": "chip.solid[.<intent>].bg-default" },
+    { "part": "label", "state": "solid", "property": "color", "token": "text.on-color" },
+    { "part": "container", "state": "toned", "property": "background, border", "token": "chip.toned[.<intent>].{bg-default,border}" },
+    { "part": "label", "state": "toned", "property": "color", "token": "text.brand-primary (brand) / text.primary" }
+  ],
+  "a11y": {
+    "role": "none (inline text)",
+    "keyboard": [],
+    "contrastPairs": ["text.primary on chip.toned.{error,alert,success,info}.bg-default (added)", "existing: text.on-color on chip.solid.*, text.brand-primary on chip.toned.bg-default"]
+  },
+  "platforms": { "vue": "GBadge", "flutter": "GrowBadge", "react": "Badge" }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Button",
+  "slug": "button",
+  "status": "ready",
+  "figma": { "file": "vXvACXdIkny3pptMBxRP4D", "node": "4071:1229" },
+  "behaviour": { "source": "scratch", "primitive": null },
+  "description": "Text button that triggers an action. Four visual variants, six intents, eight sizes, loading and disabled states.",
+  "useInstead": [
+    { "when": "The button shows only an icon", "component": "IconButton" },
+    { "when": "Several related buttons sit together", "component": "ButtonGroup" },
+    { "when": "The action navigates to another page", "component": "a link (not yet in Grow DS)" }
+  ],
+  "props": [
+    { "name": "variant", "type": "enum", "values": ["solid", "toned", "outlined", "ghost"], "default": "solid", "description": "Visual weight. Figma Style." },
+    { "name": "intent", "type": "enum", "values": ["brand", "neutral", "danger", "warning", "success", "info"], "default": "brand", "description": "Colour meaning. Figma Type." },
+    { "name": "size", "type": "enum", "values": ["28", "32", "36", "40", "44", "48", "56", "64"], "default": "40", "description": "Height in px. Figma Size." },
+    { "name": "disabled", "type": "boolean", "default": false, "description": "Not interactive, dimmed." },
+    { "name": "loading", "type": "boolean", "default": false, "description": "Shows a spinner, blocks clicks, sets aria-busy." },
+    { "name": "type", "type": "enum", "values": ["button", "submit", "reset"], "default": "button", "description": "Native button type (not in Figma)." }
+  ],
+  "slots": [
+    { "name": "default", "description": "Label. Figma button-text." },
+    { "name": "icon-left", "description": "Leading icon. Figma icon-left / has-icon-left." },
+    { "name": "icon-right", "description": "Trailing icon. Figma icon-right / has-icon-right." }
+  ],
+  "events": [{ "name": "click", "description": "Not emitted while disabled or loading." }],
+  "tokens": [
+    { "part": "container", "property": "height, padding, gap, radius", "token": "button.size-<size>.{height,padding-y,padding-x,gap,radius}" },
+    { "part": "icon", "property": "size", "token": "button.size-<size>.icon-size" },
+    { "part": "container", "state": "solid", "property": "background", "token": "button.solid.<intent>-{default,hover,active}" },
+    { "part": "label", "state": "solid", "property": "color", "token": "text.on-color" },
+    { "part": "container", "state": "toned", "property": "background", "token": "button.toned.<intent>-{default,hover,active}" },
+    { "part": "label", "state": "toned", "property": "color", "token": "text.brand-primary (brand) / text.primary" },
+    { "part": "container", "state": "outlined", "property": "background, border", "token": "layer.01[-hover,-active], border.strong, button.outlined.border-width" },
+    { "part": "container", "state": "ghost", "property": "background", "token": "transparent, layer.01-hover, layer.01-active" },
+    { "part": "container", "state": "disabled", "property": "background, color", "token": "button.neutral-disabled (solid brand: button.solid.brand-disabled), text.disabled" },
+    { "part": "container", "state": "focus-visible", "property": "outline", "token": "focus.blue" }
+  ],
+  "a11y": {
+    "role": "button (native <button>)",
+    "keyboard": ["Enter and Space activate", "Tab moves focus; disabled buttons are skipped, loading buttons stay focusable"],
+    "contrastPairs": ["text.on-color on button.solid.*", "text.brand-primary on button.toned.primary-*", "text.primary on button.toned.<intent>-* and layer.01-hover/active", "focus.blue on surfaces"]
+  },
+  "platforms": { "vue": "GButton", "flutter": "GrowButton", "react": "Button" }
+}

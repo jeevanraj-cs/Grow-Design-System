@@ -1,0 +1,126 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Tooltip",
+  "slug": "tooltip",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "1543:16260"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "TooltipProvider, TooltipRoot, TooltipTrigger, TooltipPortal, TooltipContent, TooltipArrow"
+  },
+  "description": "Short, non-interactive help text that appears on hover or keyboard focus of the element it describes.",
+  "useInstead": [
+    {
+      "when": "The content has buttons, links or a close button",
+      "component": "Popover (not built yet; Figma Tooltip variants with Buttons / Link / Show Close)"
+    },
+    {
+      "when": "Information the user must read",
+      "component": "Inline message or helper text"
+    }
+  ],
+  "props": [
+    {
+      "name": "title",
+      "type": "string",
+      "description": "Figma Content Title."
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "description": "Figma Content Desc."
+    },
+    {
+      "name": "side",
+      "type": "enum",
+      "values": [
+        "top",
+        "bottom",
+        "left",
+        "right"
+      ],
+      "default": "top",
+      "description": "Figma Position."
+    },
+    {
+      "name": "align",
+      "type": "enum",
+      "values": [
+        "center",
+        "start",
+        "end"
+      ],
+      "default": "center",
+      "description": "Figma Alignment."
+    },
+    {
+      "name": "delay",
+      "type": "number",
+      "default": 300,
+      "description": "Milliseconds before it opens on hover. Flutter: Duration."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Never opens. Flutter: enabled."
+    },
+    {
+      "name": "open",
+      "type": "boolean",
+      "description": "Optional controlled state (v-model:open). Vue only."
+    }
+  ],
+  "slots": [
+    {
+      "name": "default",
+      "description": "The trigger. Must be one focusable element (a button)."
+    },
+    {
+      "name": "content",
+      "description": "Replaces title and description."
+    }
+  ],
+  "events": [
+    {
+      "name": "update:open",
+      "description": "Open state changed."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "container",
+      "property": "padding, radius, max-width",
+      "token": "tooltip.base.{padding-y,padding-x,radius,max-width}"
+    },
+    {
+      "part": "container",
+      "property": "background",
+      "token": "layer.selected-inverted"
+    },
+    {
+      "part": "text, arrow",
+      "property": "colour",
+      "token": "layer.01 (text); arrow = background"
+    }
+  ],
+  "a11y": {
+    "role": "tooltip (Reka); trigger gets aria-describedby while open",
+    "keyboard": [
+      "Opens on focus, closes on blur",
+      "Esc closes",
+      "Not reachable by Tab itself"
+    ],
+    "contrastPairs": [
+      "layer.01 on layer.selected-inverted (passes)"
+    ]
+  },
+  "platforms": {
+    "vue": "GTooltip",
+    "flutter": "GrowTooltip",
+    "react": "Tooltip"
+  }
+}

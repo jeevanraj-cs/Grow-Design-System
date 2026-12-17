@@ -1,0 +1,30 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Avatar",
+  "slug": "avatar",
+  "status": "ready",
+  "figma": { "file": "vXvACXdIkny3pptMBxRP4D", "node": "701:3733" },
+  "behaviour": { "source": "scratch", "primitive": null },
+  "description": "Picture or initials that identify a person or entity. AvatarGroup shows several together.",
+  "useInstead": [{ "when": "A status or tag, not a person", "component": "Badge" }],
+  "props": [
+    { "name": "src", "type": "string", "description": "Image URL. Without it (or if it fails to load) the default slot is shown. Figma Type Image / Fallback." },
+    { "name": "alt", "type": "string", "default": "", "description": "Image text. Leave empty when the name is next to the avatar." },
+    { "name": "size", "type": "enum", "values": ["xxs", "xs", "sm", "md", "lg", "xl", "2xl"], "default": "md", "description": "Figma Size (16, 24, 32, 40, 48, 56, 64 px)." },
+    { "name": "shape", "type": "enum", "values": ["circle", "rounded"], "default": "circle", "description": "Figma Type Image Rounded = rounded." }
+  ],
+  "slots": [{ "name": "default", "description": "Fallback content, usually initials. Figma Text." }],
+  "events": [],
+  "tokens": [
+    { "part": "container", "property": "width, height, radius", "token": "avatar.size-<size>.{size,radius}" },
+    { "part": "container", "state": "rounded", "property": "radius", "token": "avatar.rounded-<size>.radius" },
+    { "part": "container", "state": "fallback", "property": "background, color", "token": "background.brand-subtle, text.brand-primary" },
+    { "part": "container", "property": "border", "token": "border-width.1, border.subtle" }
+  ],
+  "a11y": {
+    "role": "img (when image has alt) / inline text",
+    "keyboard": [],
+    "contrastPairs": ["existing: text.brand-primary on background.brand-subtle"]
+  },
+  "platforms": { "vue": "GAvatar", "flutter": "GrowAvatar", "react": "Avatar" }
+}

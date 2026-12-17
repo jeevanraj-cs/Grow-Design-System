@@ -3,73 +3,213 @@
   "title": "Grow component meta",
   "description": "Machine-readable component spec shared by Vue, Flutter, React, docs and the AI manifest.",
   "type": "object",
-  "required": ["name", "slug", "status", "behaviour", "description", "props", "tokens", "a11y", "platforms"],
+  "required": [
+    "name",
+    "slug",
+    "status",
+    "behaviour",
+    "description",
+    "props",
+    "tokens",
+    "a11y",
+    "platforms"
+  ],
   "properties": {
-    "name": { "type": "string", "pattern": "^[A-Z][A-Za-z]+$" },
-    "slug": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
-    "status": { "enum": ["draft", "in-review", "ready", "implemented"] },
+    "name": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Za-z ]+$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "in-review",
+        "ready",
+        "implemented"
+      ]
+    },
     "figma": {
       "type": "object",
-      "properties": { "file": { "type": "string" }, "node": { "type": "string" } }
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "node": {
+          "type": "string"
+        }
+      }
     },
     "behaviour": {
       "type": "object",
-      "required": ["source"],
+      "required": [
+        "source"
+      ],
       "properties": {
-        "source": { "enum": ["scratch", "reka-ui", "tanstack-table"] },
-        "primitive": { "type": ["string", "null"], "description": "Reka UI primitive name, e.g. ComboboxRoot" }
+        "source": {
+          "enum": [
+            "scratch",
+            "reka-ui",
+            "tanstack-table"
+          ]
+        },
+        "primitive": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Reka UI primitive name, e.g. ComboboxRoot"
+        },
+        "notes": {
+          "type": "string"
+        }
       }
     },
-    "description": { "type": "string" },
+    "description": {
+      "type": "string"
+    },
     "useInstead": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["when", "component"],
-        "properties": { "when": { "type": "string" }, "component": { "type": "string" } }
+        "required": [
+          "when",
+          "component"
+        ],
+        "properties": {
+          "when": {
+            "type": "string"
+          },
+          "component": {
+            "type": "string"
+          }
+        }
       }
     },
     "props": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["name", "type"],
+        "required": [
+          "name",
+          "type"
+        ],
         "properties": {
-          "name": { "type": "string" },
-          "type": { "enum": ["enum", "boolean", "string", "number", "icon", "node"] },
-          "values": { "type": "array" },
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "description": "A TypeScript-style type: \"boolean\", \"string\", \"number\", or a union such as \"s | m | l\" or \"string | string[]\"."
+          },
+          "values": {
+            "type": "array"
+          },
           "default": {},
-          "required": { "type": "boolean" },
-          "description": { "type": "string" }
+          "required": {
+            "type": "boolean"
+          },
+          "description": {
+            "type": "string"
+          }
         }
       }
     },
-    "slots": { "type": "array", "items": { "type": "object" } },
-    "events": { "type": "array", "items": { "type": "object" } },
+    "slots": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
     "tokens": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["part", "property", "token"],
+        "required": [
+          "part",
+          "property",
+          "token"
+        ],
         "properties": {
-          "part": { "type": "string" },
-          "state": { "type": "string" },
-          "property": { "type": "string" },
-          "token": { "type": "string" }
+          "part": {
+            "type": "string"
+          },
+          "state": {
+            "type": "string"
+          },
+          "property": {
+            "type": "string"
+          },
+          "token": {
+            "type": "string"
+          }
         }
       }
     },
     "a11y": {
       "type": "object",
       "properties": {
-        "role": { "type": "string" },
-        "keyboard": { "type": "array", "items": { "type": "string" } },
-        "contrastPairs": { "type": "array", "items": { "type": "string" } }
+        "role": {
+          "type": "string"
+        },
+        "keyboard": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "contrastPairs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
       }
     },
     "platforms": {
       "type": "object",
-      "properties": { "vue": { "type": "string" }, "flutter": { "type": "string" }, "react": { "type": "string" } }
+      "properties": {
+        "vue": {
+          "type": "string"
+        },
+        "flutter": {
+          "type": "string"
+        },
+        "react": {
+          "type": "string"
+        }
+      }
+    },
+    "subcomponents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "props": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "provider": {
+      "type": "object"
     }
   }
 }

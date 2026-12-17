@@ -1,0 +1,143 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Table",
+  "slug": "table",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "876:2313"
+  },
+  "behaviour": {
+    "source": "tanstack-table",
+    "primitive": "table, useTable with rowSortingFeature, rowSelectionFeature",
+    "notes": "@tanstack/vue-table 9.3.1 (headless sorting and row selection) + own markup"
+  },
+  "description": "Rows and columns of data, with sortable column headers and optional row selection. Core table only: paging is the Pagination component.",
+  "useInstead": [
+    {
+      "when": "A few label / value pairs",
+      "component": "Card or description list"
+    },
+    {
+      "when": "Layout, not data",
+      "component": "CSS grid"
+    }
+  ],
+  "props": [
+    {
+      "name": "data",
+      "type": "T[]",
+      "description": "The rows. Flutter: rows."
+    },
+    {
+      "name": "columns",
+      "type": "{ key, header, sortable?, align?, hideHeader? }[]",
+      "description": "Columns. Flutter: GrowTableColumn(key, header, cell, sortValue, alignEnd, hideHeader, flex)."
+    },
+    {
+      "name": "rowId",
+      "type": "keyof T | (row, index) => string",
+      "default": "row position",
+      "description": "Stable id of a row; used by selection. Use a real id when rows can move or change."
+    },
+    {
+      "name": "selectable",
+      "type": "boolean",
+      "default": false,
+      "description": "Adds the checkbox column and select-all (Figma header Checkbox)."
+    },
+    {
+      "name": "selection",
+      "type": "string[]",
+      "default": "[]",
+      "description": "v-model:selection, the ids of the selected rows. Flutter: selected + onSelectionChanged."
+    },
+    {
+      "name": "sorting",
+      "type": "{ key, desc } | null",
+      "default": "null",
+      "description": "v-model:sorting, one column at a time: ascending, descending, none. Flutter: sort + onSortChanged."
+    },
+    {
+      "name": "stroked",
+      "type": "boolean",
+      "default": true,
+      "description": "Lines between rows (Figma Stroked)."
+    },
+    {
+      "name": "clickable",
+      "type": "boolean",
+      "default": false,
+      "description": "Rows can be focused and pressed; emits rowClick. Flutter: onRowTap."
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "description": "Name of the table. Flutter: semanticLabel."
+    },
+    {
+      "name": "selectAllLabel / selectRowLabel / sortLabel",
+      "type": "string / functions",
+      "description": "Names of the controls. Translate."
+    }
+  ],
+  "slots": [
+    {
+      "name": "cell-<key>",
+      "description": "Custom cell. Scope: { row, value, index }. Use `cell-actions` for the trailing actions cell (Figma row Type Actions)."
+    },
+    {
+      "name": "header-<key>",
+      "description": "Custom header content (for a leading icon)."
+    }
+  ],
+  "events": [
+    {
+      "name": "update:selection",
+      "description": "Selected ids changed."
+    },
+    {
+      "name": "update:sorting",
+      "description": "Sort changed."
+    },
+    {
+      "name": "rowClick",
+      "description": "A clickable row was clicked or Enter / Space pressed. (row, index)."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "row",
+      "property": "padding, gap, min height",
+      "token": "table.row.{padding-y,padding-x,gap,height}"
+    },
+    {
+      "part": "header",
+      "property": "padding, gap",
+      "token": "table.header.{padding-y,padding-x,gap}"
+    },
+    {
+      "part": "colours",
+      "property": "header, row states",
+      "token": "layer.02 header; layer.01 row, -hover, -selected, -active; border.subtle lines; text.secondary header; icon.secondary / icon.primary sort arrows"
+    }
+  ],
+  "a11y": {
+    "role": "table with column headers (scope col), aria-sort on sortable headers, aria-selected on selectable rows",
+    "keyboard": [
+      "Tab to a sort button, Enter / Space sorts",
+      "Tab to a checkbox, Space toggles",
+      "Clickable rows: Tab focuses the row, Enter / Space activates"
+    ],
+    "contrastPairs": [
+      "text.primary / secondary on layer.02 and layer.01-active (new)",
+      "icon.primary / secondary on layer.02 and layer.01-selected (new)",
+      "text.primary on layer.01-hover / -selected (existing)"
+    ]
+  },
+  "platforms": {
+    "vue": "GTable (TanStack Table)",
+    "flutter": "GrowTable (own sorting, no TanStack)",
+    "react": "Table (TanStack Table, later)"
+  }
+}

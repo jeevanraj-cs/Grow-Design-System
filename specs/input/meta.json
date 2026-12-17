@@ -1,0 +1,145 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Input",
+  "slug": "input",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "3677:6724"
+  },
+  "behaviour": {
+    "source": "scratch",
+    "primitive": null
+  },
+  "description": "Single-line text field. Label, helper text and character count come from Form Control.",
+  "useInstead": [
+    {
+      "when": "The text spans several lines",
+      "component": "Textarea"
+    },
+    {
+      "when": "The user searches",
+      "component": "Searchbar"
+    },
+    {
+      "when": "Label, helper text, required marker, character limit",
+      "component": "FormControl (wraps the Input)"
+    }
+  ],
+  "props": [
+    {
+      "name": "size",
+      "type": "enum",
+      "values": [
+        "s",
+        "m",
+        "l",
+        "xl"
+      ],
+      "default": "m",
+      "description": "Figma Size S / M / L / XL."
+    },
+    {
+      "name": "invalid",
+      "type": "boolean",
+      "default": false,
+      "description": "Error state (Figma error state). Sets aria-invalid."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Not interactive, dimmed."
+    },
+    {
+      "name": "readonly",
+      "type": "boolean",
+      "default": false,
+      "description": "Visible and focusable but not editable."
+    }
+  ],
+  "slots": [
+    {
+      "name": "icon-left",
+      "description": "Leading icon. Figma Show Icon."
+    },
+    {
+      "name": "icon-right",
+      "description": "Trailing icon."
+    },
+    {
+      "name": "units",
+      "description": "Short unit text after the value. Figma Show Units / Units."
+    }
+  ],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "v-model. Flutter: onChanged."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "container",
+      "property": "height, width, min-width, padding, radius",
+      "token": "input.size-<size>.{height,width,min-width,padding-y,padding-x,radius}"
+    },
+    {
+      "part": "container",
+      "state": "default",
+      "property": "background",
+      "token": "field.01"
+    },
+    {
+      "part": "container",
+      "state": "hover",
+      "property": "background",
+      "token": "field.01-hover"
+    },
+    {
+      "part": "container",
+      "property": "border",
+      "token": "border.strong, border-width.1"
+    },
+    {
+      "part": "container",
+      "state": "focus-within",
+      "property": "border, outline",
+      "token": "field.focused-blue"
+    },
+    {
+      "part": "container",
+      "state": "invalid",
+      "property": "background, border",
+      "token": "field.error, border.error"
+    },
+    {
+      "part": "container",
+      "state": "disabled",
+      "property": "background, border, text",
+      "token": "field.disabled, border.disabled, text.disabled"
+    },
+    {
+      "part": "text",
+      "property": "color / placeholder",
+      "token": "text.primary / text.placeholder"
+    }
+  ],
+  "a11y": {
+    "role": "textbox (native input / textarea)",
+    "keyboard": [
+      "Normal text editing",
+      "Tab focuses the field"
+    ],
+    "contrastPairs": [
+      "text.primary on field.01-hover, field.error (pass)",
+      "text.placeholder on field.01-hover (fails: Figma colour)",
+      "border.strong, border.error on field.01 / field.01-hover / field.error (fail: Figma colour); field.focused-blue, icon.primary, icon.secondary (pass)"
+    ]
+  },
+  "platforms": {
+    "vue": "GInput",
+    "flutter": "GrowInput",
+    "react": "Input"
+  }
+}

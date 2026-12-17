@@ -1,0 +1,129 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Dialog",
+  "slug": "dialog",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "1168:5595"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "DialogRoot, DialogTrigger, DialogPortal, DialogOverlay, DialogContent, DialogTitle, DialogDescription, DialogClose"
+  },
+  "description": "A modal window above the page with a title, a body and optional footer buttons. Focus is trapped inside until it closes.",
+  "useInstead": [
+    {
+      "when": "A short hint on hover",
+      "component": "Tooltip"
+    },
+    {
+      "when": "A message that does not block the page",
+      "component": "Snackbar / Inline Message"
+    },
+    {
+      "when": "Content that is not modal (menus, popovers)",
+      "component": "Popover (not built)"
+    }
+  ],
+  "props": [
+    {
+      "name": "open",
+      "type": "boolean",
+      "default": false,
+      "description": "v-model:open. Flutter: showGrowDialog / Navigator.pop."
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "required": true,
+      "description": "Dialog title. It names the dialog for screen readers."
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "description": "Optional muted text at the top of the body; also the accessible description."
+    },
+    {
+      "name": "showClose",
+      "type": "boolean",
+      "default": true,
+      "description": "Close icon button in the header."
+    },
+    {
+      "name": "closeLabel",
+      "type": "string",
+      "default": "Close",
+      "description": "Accessible name of the close button. Translate this."
+    }
+  ],
+  "slots": [
+    {
+      "name": "trigger",
+      "description": "Element that opens the dialog (optional; you can also set open yourself)."
+    },
+    {
+      "name": "default",
+      "description": "Body. Figma body."
+    },
+    {
+      "name": "footer",
+      "description": "Buttons, right-aligned. Scope: close() closes the dialog. Figma footer."
+    }
+  ],
+  "events": [
+    {
+      "name": "update:open",
+      "description": "Open state changed."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "surface",
+      "property": "radius, width",
+      "token": "dialog.base.{radius,width}"
+    },
+    {
+      "part": "header",
+      "property": "padding, gap",
+      "token": "dialog.header.{padding-top,padding-right,padding-bottom,padding-left,gap}"
+    },
+    {
+      "part": "body",
+      "property": "padding, gap",
+      "token": "dialog.body.{padding-y,padding-x,gap}"
+    },
+    {
+      "part": "footer",
+      "property": "padding, gap",
+      "token": "dialog.footer.{padding-y,padding-x,gap}"
+    },
+    {
+      "part": "overlay",
+      "property": "background",
+      "token": "background.overlay"
+    },
+    {
+      "part": "surface",
+      "property": "background, dividers",
+      "token": "layer.01, border.subtle"
+    }
+  ],
+  "a11y": {
+    "role": "dialog, labelled by the title (Reka); page behind is aria-hidden",
+    "keyboard": [
+      "Tab cycles inside the dialog",
+      "Esc closes",
+      "Focus returns to the trigger on close",
+      "Focus moves into the dialog on open"
+    ],
+    "contrastPairs": [
+      "text on layer.01 (existing)"
+    ]
+  },
+  "platforms": {
+    "vue": "GDialog",
+    "flutter": "GrowDialog + showGrowDialog()",
+    "react": "Dialog"
+  }
+}

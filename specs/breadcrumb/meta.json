@@ -1,0 +1,104 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Breadcrumb",
+  "slug": "breadcrumb",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "668:3952"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "nav > ol, DropdownMenuRoot / Trigger / Content / Item",
+    "notes": "scratch + reka-ui DropdownMenu for the hidden-pages menu"
+  },
+  "description": "The path from the top of the site to the current page. Each earlier step is a link. Long paths fold the middle into a \"...\" menu.",
+  "useInstead": [
+    {
+      "when": "Switching between views on the same page",
+      "component": "Tabs"
+    },
+    {
+      "when": "Going through steps of a task",
+      "component": "Stepper"
+    }
+  ],
+  "props": [
+    {
+      "name": "items",
+      "type": "{ label, href?, disabled? }[]",
+      "description": "The trail, first to last. The last item is the current page. Flutter: GrowBreadcrumbItem(label, onTap, enabled)."
+    },
+    {
+      "name": "maxItems",
+      "type": "number",
+      "default": 4,
+      "description": "Most items shown at once (minimum 3). Longer trails keep the first and the last ones."
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "default": "Breadcrumb",
+      "description": "Name of the navigation landmark. Flutter: semanticLabel."
+    },
+    {
+      "name": "moreLabel",
+      "type": "string",
+      "default": "Show hidden pages",
+      "description": "Name of the \"...\" button. Translate."
+    }
+  ],
+  "slots": [
+    {
+      "name": "item",
+      "description": "Replaces the link and current page of one item. Scope: { item, current }. Use it for router links."
+    }
+  ],
+  "events": [],
+  "tokens": [
+    {
+      "part": "list",
+      "property": "gap",
+      "token": "breadcrumb.base.gap"
+    },
+    {
+      "part": "item",
+      "property": "gap, icon size",
+      "token": "breadcrumb.item.{gap,icon-size}"
+    },
+    {
+      "part": "ellipsis",
+      "property": "padding, icon size",
+      "token": "breadcrumb.ellipsis.{padding,icon-size}"
+    },
+    {
+      "part": "menu item",
+      "property": "padding, gap",
+      "token": "breadcrumb.menu-item.{padding-y,padding-x,gap}"
+    },
+    {
+      "part": "colours",
+      "property": "link, current, hover",
+      "token": "link.secondary (+ -hover), text.primary, link.disabled, icon.secondary, layer.01 / layer.01-hover"
+    }
+  ],
+  "a11y": {
+    "role": "nav (named) with an ordered list; the current page has aria-current=\"page\"; the \"...\" is a menu button",
+    "keyboard": [
+      "Tab moves through links",
+      "Enter on a link follows it",
+      "Enter / Space / Arrow Down opens the hidden pages menu",
+      "Arrow keys move in the menu, Esc closes"
+    ],
+    "contrastPairs": [
+      "link.secondary and link.secondary-hover on surfaces (new)",
+      "icon.secondary on layer.01-hover (new)",
+      "text.primary on layer.01-hover (existing)"
+    ]
+  },
+  "platforms": {
+    "vue": "GBreadcrumb",
+    "flutter": "GrowBreadcrumb",
+    "react": "Breadcrumb"
+  }
+}

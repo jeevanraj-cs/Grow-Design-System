@@ -1,0 +1,100 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Collapsible",
+  "slug": "collapsible",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "701:1177"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "CollapsibleRoot, CollapsibleTrigger, CollapsibleContent"
+  },
+  "description": "A heading with a toggle that shows or hides extra content. Items that should always show can go in the preview slot.",
+  "useInstead": [
+    {
+      "when": "A list of sections",
+      "component": "Accordion"
+    },
+    {
+      "when": "Hide a whole panel",
+      "component": "Dialog / Side Nav"
+    }
+  ],
+  "props": [
+    {
+      "name": "open",
+      "type": "boolean",
+      "default": false,
+      "description": "v-model:open. Figma Open True / False. Flutter: open + onChanged."
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "description": "Figma Title."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Toggle does nothing. Flutter: enabled."
+    }
+  ],
+  "slots": [
+    {
+      "name": "default",
+      "description": "Content shown only when open. Figma Collapsible 02–05 items."
+    },
+    {
+      "name": "preview",
+      "description": "Content always shown under the title. Figma Collapsible 01."
+    },
+    {
+      "name": "title",
+      "description": "Replaces the title text."
+    }
+  ],
+  "events": [
+    {
+      "name": "update:open",
+      "description": "Open state changed."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "root",
+      "property": "gap between title, preview and content items",
+      "token": "collapsible.base.gap"
+    },
+    {
+      "part": "header",
+      "property": "horizontal padding, gap title to toggle",
+      "token": "collapsible.base.{trigger-padding-x,trigger-gap}"
+    },
+    {
+      "part": "toggle",
+      "property": "icon size, colour",
+      "token": "icon-size.16, icon.secondary (hover icon.primary, disabled icon.disabled)"
+    },
+    {
+      "part": "title",
+      "property": "colour",
+      "token": "text.primary"
+    }
+  ],
+  "a11y": {
+    "role": "button[aria-expanded] controlling a region (Reka); title is an h3",
+    "keyboard": [
+      "Enter / Space toggles"
+    ],
+    "contrastPairs": [
+      "text.primary on background (existing)"
+    ]
+  },
+  "platforms": {
+    "vue": "GCollapsible",
+    "flutter": "GrowCollapsible",
+    "react": "Collapsible"
+  }
+}

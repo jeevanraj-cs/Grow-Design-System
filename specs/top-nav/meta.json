@@ -1,0 +1,108 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Top Nav",
+  "slug": "top-nav",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "3391:27780"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "header; DropdownMenuRoot / Trigger / Content / Item",
+    "notes": "scratch + reka-ui DropdownMenu for the user menu"
+  },
+  "description": "The bar across the top of an app: logo or title on the left, a search in the middle, and the notification bell and the signed-in user on the right.",
+  "useInstead": [
+    {
+      "when": "Navigation down the side",
+      "component": "Side Nav"
+    },
+    {
+      "when": "A heading inside the page",
+      "component": "(a normal heading)"
+    }
+  ],
+  "props": [
+    {
+      "name": "label",
+      "type": "string",
+      "description": "Optional name of the header region."
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "GTopNavNotification",
+      "props": "active, label, activeLabel; slot default replaces the bell",
+      "note": "Figma Notification State Default / Active (Active = `active`, shows a dot). Click is a normal button click. No panel is built. Flutter: GrowTopNavNotification(active, onPressed)."
+    },
+    {
+      "name": "GTopNavUser",
+      "props": "name, detail, avatarSrc, initials, display avatar-name | name | avatar; slot menu",
+      "note": "Figma User Details Avatar & Name / Name Only / Avatar Only; Has Options = the `menu` slot (shows a chevron and opens a menu). Flutter: GrowTopNavUser(name, detail, avatar, display, menuItems)."
+    },
+    {
+      "name": "GTopNavMenuItem",
+      "props": "label, href, disabled; event select",
+      "note": "An item for the user menu."
+    }
+  ],
+  "slots": [
+    {
+      "name": "start",
+      "description": "Logo or page title."
+    },
+    {
+      "name": "search",
+      "description": "Usually a GSearchbar. Grows to the Figma width of 400px, then stops."
+    },
+    {
+      "name": "default",
+      "description": "Anything else in the middle."
+    },
+    {
+      "name": "actions",
+      "description": "Right side: notification and user."
+    }
+  ],
+  "events": [],
+  "tokens": [
+    {
+      "part": "bar",
+      "property": "min height, padding, gap, search width",
+      "token": "top-nav.base.{height,padding-y,padding-x,gap,items-gap,search-width}"
+    },
+    {
+      "part": "notification",
+      "property": "padding, radius, icon size",
+      "token": "top-nav.notification.{padding,radius,icon-size}"
+    },
+    {
+      "part": "user",
+      "property": "gap, height",
+      "token": "top-nav.user.{gap,height}"
+    },
+    {
+      "part": "colours",
+      "property": "bar, hover, dot",
+      "token": "layer.01 bar and border.subtle line; layer.01-hover / -active; icon.secondary; support.error dot"
+    }
+  ],
+  "a11y": {
+    "role": "header (banner when it is the page header); bell is a named button (name changes when there is something new); the user menu button is a menu button with a name",
+    "keyboard": [
+      "Tab through search, bell, user",
+      "Enter / Space / Arrow Down opens the user menu",
+      "Arrow keys move in the menu, Esc closes"
+    ],
+    "contrastPairs": [
+      "icon.secondary on layer.01 / layer.01-hover (existing)",
+      "text.primary / secondary on layer.01 (existing)"
+    ]
+  },
+  "platforms": {
+    "vue": "GTopNav + GTopNavNotification / GTopNavUser / GTopNavMenuItem",
+    "flutter": "GrowTopNav + GrowTopNavNotification / GrowTopNavUser",
+    "react": "TopNav"
+  }
+}

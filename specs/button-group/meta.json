@@ -1,0 +1,30 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "ButtonGroup",
+  "slug": "button-group",
+  "status": "ready",
+  "figma": { "file": "vXvACXdIkny3pptMBxRP4D", "node": "4055:4271" },
+  "behaviour": { "source": "scratch", "primitive": null },
+  "description": "Joins related Button and Icon Button children into one segmented control. Sets one shared size.",
+  "useInstead": [
+    { "when": "The actions are unrelated or have different weight", "component": "Button (separate)" },
+    { "when": "Switching between views with panels", "component": "Tabs" }
+  ],
+  "props": [
+    { "name": "size", "type": "enum", "values": ["28", "32", "36", "40", "44", "48", "56", "64"], "default": "40", "description": "Size given to children that do not set their own. Figma Size." },
+    { "name": "ariaLabel", "type": "string", "description": "Accessible name of the group (recommended)." }
+  ],
+  "slots": [{ "name": "default", "description": "Button and IconButton children. Figma Button Group Slot." }],
+  "events": [],
+  "tokens": [
+    { "part": "container", "property": "outer corner radius", "token": "button-group.base.radius" },
+    { "part": "children", "property": "border overlap", "token": "button.outlined.border-width" },
+    { "part": "children", "property": "divider (non-outlined)", "token": "background" }
+  ],
+  "a11y": {
+    "role": "group",
+    "keyboard": ["Tab moves through each button in order (no roving focus)"],
+    "contrastPairs": ["none new; children use Button pairs"]
+  },
+  "platforms": { "vue": "GButtonGroup", "flutter": "GrowButtonGroup", "react": "ButtonGroup" }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Separator",
+  "slug": "separator",
+  "status": "ready",
+  "figma": { "file": "vXvACXdIkny3pptMBxRP4D", "node": "668:4219" },
+  "behaviour": { "source": "scratch", "primitive": null },
+  "description": "A thin line that divides content, horizontal or vertical.",
+  "useInstead": [{ "when": "You need space, not a line", "component": "gap / padding tokens" }],
+  "props": [
+    { "name": "orientation", "type": "enum", "values": ["horizontal", "vertical"], "default": "horizontal", "description": "Figma Vert. / Horz." },
+    { "name": "strong", "type": "boolean", "default": false, "description": "Uses separator.strong instead of separator.subtle." },
+    { "name": "decorative", "type": "boolean", "default": false, "description": "Hides it from assistive technology (role none)." }
+  ],
+  "slots": [],
+  "events": [],
+  "tokens": [
+    { "part": "line", "property": "thickness", "token": "border-width.1" },
+    { "part": "line", "state": "vertical", "property": "height", "token": "separator.vertical.length" },
+    { "part": "line", "property": "colour", "token": "separator.subtle / separator.strong" }
+  ],
+  "a11y": {
+    "role": "separator (none when decorative)",
+    "keyboard": [],
+    "contrastPairs": ["none: decorative divider, no text"]
+  },
+  "platforms": { "vue": "GSeparator", "flutter": "GrowSeparator", "react": "Separator" }
+}

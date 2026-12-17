@@ -1,0 +1,32 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "IconButton",
+  "slug": "icon-button",
+  "status": "ready",
+  "figma": { "file": "vXvACXdIkny3pptMBxRP4D", "node": "4073:1304" },
+  "behaviour": { "source": "scratch", "primitive": null },
+  "description": "Square button that shows only an icon. Same variants, intents and states as Button.",
+  "useInstead": [{ "when": "The button has a visible text label", "component": "Button" }],
+  "props": [
+    { "name": "ariaLabel", "type": "string", "required": true, "description": "Accessible name. Required: there is no visible text." },
+    { "name": "variant", "type": "enum", "values": ["solid", "toned", "outlined", "ghost"], "default": "solid", "description": "Same as Button." },
+    { "name": "intent", "type": "enum", "values": ["brand", "neutral", "danger", "warning", "success", "info"], "default": "brand", "description": "Same as Button." },
+    { "name": "size", "type": "enum", "values": ["28", "32", "36", "40", "44", "48", "56", "64"], "default": "40", "description": "Width and height in px. Figma Size." },
+    { "name": "disabled", "type": "boolean", "default": false, "description": "Not interactive, dimmed." },
+    { "name": "loading", "type": "boolean", "default": false, "description": "Spinner replaces the icon, blocks clicks, sets aria-busy." },
+    { "name": "type", "type": "enum", "values": ["button", "submit", "reset"], "default": "button", "description": "Native button type (not in Figma)." }
+  ],
+  "slots": [{ "name": "default", "description": "The icon. Figma icon (INSTANCE_SWAP). Sized by the component." }],
+  "events": [{ "name": "click", "description": "Not emitted while disabled or loading." }],
+  "tokens": [
+    { "part": "container", "property": "width, height, padding, radius", "token": "icon-button.size-<size>.{size,padding,radius}" },
+    { "part": "icon", "property": "size", "token": "icon-button.size-<size>.icon-size" },
+    { "part": "container", "property": "colours per variant, intent and state", "token": "same as Button (specs/button/spec.md)" }
+  ],
+  "a11y": {
+    "role": "button (native <button>)",
+    "keyboard": ["Enter and Space activate", "Tab moves focus; disabled skipped, loading stays focusable"],
+    "contrastPairs": ["same as Button: icon uses the Button text colour on the Button background"]
+  },
+  "platforms": { "vue": "GIconButton", "flutter": "GrowIconButton", "react": "IconButton" }
+}

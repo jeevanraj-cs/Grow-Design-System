@@ -1,0 +1,135 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Checkbox",
+  "slug": "checkbox",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "188:391"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "CheckboxRoot, CheckboxIndicator"
+  },
+  "description": "Box that toggles one option on or off, with an indeterminate state for partly selected groups.",
+  "useInstead": [
+    {
+      "when": "Only one choice from several",
+      "component": "RadioGroup"
+    },
+    {
+      "when": "The change applies immediately",
+      "component": "Switch"
+    }
+  ],
+  "props": [
+    {
+      "name": "size",
+      "type": "enum",
+      "values": [
+        "20",
+        "24"
+      ],
+      "default": "24",
+      "description": "Figma Size 20 / 24 (box size in px)."
+    },
+    {
+      "name": "modelValue",
+      "type": "string",
+      "description": "true | false | 'indeterminate' (v-model). Figma State=Active / Default / Intermediate."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Not interactive, dimmed. Figma State=Disabled."
+    },
+    {
+      "name": "invalid",
+      "type": "boolean",
+      "default": false,
+      "description": "Error state. Sets aria-invalid."
+    },
+    {
+      "name": "required",
+      "type": "boolean",
+      "default": false,
+      "description": "Form validation."
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "Form field name."
+    },
+    {
+      "name": "value",
+      "type": "string",
+      "description": "Form value."
+    }
+  ],
+  "slots": [],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "v-model. Flutter: onChanged(bool?)."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "box",
+      "property": "size, radius, border-width",
+      "token": "checkbox.size-<20|24>.{size,radius,border-width}"
+    },
+    {
+      "part": "box",
+      "state": "unchecked",
+      "property": "background, border",
+      "token": "field.01, border.strong"
+    },
+    {
+      "part": "box",
+      "state": "hover",
+      "property": "background",
+      "token": "field.01-hover"
+    },
+    {
+      "part": "box",
+      "state": "checked",
+      "property": "background, border",
+      "token": "background.brand-primary (hover: button.solid.primary-hover, pressed: button.solid.primary-active)"
+    },
+    {
+      "part": "mark",
+      "property": "colour",
+      "token": "icon.on-color"
+    },
+    {
+      "part": "box",
+      "state": "disabled",
+      "property": "background, border, mark",
+      "token": "field.disabled, border.disabled, icon.on-color-disabled (checked: button.solid.brand-disabled)"
+    },
+    {
+      "part": "box",
+      "state": "focus-visible",
+      "property": "outline",
+      "token": "focus.blue"
+    }
+  ],
+  "a11y": {
+    "role": "checkbox (Reka CheckboxRoot, button role=checkbox)",
+    "keyboard": [
+      "Space toggles",
+      "Tab focuses"
+    ],
+    "contrastPairs": [
+      "icon.on-color on background.brand-primary (pass)",
+      "border.strong on field.01 (fails: Figma colour)"
+    ]
+  },
+  "platforms": {
+    "vue": "GCheckbox",
+    "flutter": "GrowCheckbox",
+    "react": "Checkbox"
+  }
+}

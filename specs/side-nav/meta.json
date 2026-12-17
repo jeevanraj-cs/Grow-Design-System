@@ -1,0 +1,153 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Side Nav",
+  "slug": "side-nav",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "345:1953"
+  },
+  "behaviour": {
+    "source": "reka-ui",
+    "primitive": "nav > ul, CollapsibleRoot / Trigger / Content",
+    "notes": "scratch + reka-ui Collapsible for sub-menus; GTooltip for the collapsed rail"
+  },
+  "description": "The main navigation down the side of an app: links with icons, grouped under headings, with optional sub-menus, and a button that shrinks it to an icon-only rail.",
+  "useInstead": [
+    {
+      "when": "Navigation across the top of the page",
+      "component": "Top Nav"
+    },
+    {
+      "when": "Switching views inside one page",
+      "component": "Tabs"
+    },
+    {
+      "when": "Showing the path to the current page",
+      "component": "Breadcrumb"
+    }
+  ],
+  "props": [
+    {
+      "name": "variant",
+      "type": "curve | sharp | tree",
+      "default": "curve",
+      "description": "Figma Version Curve Block / Sharp Block / Tree List."
+    },
+    {
+      "name": "collapsed",
+      "type": "boolean",
+      "default": false,
+      "description": "v-model:collapsed, the icon-only rail. Flutter: collapsed + onCollapsedChanged."
+    },
+    {
+      "name": "collapsible",
+      "type": "boolean",
+      "default": true,
+      "description": "Show the collapse button (Figma Sidebar Icons Expand / Collapse). Flutter: set onCollapsedChanged."
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "default": "Main",
+      "description": "Name of the navigation landmark. Flutter: semanticLabel."
+    },
+    {
+      "name": "collapseLabel / expandLabel",
+      "type": "string",
+      "description": "Names of the toggle button. Translate."
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "GSideNavItem",
+      "props": "label, href, selected, disabled, tag, shortcut, v-model:open; slots icon, default (sub-items)",
+      "note": "Figma Side Menu: Menu Title, Show Menu Tag (tag), Show Shortcut Key (shortcut), Icons (icon slot), Type Main Menu / With Sub-menu (default slot), State Selected / Disabled. Flutter: GrowSideNavItem(children: [GrowSideNavSubItem])."
+    },
+    {
+      "name": "GSideNavSubItem",
+      "props": "label, href, selected, disabled; slot icon",
+      "note": "Figma Submenu."
+    },
+    {
+      "name": "GSideNavHeading",
+      "props": "label, block",
+      "note": "Figma Menu Heading Style Plain / Block."
+    },
+    {
+      "name": "GSideNavSeparator",
+      "props": "none",
+      "note": "Figma Menu Separator."
+    }
+  ],
+  "slots": [
+    {
+      "name": "default",
+      "description": "Items, headings, separators."
+    },
+    {
+      "name": "header",
+      "description": "Logo or workspace switcher above the list."
+    },
+    {
+      "name": "footer",
+      "description": "Content beside the toggle at the bottom."
+    }
+  ],
+  "events": [
+    {
+      "name": "update:collapsed",
+      "description": "Collapsed or expanded."
+    },
+    {
+      "name": "update:open (item)",
+      "description": "A sub-menu opened or closed."
+    }
+  ],
+  "tokens": [
+    {
+      "part": "root",
+      "property": "width, padding, gap",
+      "token": "side-nav.base.{width,padding-y,padding-x,group-gap}"
+    },
+    {
+      "part": "item",
+      "property": "padding, gap, radius, icon size",
+      "token": "side-nav.item.{padding,gap,radius,icon-size}; sharp: side-nav.item-sharp.{padding-y,padding-x}"
+    },
+    {
+      "part": "sub-item",
+      "property": "padding, gap, radius, icon size",
+      "token": "side-nav.subitem.*"
+    },
+    {
+      "part": "heading / separator / toggle",
+      "property": "padding, radius, icon size",
+      "token": "side-nav.heading.padding-y, side-nav.separator.padding-y, side-nav.toggle.{padding,radius,icon-size}"
+    },
+    {
+      "part": "colours",
+      "property": "states",
+      "token": "layer.01 bg, layer.01-hover / -active / -selected, text.secondary, text.brand-primary (selected), text.disabled, icon.secondary / icon.brand-primary, border.subtle, border.brand-solid (sharp bar)"
+    }
+  ],
+  "a11y": {
+    "role": "nav (named) with lists; the current page has aria-current=\"page\"; sub-menu button has aria-expanded; toggle has aria-expanded and a name",
+    "keyboard": [
+      "Tab through items",
+      "Enter follows a link or opens a sub-menu",
+      "Space activates buttons",
+      "Collapsed: each item keeps its name (aria-label) and a tooltip"
+    ],
+    "contrastPairs": [
+      "text.brand-primary on layer.01-selected (existing)",
+      "text.secondary on layer.01-hover and layer.02 (existing)",
+      "icon.secondary on layer.01-hover (existing)"
+    ]
+  },
+  "platforms": {
+    "vue": "GSideNav + GSideNavItem / SubItem / Heading / Separator",
+    "flutter": "GrowSideNav(entries: [GrowSideNavItem, GrowSideNavHeading, GrowSideNavSeparator])",
+    "react": "SideNav"
+  }
+}

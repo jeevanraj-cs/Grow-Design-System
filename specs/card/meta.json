@@ -1,0 +1,136 @@
+{
+  "$schema": "../meta.schema.json",
+  "name": "Card",
+  "slug": "card",
+  "status": "ready",
+  "figma": {
+    "file": "vXvACXdIkny3pptMBxRP4D",
+    "node": "1156:9086"
+  },
+  "behaviour": {
+    "source": "scratch",
+    "primitive": null
+  },
+  "description": "A surface that groups a title, description, tags, an image and actions about one thing. Becomes a link when it has an href.",
+  "useInstead": [
+    {
+      "when": "A number with a trend",
+      "component": "Metric Card"
+    },
+    {
+      "when": "A message that interrupts",
+      "component": "Inline message / Dialog"
+    }
+  ],
+  "props": [
+    {
+      "name": "variant",
+      "type": "enum",
+      "values": [
+        "info",
+        "callout"
+      ],
+      "default": "info",
+      "description": "Figma set Info Card / Callout Card."
+    },
+    {
+      "name": "imagePosition",
+      "type": "enum",
+      "values": [
+        "left",
+        "right"
+      ],
+      "default": "right",
+      "description": "Callout only. Figma Type Image Left / Image Right."
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "description": "Figma Title Text."
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "description": "Figma Description."
+    },
+    {
+      "name": "href",
+      "type": "string",
+      "description": "Makes the whole card a link (hover and focus states). Flutter: onTap."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false,
+      "description": "Figma State=Disabled."
+    }
+  ],
+  "slots": [
+    {
+      "name": "image",
+      "description": "Banner (info: on top, callout: beside). Figma Banner Image."
+    },
+    {
+      "name": "tags",
+      "description": "Row of badges. Figma Chip / Card - Tags."
+    },
+    {
+      "name": "default",
+      "description": "Extra content. Figma Content slot."
+    },
+    {
+      "name": "actions",
+      "description": "Buttons. Figma Buttons."
+    },
+    {
+      "name": "title",
+      "description": "Replaces title text."
+    },
+    {
+      "name": "description",
+      "description": "Replaces description text."
+    }
+  ],
+  "events": [],
+  "tokens": [
+    {
+      "part": "info card",
+      "property": "radius, border-width, padding, gap",
+      "token": "card.info.{radius,border-width,padding-y,padding-x,gap}"
+    },
+    {
+      "part": "callout card",
+      "property": "radius, padding, gap, text gap",
+      "token": "card.callout.{radius,padding-y,padding-x,gap,content-gap}"
+    },
+    {
+      "part": "tags",
+      "property": "gap",
+      "token": "card.tags.gap"
+    },
+    {
+      "part": "surface",
+      "property": "background, border",
+      "token": "layer.01, border.subtle (hover link: border.strong; disabled: border.disabled)"
+    },
+    {
+      "part": "focus",
+      "property": "outline",
+      "token": "focus.blue"
+    }
+  ],
+  "a11y": {
+    "role": "div or a; title is an h3",
+    "keyboard": [
+      "Link card: Tab focuses, Enter follows"
+    ],
+    "contrastPairs": [
+      "text.primary / text.secondary on layer.01 (existing pairs)"
+    ]
+  },
+  "platforms": {
+    "vue": "GCard",
+    "flutter": "GrowCard",
+    "react": "Card"
+  }
+}
