@@ -11,7 +11,7 @@
     ".": "./dist/js/index.js"
   },
   "scripts": {
-    "build": "echo \"Phase 1: Style Dictionary build not implemented yet\""
+    "build": "echo \"Tokens are built by the root script: npm run tokens:build\""
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
