@@ -246,8 +246,7 @@ class _GrowButtonState extends State<GrowButton> with SingleTickerProviderStateM
         padding: im != null
             ? EdgeInsets.all(im.padding!)
             : EdgeInsets.symmetric(horizontal: m.paddingX!, vertical: m.paddingY!),
-        alignment: Alignment.center,
-        child: content,
+        child: im != null ? Center(child: content) : Align(widthFactor: 1, child: content),
       ),
     );
 
