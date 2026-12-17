@@ -5,13 +5,20 @@
   "type": "module",
   "packageManager": "pnpm@10.0.0",
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12"
   },
   "scripts": {
     "tokens:import": "node scripts/figma-colors-to-dtcg.mjs && node scripts/figma-ds-to-dtcg.mjs && node scripts/generate-hover.mjs && node scripts/figma-components-to-dtcg.mjs",
     "tokens:build": "node scripts/build-tokens.mjs",
     "tokens:check": "node scripts/check-contrast.mjs",
     "tokens": "npm run tokens:import && npm run tokens:build && npm run tokens:check",
-    "preview": "npm run tokens:build && node scripts/serve.mjs"
+    "preview": "npm run tokens:build && node scripts/serve.mjs",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r --if-present lint",
+    "specs:check": "node scripts/check-specs.mjs",
+    "ai": "node scripts/check-specs.mjs && node scripts/build-ai-manifest.mjs",
+    "ai:check": "node scripts/check-specs.mjs && node scripts/build-ai-manifest.mjs --check",
+    "test:scripts": "node --test scripts/"
   }
 }

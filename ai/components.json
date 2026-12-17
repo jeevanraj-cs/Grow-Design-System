@@ -1,0 +1,4337 @@
+{
+  "generatedBy": "scripts/build-ai-manifest.mjs",
+  "source": "specs/*/meta.json",
+  "count": 33,
+  "rules": [
+    "Use semantic tokens only: var(--g-…). Never hex, rgb, Tailwind palette names or primitive shades.",
+    "Never type a px value: use the component tokens (see each component `tokens`).",
+    "Hover and active colours are generated; do not hand-pick them.",
+    "New text/background or icon/background pairs go in tokens/contrast-pairs.json (WCAG 2.2 AA).",
+    "Use the Grow component API only (variant, intent, size …). Never import or re-export Reka UI / Radix.",
+    "States (hover, active, focus) are not props. disabled, loading and invalid are boolean props. Icons are slots."
+  ],
+  "components": [
+    {
+      "slug": "accordion",
+      "title": "Accordion",
+      "status": "ready",
+      "description": "A stack of sections whose content opens and closes. One open at a time, or several.",
+      "names": {
+        "vue": "GAccordion + GAccordionItem",
+        "flutter": "GrowAccordion(items: [GrowAccordionItem])",
+        "react": "Accordion + AccordionItem"
+      },
+      "css": ".g-accordion",
+      "useInstead": [
+        {
+          "when": "One section only",
+          "component": "Collapsible"
+        },
+        {
+          "when": "Switching between views",
+          "component": "Tabs"
+        }
+      ],
+      "props": [
+        {
+          "name": "modelValue",
+          "type": "string | string[]",
+          "description": "Open item value(s) (v-model); an array when multiple. Flutter: openValues + onChanged(Set)."
+        },
+        {
+          "name": "multiple",
+          "type": "boolean",
+          "default": false,
+          "description": "Several items open at once."
+        },
+        {
+          "name": "collapsible",
+          "type": "boolean",
+          "default": true,
+          "description": "Single mode: the open item can be closed."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Disables every item (Vue)."
+        },
+        {
+          "name": "GAccordionItem.value",
+          "type": "string",
+          "required": true,
+          "description": "Identifies the item."
+        },
+        {
+          "name": "GAccordionItem.title",
+          "type": "string",
+          "description": "Figma Title."
+        },
+        {
+          "name": "GAccordionItem.disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "This item cannot toggle."
+        }
+      ],
+      "slots": [
+        {
+          "name": "GAccordionItem default",
+          "description": "Content. Figma Content."
+        },
+        {
+          "name": "icon",
+          "description": "Leading icon. Figma Display Icon."
+        },
+        {
+          "name": "avatar",
+          "description": "Figma Show Avatar (use an Avatar)."
+        },
+        {
+          "name": "badge",
+          "description": "Figma Badge."
+        },
+        {
+          "name": "title",
+          "description": "Replaces the title text."
+        }
+      ],
+      "events": [
+        {
+          "name": "update:modelValue",
+          "description": "Open items changed."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "item",
+          "property": "padding, radius, gap (header to content), title gap, icon size",
+          "token": "accordion.item.{padding,radius,gap,title-gap,icon-size}"
+        },
+        {
+          "part": "item",
+          "property": "background, border",
+          "token": "layer.01, border.subtle"
+        },
+        {
+          "part": "title",
+          "property": "colour",
+          "token": "text.primary (disabled text.disabled)"
+        },
+        {
+          "part": "content",
+          "property": "colour",
+          "token": "text.secondary"
+        },
+        {
+          "part": "chevron, icons",
+          "property": "colour",
+          "token": "icon.secondary (disabled icon.disabled)"
+        }
+      ],
+      "a11y": {
+        "role": "h3 > button[aria-expanded], region (Reka)",
+        "keyboard": [
+          "Enter / Space toggles",
+          "Arrow Up/Down, Home/End move between headers",
+          "Tab moves through headers"
+        ],
+        "contrastPairs": [
+          "text.primary / text.secondary on layer.01 (existing)"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "AccordionRoot, AccordionItem, AccordionHeader, AccordionTrigger, AccordionContent"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "110:501"
+      },
+      "spec": "specs/accordion/spec.md"
+    },
+    {
+      "slug": "avatar",
+      "title": "Avatar",
+      "status": "ready",
+      "description": "Picture or initials that identify a person or entity. AvatarGroup shows several together.",
+      "names": {
+        "vue": "GAvatar",
+        "flutter": "GrowAvatar",
+        "react": "Avatar"
+      },
+      "css": ".g-avatar",
+      "useInstead": [
+        {
+          "when": "A status or tag, not a person",
+          "component": "Badge"
+        }
+      ],
+      "props": [
+        {
+          "name": "src",
+          "type": "string",
+          "description": "Image URL. Without it (or if it fails to load) the default slot is shown. Figma Type Image / Fallback."
+        },
+        {
+          "name": "alt",
+          "type": "string",
+          "default": "",
+          "description": "Image text. Leave empty when the name is next to the avatar."
+        },
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "xxs",
+            "xs",
+            "sm",
+            "md",
+            "lg",
+            "xl",
+            "2xl"
+          ],
+          "default": "md",
+          "description": "Figma Size (16, 24, 32, 40, 48, 56, 64 px)."
+        },
+        {
+          "name": "shape",
+          "type": "enum",
+          "values": [
+            "circle",
+            "rounded"
+          ],
+          "default": "circle",
+          "description": "Figma Type Image Rounded = rounded."
+        }
+      ],
+      "slots": [
+        {
+          "name": "default",
+          "description": "Fallback content, usually initials. Figma Text."
+        }
+      ],
+      "events": [],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "container",
+          "property": "width, height, radius",
+          "token": "avatar.size-<size>.{size,radius}"
+        },
+        {
+          "part": "container",
+          "state": "rounded",
+          "property": "radius",
+          "token": "avatar.rounded-<size>.radius"
+        },
+        {
+          "part": "container",
+          "state": "fallback",
+          "property": "background, color",
+          "token": "background.brand-subtle, text.brand-primary"
+        },
+        {
+          "part": "container",
+          "property": "border",
+          "token": "border-width.1, border.subtle"
+        }
+      ],
+      "a11y": {
+        "role": "img (when image has alt) / inline text",
+        "keyboard": [],
+        "contrastPairs": [
+          "existing: text.brand-primary on background.brand-subtle"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": null
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "701:3733"
+      },
+      "spec": "specs/avatar/spec.md"
+    },
+    {
+      "slug": "badge",
+      "title": "Badge",
+      "status": "ready",
+      "description": "Small static label that shows a status, category or tag. Not interactive.",
+      "names": {
+        "vue": "GBadge",
+        "flutter": "GrowBadge",
+        "react": "Badge"
+      },
+      "css": ".g-badge",
+      "useInstead": [
+        {
+          "when": "A number counts unread items on another element",
+          "component": "CountBadge"
+        },
+        {
+          "when": "The label can be clicked or removed",
+          "component": "a chip component (not yet in Grow DS)"
+        }
+      ],
+      "props": [
+        {
+          "name": "variant",
+          "type": "enum",
+          "values": [
+            "solid",
+            "toned"
+          ],
+          "default": "toned",
+          "description": "Visual weight. Chip tokens exist for solid and toned."
+        },
+        {
+          "name": "intent",
+          "type": "enum",
+          "values": [
+            "brand",
+            "neutral",
+            "danger",
+            "warning",
+            "success",
+            "info"
+          ],
+          "default": "brand",
+          "description": "Colour meaning."
+        },
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "s",
+            "m",
+            "l",
+            "xl"
+          ],
+          "default": "m",
+          "description": "Figma Size S/M/L/XL."
+        },
+        {
+          "name": "shape",
+          "type": "enum",
+          "values": [
+            "rectangle",
+            "rounded"
+          ],
+          "default": "rectangle",
+          "description": "Figma Shape. rounded = fully rounded ends."
+        }
+      ],
+      "slots": [
+        {
+          "name": "default",
+          "description": "Label. Figma Label."
+        },
+        {
+          "name": "icon-left",
+          "description": "Leading icon."
+        },
+        {
+          "name": "icon-right",
+          "description": "Trailing icon."
+        }
+      ],
+      "events": [],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "container",
+          "property": "padding, gap, radius",
+          "token": "badge.size-<size>.{padding-y,padding-x,gap,radius}; badge.rounded.radius"
+        },
+        {
+          "part": "icon",
+          "property": "size",
+          "token": "badge.size-<size>.icon-size"
+        },
+        {
+          "part": "container",
+          "state": "solid",
+          "property": "background",
+          "token": "chip.solid[.<intent>].bg-default"
+        },
+        {
+          "part": "label",
+          "state": "solid",
+          "property": "color",
+          "token": "text.on-color"
+        },
+        {
+          "part": "container",
+          "state": "toned",
+          "property": "background, border",
+          "token": "chip.toned[.<intent>].{bg-default,border}"
+        },
+        {
+          "part": "label",
+          "state": "toned",
+          "property": "color",
+          "token": "text.brand-primary (brand) / text.primary"
+        }
+      ],
+      "a11y": {
+        "role": "none (inline text)",
+        "keyboard": [],
+        "contrastPairs": [
+          "text.primary on chip.toned.{error,alert,success,info}.bg-default (added)",
+          "existing: text.on-color on chip.solid.*, text.brand-primary on chip.toned.bg-default"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": null
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "3204:10115"
+      },
+      "spec": "specs/badge/spec.md"
+    },
+    {
+      "slug": "breadcrumb",
+      "title": "Breadcrumb",
+      "status": "ready",
+      "description": "The path from the top of the site to the current page. Each earlier step is a link. Long paths fold the middle into a \"...\" menu.",
+      "names": {
+        "vue": "GBreadcrumb",
+        "flutter": "GrowBreadcrumb",
+        "react": "Breadcrumb"
+      },
+      "css": ".g-breadcrumb",
+      "useInstead": [
+        {
+          "when": "Switching between views on the same page",
+          "component": "Tabs"
+        },
+        {
+          "when": "Going through steps of a task",
+          "component": "Stepper"
+        }
+      ],
+      "props": [
+        {
+          "name": "items",
+          "type": "{ label, href?, disabled? }[]",
+          "description": "The trail, first to last. The last item is the current page. Flutter: GrowBreadcrumbItem(label, onTap, enabled)."
+        },
+        {
+          "name": "maxItems",
+          "type": "number",
+          "default": 4,
+          "description": "Most items shown at once (minimum 3). Longer trails keep the first and the last ones."
+        },
+        {
+          "name": "label",
+          "type": "string",
+          "default": "Breadcrumb",
+          "description": "Name of the navigation landmark. Flutter: semanticLabel."
+        },
+        {
+          "name": "moreLabel",
+          "type": "string",
+          "default": "Show hidden pages",
+          "description": "Name of the \"...\" button. Translate."
+        }
+      ],
+      "slots": [
+        {
+          "name": "item",
+          "description": "Replaces the link and current page of one item. Scope: { item, current }. Use it for router links."
+        }
+      ],
+      "events": [],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "list",
+          "property": "gap",
+          "token": "breadcrumb.base.gap"
+        },
+        {
+          "part": "item",
+          "property": "gap, icon size",
+          "token": "breadcrumb.item.{gap,icon-size}"
+        },
+        {
+          "part": "ellipsis",
+          "property": "padding, icon size",
+          "token": "breadcrumb.ellipsis.{padding,icon-size}"
+        },
+        {
+          "part": "menu item",
+          "property": "padding, gap",
+          "token": "breadcrumb.menu-item.{padding-y,padding-x,gap}"
+        },
+        {
+          "part": "colours",
+          "property": "link, current, hover",
+          "token": "link.secondary (+ -hover), text.primary, link.disabled, icon.secondary, layer.01 / layer.01-hover"
+        }
+      ],
+      "a11y": {
+        "role": "nav (named) with an ordered list; the current page has aria-current=\"page\"; the \"...\" is a menu button",
+        "keyboard": [
+          "Tab moves through links",
+          "Enter on a link follows it",
+          "Enter / Space / Arrow Down opens the hidden pages menu",
+          "Arrow keys move in the menu, Esc closes"
+        ],
+        "contrastPairs": [
+          "link.secondary and link.secondary-hover on surfaces (new)",
+          "icon.secondary on layer.01-hover (new)",
+          "text.primary on layer.01-hover (existing)"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "nav > ol, DropdownMenuRoot / Trigger / Content / Item",
+        "notes": "scratch + reka-ui DropdownMenu for the hidden-pages menu"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "668:3952"
+      },
+      "spec": "specs/breadcrumb/spec.md"
+    },
+    {
+      "slug": "button",
+      "title": "Button",
+      "status": "ready",
+      "description": "Text button that triggers an action. Four visual variants, six intents, eight sizes, loading and disabled states.",
+      "names": {
+        "vue": "GButton",
+        "flutter": "GrowButton",
+        "react": "Button"
+      },
+      "css": ".g-button",
+      "useInstead": [
+        {
+          "when": "The button shows only an icon",
+          "component": "IconButton"
+        },
+        {
+          "when": "Several related buttons sit together",
+          "component": "ButtonGroup"
+        },
+        {
+          "when": "The action navigates to another page",
+          "component": "a link (not yet in Grow DS)"
+        }
+      ],
+      "props": [
+        {
+          "name": "variant",
+          "type": "enum",
+          "values": [
+            "solid",
+            "toned",
+            "outlined",
+            "ghost"
+          ],
+          "default": "solid",
+          "description": "Visual weight. Figma Style."
+        },
+        {
+          "name": "intent",
+          "type": "enum",
+          "values": [
+            "brand",
+            "neutral",
+            "danger",
+            "warning",
+            "success",
+            "info"
+          ],
+          "default": "brand",
+          "description": "Colour meaning. Figma Type."
+        },
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "28",
+            "32",
+            "36",
+            "40",
+            "44",
+            "48",
+            "56",
+            "64"
+          ],
+          "default": "40",
+          "description": "Height in px. Figma Size."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Not interactive, dimmed."
+        },
+        {
+          "name": "loading",
+          "type": "boolean",
+          "default": false,
+          "description": "Shows a spinner, blocks clicks, sets aria-busy."
+        },
+        {
+          "name": "type",
+          "type": "enum",
+          "values": [
+            "button",
+            "submit",
+            "reset"
+          ],
+          "default": "button",
+          "description": "Native button type (not in Figma)."
+        }
+      ],
+      "slots": [
+        {
+          "name": "default",
+          "description": "Label. Figma button-text."
+        },
+        {
+          "name": "icon-left",
+          "description": "Leading icon. Figma icon-left / has-icon-left."
+        },
+        {
+          "name": "icon-right",
+          "description": "Trailing icon. Figma icon-right / has-icon-right."
+        }
+      ],
+      "events": [
+        {
+          "name": "click",
+          "description": "Not emitted while disabled or loading."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "container",
+          "property": "height, padding, gap, radius",
+          "token": "button.size-<size>.{height,padding-y,padding-x,gap,radius}"
+        },
+        {
+          "part": "icon",
+          "property": "size",
+          "token": "button.size-<size>.icon-size"
+        },
+        {
+          "part": "container",
+          "state": "solid",
+          "property": "background",
+          "token": "button.solid.<intent>-{default,hover,active}"
+        },
+        {
+          "part": "label",
+          "state": "solid",
+          "property": "color",
+          "token": "text.on-color"
+        },
+        {
+          "part": "container",
+          "state": "toned",
+          "property": "background",
+          "token": "button.toned.<intent>-{default,hover,active}"
+        },
+        {
+          "part": "label",
+          "state": "toned",
+          "property": "color",
+          "token": "text.brand-primary (brand) / text.primary"
+        },
+        {
+          "part": "container",
+          "state": "outlined",
+          "property": "background, border",
+          "token": "layer.01[-hover,-active], border.strong, button.outlined.border-width"
+        },
+        {
+          "part": "container",
+          "state": "ghost",
+          "property": "background",
+          "token": "transparent, layer.01-hover, layer.01-active"
+        },
+        {
+          "part": "container",
+          "state": "disabled",
+          "property": "background, color",
+          "token": "button.neutral-disabled (solid brand: button.solid.brand-disabled), text.disabled"
+        },
+        {
+          "part": "container",
+          "state": "focus-visible",
+          "property": "outline",
+          "token": "focus.blue"
+        }
+      ],
+      "a11y": {
+        "role": "button (native <button>)",
+        "keyboard": [
+          "Enter and Space activate",
+          "Tab moves focus; disabled buttons are skipped, loading buttons stay focusable"
+        ],
+        "contrastPairs": [
+          "text.on-color on button.solid.*",
+          "text.brand-primary on button.toned.primary-*",
+          "text.primary on button.toned.<intent>-* and layer.01-hover/active",
+          "focus.blue on surfaces"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": null
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "4071:1229"
+      },
+      "spec": "specs/button/spec.md"
+    },
+    {
+      "slug": "button-group",
+      "title": "ButtonGroup",
+      "status": "ready",
+      "description": "Joins related Button and Icon Button children into one segmented control. Sets one shared size.",
+      "names": {
+        "vue": "GButtonGroup",
+        "flutter": "GrowButtonGroup",
+        "react": "ButtonGroup"
+      },
+      "css": ".g-button-group",
+      "useInstead": [
+        {
+          "when": "The actions are unrelated or have different weight",
+          "component": "Button (separate)"
+        },
+        {
+          "when": "Switching between views with panels",
+          "component": "Tabs"
+        }
+      ],
+      "props": [
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "28",
+            "32",
+            "36",
+            "40",
+            "44",
+            "48",
+            "56",
+            "64"
+          ],
+          "default": "40",
+          "description": "Size given to children that do not set their own. Figma Size."
+        },
+        {
+          "name": "ariaLabel",
+          "type": "string",
+          "description": "Accessible name of the group (recommended)."
+        }
+      ],
+      "slots": [
+        {
+          "name": "default",
+          "description": "Button and IconButton children. Figma Button Group Slot."
+        }
+      ],
+      "events": [],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "container",
+          "property": "outer corner radius",
+          "token": "button-group.base.radius"
+        },
+        {
+          "part": "children",
+          "property": "border overlap",
+          "token": "button.outlined.border-width"
+        },
+        {
+          "part": "children",
+          "property": "divider (non-outlined)",
+          "token": "background"
+        }
+      ],
+      "a11y": {
+        "role": "group",
+        "keyboard": [
+          "Tab moves through each button in order (no roving focus)"
+        ],
+        "contrastPairs": [
+          "none new; children use Button pairs"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": null
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "4055:4271"
+      },
+      "spec": "specs/button-group/spec.md"
+    },
+    {
+      "slug": "calendar",
+      "title": "Calendar",
+      "status": "ready",
+      "description": "A month grid for picking one day or a range of days.",
+      "names": {
+        "vue": "GCalendar",
+        "flutter": "GrowCalendar (no arrow-key navigation yet)",
+        "react": "Calendar"
+      },
+      "css": ".g-calendar",
+      "useInstead": [
+        {
+          "when": "Typing a date",
+          "component": "Input"
+        },
+        {
+          "when": "A date field that opens a calendar",
+          "component": "Date Picker field (not built; needs Popover)"
+        }
+      ],
+      "props": [
+        {
+          "name": "modelValue",
+          "type": "string | { start?, end? }",
+          "description": "Day as YYYY-MM-DD; a range as { start, end }. Flutter: value / range (DateTime)."
+        },
+        {
+          "name": "range",
+          "type": "boolean",
+          "default": false,
+          "description": "Pick a range. Figma State Date Range. Flutter: isRange."
+        },
+        {
+          "name": "min / max",
+          "type": "string",
+          "description": "Earliest and latest pickable day (YYYY-MM-DD)."
+        },
+        {
+          "name": "isDateDisabled",
+          "type": "(date: string) => boolean",
+          "description": "Disable single days, for example weekends or holidays."
+        },
+        {
+          "name": "disabled / readonly",
+          "type": "boolean",
+          "default": false,
+          "description": "Flutter: enabled."
+        },
+        {
+          "name": "locale",
+          "type": "string",
+          "default": "en-US",
+          "description": "Month and weekday names. Flutter: monthNames, weekdayNames."
+        },
+        {
+          "name": "weekStartsOn",
+          "type": "0–6",
+          "description": "0 = Sunday. Default from the locale."
+        },
+        {
+          "name": "showActions",
+          "type": "boolean",
+          "default": false,
+          "description": "Cancel and Apply buttons. Figma Button Apply / Button Cancel."
+        },
+        {
+          "name": "label, applyLabel, cancelLabel, prevLabel, nextLabel",
+          "type": "string",
+          "description": "Translatable texts."
+        }
+      ],
+      "slots": [
+        {
+          "name": "presets",
+          "description": "Shortcuts above the grid (for example Today, Last 7 days). Figma State With Presets."
+        }
+      ],
+      "events": [
+        {
+          "name": "update:modelValue",
+          "description": "A day or range was picked."
+        },
+        {
+          "name": "apply",
+          "description": "Apply clicked; gives the value."
+        },
+        {
+          "name": "cancel",
+          "description": "Cancel clicked."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "surface",
+          "property": "padding, gap, radius, border width, width",
+          "token": "calendar.base.{padding,gap,radius,border-width,width}"
+        },
+        {
+          "part": "day",
+          "property": "size, radius, border width",
+          "token": "calendar.day.{size,radius,border-width}"
+        },
+        {
+          "part": "day",
+          "property": "colours",
+          "token": "text.primary, layer.01-hover / -active / -selected, background.brand-primary + text.on-color (selected), border.brand-solid + text.brand-primary (today), text.disabled"
+        },
+        {
+          "part": "surface",
+          "property": "background, border",
+          "token": "layer.01, border.subtle"
+        }
+      ],
+      "a11y": {
+        "role": "Reka calendar: grid with a labelled button per day, heading with aria-live",
+        "keyboard": [
+          "Arrow keys move by day / week",
+          "PageUp / PageDown change month",
+          "Home / End start or end of week",
+          "Enter / Space pick",
+          "Tab leaves the grid"
+        ],
+        "contrastPairs": [
+          "text.on-color on background.brand-primary (new)",
+          "text on layer.01-hover / -active / -selected (added with Combobox)"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "CalendarRoot / RangeCalendarRoot and their Header, Heading, Prev, Next, Grid, GridHead, GridRow, HeadCell, GridBody, Cell, CellTrigger"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "1819:6058"
+      },
+      "spec": "specs/calendar/spec.md"
+    },
+    {
+      "slug": "card",
+      "title": "Card",
+      "status": "ready",
+      "description": "A surface that groups a title, description, tags, an image and actions about one thing. Becomes a link when it has an href.",
+      "names": {
+        "vue": "GCard",
+        "flutter": "GrowCard",
+        "react": "Card"
+      },
+      "css": ".g-card",
+      "useInstead": [
+        {
+          "when": "A number with a trend",
+          "component": "Metric Card"
+        },
+        {
+          "when": "A message that interrupts",
+          "component": "Inline message / Dialog"
+        }
+      ],
+      "props": [
+        {
+          "name": "variant",
+          "type": "enum",
+          "values": [
+            "info",
+            "callout"
+          ],
+          "default": "info",
+          "description": "Figma set Info Card / Callout Card."
+        },
+        {
+          "name": "imagePosition",
+          "type": "enum",
+          "values": [
+            "left",
+            "right"
+          ],
+          "default": "right",
+          "description": "Callout only. Figma Type Image Left / Image Right."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "description": "Figma Title Text."
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "description": "Figma Description."
+        },
+        {
+          "name": "href",
+          "type": "string",
+          "description": "Makes the whole card a link (hover and focus states). Flutter: onTap."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Figma State=Disabled."
+        }
+      ],
+      "slots": [
+        {
+          "name": "image",
+          "description": "Banner (info: on top, callout: beside). Figma Banner Image."
+        },
+        {
+          "name": "tags",
+          "description": "Row of badges. Figma Chip / Card - Tags."
+        },
+        {
+          "name": "default",
+          "description": "Extra content. Figma Content slot."
+        },
+        {
+          "name": "actions",
+          "description": "Buttons. Figma Buttons."
+        },
+        {
+          "name": "title",
+          "description": "Replaces title text."
+        },
+        {
+          "name": "description",
+          "description": "Replaces description text."
+        }
+      ],
+      "events": [],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "info card",
+          "property": "radius, border-width, padding, gap",
+          "token": "card.info.{radius,border-width,padding-y,padding-x,gap}"
+        },
+        {
+          "part": "callout card",
+          "property": "radius, padding, gap, text gap",
+          "token": "card.callout.{radius,padding-y,padding-x,gap,content-gap}"
+        },
+        {
+          "part": "tags",
+          "property": "gap",
+          "token": "card.tags.gap"
+        },
+        {
+          "part": "surface",
+          "property": "background, border",
+          "token": "layer.01, border.subtle (hover link: border.strong; disabled: border.disabled)"
+        },
+        {
+          "part": "focus",
+          "property": "outline",
+          "token": "focus.blue"
+        }
+      ],
+      "a11y": {
+        "role": "div or a; title is an h3",
+        "keyboard": [
+          "Link card: Tab focuses, Enter follows"
+        ],
+        "contrastPairs": [
+          "text.primary / text.secondary on layer.01 (existing pairs)"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": null
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "1156:9086"
+      },
+      "spec": "specs/card/spec.md"
+    },
+    {
+      "slug": "checkbox",
+      "title": "Checkbox",
+      "status": "ready",
+      "description": "Box that toggles one option on or off, with an indeterminate state for partly selected groups.",
+      "names": {
+        "vue": "GCheckbox",
+        "flutter": "GrowCheckbox",
+        "react": "Checkbox"
+      },
+      "css": ".g-checkbox",
+      "useInstead": [
+        {
+          "when": "Only one choice from several",
+          "component": "RadioGroup"
+        },
+        {
+          "when": "The change applies immediately",
+          "component": "Switch"
+        }
+      ],
+      "props": [
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "20",
+            "24"
+          ],
+          "default": "24",
+          "description": "Figma Size 20 / 24 (box size in px)."
+        },
+        {
+          "name": "modelValue",
+          "type": "string",
+          "description": "true | false | 'indeterminate' (v-model). Figma State=Active / Default / Intermediate."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Not interactive, dimmed. Figma State=Disabled."
+        },
+        {
+          "name": "invalid",
+          "type": "boolean",
+          "default": false,
+          "description": "Error state. Sets aria-invalid."
+        },
+        {
+          "name": "required",
+          "type": "boolean",
+          "default": false,
+          "description": "Form validation."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "description": "Form field name."
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "description": "Form value."
+        }
+      ],
+      "slots": [],
+      "events": [
+        {
+          "name": "update:modelValue",
+          "description": "v-model. Flutter: onChanged(bool?)."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "box",
+          "property": "size, radius, border-width",
+          "token": "checkbox.size-<20|24>.{size,radius,border-width}"
+        },
+        {
+          "part": "box",
+          "state": "unchecked",
+          "property": "background, border",
+          "token": "field.01, border.strong"
+        },
+        {
+          "part": "box",
+          "state": "hover",
+          "property": "background",
+          "token": "field.01-hover"
+        },
+        {
+          "part": "box",
+          "state": "checked",
+          "property": "background, border",
+          "token": "background.brand-primary (hover: button.solid.primary-hover, pressed: button.solid.primary-active)"
+        },
+        {
+          "part": "mark",
+          "property": "colour",
+          "token": "icon.on-color"
+        },
+        {
+          "part": "box",
+          "state": "disabled",
+          "property": "background, border, mark",
+          "token": "field.disabled, border.disabled, icon.on-color-disabled (checked: button.solid.brand-disabled)"
+        },
+        {
+          "part": "box",
+          "state": "focus-visible",
+          "property": "outline",
+          "token": "focus.blue"
+        }
+      ],
+      "a11y": {
+        "role": "checkbox (Reka CheckboxRoot, button role=checkbox)",
+        "keyboard": [
+          "Space toggles",
+          "Tab focuses"
+        ],
+        "contrastPairs": [
+          "icon.on-color on background.brand-primary (pass)",
+          "border.strong on field.01 (fails: Figma colour)"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "CheckboxRoot, CheckboxIndicator"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "188:391"
+      },
+      "spec": "specs/checkbox/spec.md"
+    },
+    {
+      "slug": "collapsible",
+      "title": "Collapsible",
+      "status": "ready",
+      "description": "A heading with a toggle that shows or hides extra content. Items that should always show can go in the preview slot.",
+      "names": {
+        "vue": "GCollapsible",
+        "flutter": "GrowCollapsible",
+        "react": "Collapsible"
+      },
+      "css": ".g-collapsible",
+      "useInstead": [
+        {
+          "when": "A list of sections",
+          "component": "Accordion"
+        },
+        {
+          "when": "Hide a whole panel",
+          "component": "Dialog / Side Nav"
+        }
+      ],
+      "props": [
+        {
+          "name": "open",
+          "type": "boolean",
+          "default": false,
+          "description": "v-model:open. Figma Open True / False. Flutter: open + onChanged."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "description": "Figma Title."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Toggle does nothing. Flutter: enabled."
+        }
+      ],
+      "slots": [
+        {
+          "name": "default",
+          "description": "Content shown only when open. Figma Collapsible 02–05 items."
+        },
+        {
+          "name": "preview",
+          "description": "Content always shown under the title. Figma Collapsible 01."
+        },
+        {
+          "name": "title",
+          "description": "Replaces the title text."
+        }
+      ],
+      "events": [
+        {
+          "name": "update:open",
+          "description": "Open state changed."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "root",
+          "property": "gap between title, preview and content items",
+          "token": "collapsible.base.gap"
+        },
+        {
+          "part": "header",
+          "property": "horizontal padding, gap title to toggle",
+          "token": "collapsible.base.{trigger-padding-x,trigger-gap}"
+        },
+        {
+          "part": "toggle",
+          "property": "icon size, colour",
+          "token": "icon-size.16, icon.secondary (hover icon.primary, disabled icon.disabled)"
+        },
+        {
+          "part": "title",
+          "property": "colour",
+          "token": "text.primary"
+        }
+      ],
+      "a11y": {
+        "role": "button[aria-expanded] controlling a region (Reka); title is an h3",
+        "keyboard": [
+          "Enter / Space toggles"
+        ],
+        "contrastPairs": [
+          "text.primary on background (existing)"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "CollapsibleRoot, CollapsibleTrigger, CollapsibleContent"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "701:1177"
+      },
+      "spec": "specs/collapsible/spec.md"
+    },
+    {
+      "slug": "combobox",
+      "title": "Combobox",
+      "status": "ready",
+      "description": "A text field with a list of options that filters as you type. Pick one value or several.",
+      "names": {
+        "vue": "GCombobox",
+        "flutter": "GrowCombobox (no arrow-key navigation yet)",
+        "react": "Combobox"
+      },
+      "css": ".g-combobox",
+      "useInstead": [
+        {
+          "when": "Free text with no fixed choices",
+          "component": "Input"
+        },
+        {
+          "when": "Two to five choices, all visible",
+          "component": "Radio / Checkbox"
+        },
+        {
+          "when": "Search with results elsewhere on the page",
+          "component": "Searchbar"
+        }
+      ],
+      "props": [
+        {
+          "name": "modelValue",
+          "type": "string | string[]",
+          "description": "Selected value(s) (v-model); array when multiple. Flutter: values + onChanged(Set)."
+        },
+        {
+          "name": "options",
+          "type": "{ value, label, description?, disabled?, group? }[]",
+          "required": true,
+          "description": "The choices. Flutter: GrowComboboxOption (enabled, leading, trailing too)."
+        },
+        {
+          "name": "multiple",
+          "type": "boolean",
+          "default": false,
+          "description": "Several values. Figma Show Checkbox."
+        },
+        {
+          "name": "placeholder",
+          "type": "string",
+          "description": "Text when empty."
+        },
+        {
+          "name": "size",
+          "type": "s | m | l | xl",
+          "default": "m",
+          "description": "Same as Input."
+        },
+        {
+          "name": "invalid",
+          "type": "boolean",
+          "default": false,
+          "description": "Error state (also from Form Control)."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Flutter: enabled."
+        },
+        {
+          "name": "open",
+          "type": "boolean",
+          "default": false,
+          "description": "v-model:open."
+        },
+        {
+          "name": "emptyText",
+          "type": "string",
+          "default": "No results",
+          "description": "Shown when nothing matches. Translate."
+        },
+        {
+          "name": "toggleLabel",
+          "type": "string",
+          "default": "Show options",
+          "description": "Accessible name of the chevron button. Translate."
+        }
+      ],
+      "slots": [
+        {
+          "name": "option-leading",
+          "description": "Icon, avatar or image before the option text. Scope: { option }. Figma Option Icon / Has Image."
+        },
+        {
+          "name": "option-trailing",
+          "description": "Badge or other trailing content. Scope: { option }. Figma Has Badge."
+        }
+      ],
+      "events": [
+        {
+          "name": "update:modelValue",
+          "description": "Selection changed."
+        },
+        {
+          "name": "update:open",
+          "description": "List opened or closed."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "panel",
+          "property": "padding, gap, radius, border width",
+          "token": "combobox.panel.{padding,gap,radius,border-width}"
+        },
+        {
+          "part": "item",
+          "property": "padding, gap, radius",
+          "token": "combobox.item.{padding-y,padding-x,gap,radius}"
+        },
+        {
+          "part": "field",
+          "property": "box, sizes, states",
+          "token": "input.size-* + field.* (same as Input)"
+        },
+        {
+          "part": "item",
+          "property": "hover, active, selected background",
+          "token": "layer.01-hover, layer.01-active, layer.01-selected"
+        },
+        {
+          "part": "item",
+          "property": "text",
+          "token": "text.secondary (hover text.primary, selected text.brand-primary, disabled text.disabled)"
+        },
+        {
+          "part": "panel",
+          "property": "surface, border",
+          "token": "layer.01, border.subtle"
+        }
+      ],
+      "a11y": {
+        "role": "input role=combobox with aria-expanded / aria-controls; list role=listbox; options role=option (Reka)",
+        "keyboard": [
+          "Type to filter",
+          "Arrow Up/Down move the highlight",
+          "Enter picks",
+          "Esc closes",
+          "Chevron button opens the list"
+        ],
+        "contrastPairs": [
+          "text.secondary / primary / brand-primary on layer.01-hover, -active, -selected (new)",
+          "icon.brand-primary on layer.01-selected (new)"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "ComboboxRoot, ComboboxAnchor, ComboboxInput, ComboboxTrigger, ComboboxPortal, ComboboxContent, ComboboxViewport, ComboboxItem, ComboboxGroup, ComboboxLabel, ComboboxEmpty"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "424:1964"
+      },
+      "spec": "specs/combobox/spec.md"
+    },
+    {
+      "slug": "count-badge",
+      "title": "CountBadge",
+      "status": "ready",
+      "description": "Small brand-coloured pill with a number, e.g. unread or item counts. Static.",
+      "names": {
+        "vue": "GCountBadge",
+        "flutter": "GrowCountBadge",
+        "react": "CountBadge"
+      },
+      "css": ".g-count-badge",
+      "useInstead": [
+        {
+          "when": "The label is text, not a number",
+          "component": "Badge"
+        }
+      ],
+      "props": [
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "s",
+            "m",
+            "l",
+            "xl"
+          ],
+          "default": "m",
+          "description": "Figma set Count Badge / S, M, L, XL."
+        },
+        {
+          "name": "shape",
+          "type": "enum",
+          "values": [
+            "standard",
+            "fully-rounded"
+          ],
+          "default": "standard",
+          "description": "Figma Shape."
+        }
+      ],
+      "slots": [
+        {
+          "name": "default",
+          "description": "The count (text or number). Figma Count."
+        }
+      ],
+      "events": [],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "container",
+          "property": "padding-inline, radius",
+          "token": "count-badge.size-<size>.{padding-x,radius}"
+        },
+        {
+          "part": "container",
+          "state": "fully-rounded",
+          "property": "radius",
+          "token": "radius.full"
+        },
+        {
+          "part": "container",
+          "property": "background",
+          "token": "background.brand-primary"
+        },
+        {
+          "part": "label",
+          "property": "color",
+          "token": "text.on-color"
+        }
+      ],
+      "a11y": {
+        "role": "none (inline text)",
+        "keyboard": [],
+        "contrastPairs": [
+          "existing: text.on-color on background.brand-primary"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": null
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "4150:2340"
+      },
+      "spec": "specs/count-badge/spec.md"
+    },
+    {
+      "slug": "dialog",
+      "title": "Dialog",
+      "status": "ready",
+      "description": "A modal window above the page with a title, a body and optional footer buttons. Focus is trapped inside until it closes.",
+      "names": {
+        "vue": "GDialog",
+        "flutter": "GrowDialog + showGrowDialog()",
+        "react": "Dialog"
+      },
+      "css": ".g-dialog",
+      "useInstead": [
+        {
+          "when": "A short hint on hover",
+          "component": "Tooltip"
+        },
+        {
+          "when": "A message that does not block the page",
+          "component": "Snackbar / Inline Message"
+        },
+        {
+          "when": "Content that is not modal (menus, popovers)",
+          "component": "Popover (not built)"
+        }
+      ],
+      "props": [
+        {
+          "name": "open",
+          "type": "boolean",
+          "default": false,
+          "description": "v-model:open. Flutter: showGrowDialog / Navigator.pop."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "required": true,
+          "description": "Dialog title. It names the dialog for screen readers."
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "description": "Optional muted text at the top of the body; also the accessible description."
+        },
+        {
+          "name": "showClose",
+          "type": "boolean",
+          "default": true,
+          "description": "Close icon button in the header."
+        },
+        {
+          "name": "closeLabel",
+          "type": "string",
+          "default": "Close",
+          "description": "Accessible name of the close button. Translate this."
+        }
+      ],
+      "slots": [
+        {
+          "name": "trigger",
+          "description": "Element that opens the dialog (optional; you can also set open yourself)."
+        },
+        {
+          "name": "default",
+          "description": "Body. Figma body."
+        },
+        {
+          "name": "footer",
+          "description": "Buttons, right-aligned. Scope: close() closes the dialog. Figma footer."
+        }
+      ],
+      "events": [
+        {
+          "name": "update:open",
+          "description": "Open state changed."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "surface",
+          "property": "radius, width",
+          "token": "dialog.base.{radius,width}"
+        },
+        {
+          "part": "header",
+          "property": "padding, gap",
+          "token": "dialog.header.{padding-top,padding-right,padding-bottom,padding-left,gap}"
+        },
+        {
+          "part": "body",
+          "property": "padding, gap",
+          "token": "dialog.body.{padding-y,padding-x,gap}"
+        },
+        {
+          "part": "footer",
+          "property": "padding, gap",
+          "token": "dialog.footer.{padding-y,padding-x,gap}"
+        },
+        {
+          "part": "overlay",
+          "property": "background",
+          "token": "background.overlay"
+        },
+        {
+          "part": "surface",
+          "property": "background, dividers",
+          "token": "layer.01, border.subtle"
+        }
+      ],
+      "a11y": {
+        "role": "dialog, labelled by the title (Reka); page behind is aria-hidden",
+        "keyboard": [
+          "Tab cycles inside the dialog",
+          "Esc closes",
+          "Focus returns to the trigger on close",
+          "Focus moves into the dialog on open"
+        ],
+        "contrastPairs": [
+          "text on layer.01 (existing)"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "DialogRoot, DialogTrigger, DialogPortal, DialogOverlay, DialogContent, DialogTitle, DialogDescription, DialogClose"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "1168:5595"
+      },
+      "spec": "specs/dialog/spec.md"
+    },
+    {
+      "slug": "file-upload",
+      "title": "File Upload",
+      "status": "ready",
+      "description": "A dropzone to choose or drop files, and a list of the files with their state. It selects and checks files; sending them is the app's job.",
+      "names": {
+        "vue": "GFileUpload",
+        "flutter": "GrowFileUpload (tap calls onBrowse; no picker or desktop drop built in)",
+        "react": "FileUpload"
+      },
+      "css": ".g-file-upload",
+      "useInstead": [
+        {
+          "when": "A single image or avatar picker",
+          "component": "(not built)"
+        },
+        {
+          "when": "Typing text",
+          "component": "Input"
+        }
+      ],
+      "props": [
+        {
+          "name": "files",
+          "type": "{ id, name, size?, status?, message? }[]",
+          "default": "[]",
+          "description": "Rows under the zone. status uploaded | error (Figma Upload State Uploaded / Error). Flutter: GrowUploadFile."
+        },
+        {
+          "name": "accept",
+          "type": "string",
+          "description": "HTML accept list: \".pdf,image/*\". Vue only."
+        },
+        {
+          "name": "multiple",
+          "type": "boolean",
+          "default": true,
+          "description": "Allow several files. Vue only."
+        },
+        {
+          "name": "maxSize",
+          "type": "number",
+          "description": "Largest file in bytes. Vue only."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Flutter: enabled."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "default": "Drop files or browse",
+          "description": "Figma Title."
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "description": "Figma Description, for example \"PDF, PNG up to 10 MB\"."
+        },
+        {
+          "name": "removeLabel",
+          "type": "(name) => string",
+          "default": "Remove {name}",
+          "description": "Name of the remove button. Translate."
+        },
+        {
+          "name": "formatSize",
+          "type": "(bytes) => string",
+          "default": "2.0 KB",
+          "description": "Size text."
+        }
+      ],
+      "slots": [
+        {
+          "name": "icon",
+          "description": "Replaces the upload arrow. Figma Leading Icon."
+        }
+      ],
+      "events": [
+        {
+          "name": "select",
+          "description": "Valid files were chosen or dropped (File[]). Flutter: onBrowse opens your own picker."
+        },
+        {
+          "name": "reject",
+          "description": "Files refused: [{ file, reason: type | size }]."
+        },
+        {
+          "name": "remove",
+          "description": "Remove clicked; gives the file id."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "dropzone",
+          "property": "padding, gap, radius, border width, max width, icon size, text gap",
+          "token": "file-upload.dropzone.{padding,gap,radius,border-width,width,icon-size,text-gap}"
+        },
+        {
+          "part": "file row",
+          "property": "gap, icon box size / padding / radius, gap between rows",
+          "token": "file-upload.file.{gap,icon-box,icon-box-padding,icon-box-radius,list-gap}"
+        },
+        {
+          "part": "dropzone",
+          "property": "colours",
+          "token": "border.strong (dashed), layer.01, hover layer.01-hover, drag layer.01-selected + border.brand-solid, disabled field.disabled"
+        },
+        {
+          "part": "file row",
+          "property": "colours",
+          "token": "uploaded: icon.brand-primary on icon.brand-primary-bg; error: icon.error on layer.error-toned, border.error, text.error"
+        }
+      ],
+      "a11y": {
+        "role": "The zone is a label for a real file input (focusable, Enter / Space open the picker); each row has a named remove button",
+        "keyboard": [
+          "Tab to the zone",
+          "Enter or Space opens the file picker",
+          "Tab to a remove button, Enter removes"
+        ],
+        "contrastPairs": [
+          "icon.brand-primary on icon.brand-primary-bg (new)",
+          "icon.error on layer.error-toned (new)",
+          "text.primary / secondary on layer.01-hover and -selected (new)",
+          "text.error on layer.01 (existing)"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": "label + visually hidden input[type=file] with drag and drop"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "194:1757"
+      },
+      "spec": "specs/file-upload/spec.md"
+    },
+    {
+      "slug": "form-control",
+      "title": "Form Control",
+      "status": "ready",
+      "description": "Wraps a field with a label, mandatory / optional marker, info icon, helper or error text and a character counter. GFormItem lays out a checkbox, radio or switch with a title and description.",
+      "names": {
+        "vue": "GFormControl + GFormItem",
+        "flutter": "GrowFormControl + GrowFormItem",
+        "react": "FormControl + FormItem"
+      },
+      "css": ".g-form-control",
+      "useInstead": [
+        {
+          "when": "A single control without text around it",
+          "component": "Input / Textarea / Searchbar / Checkbox / Switch"
+        }
+      ],
+      "props": [
+        {
+          "name": "label",
+          "type": "string",
+          "description": "Label text. Figma Show Label."
+        },
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "s",
+            "m",
+            "l",
+            "xl"
+          ],
+          "default": "m",
+          "description": "Match the field size. Sets gaps and hint icon size from input tokens."
+        },
+        {
+          "name": "mandatory",
+          "type": "boolean",
+          "default": false,
+          "description": "Red * after the label plus a screen-reader word. Figma Show Mandatory."
+        },
+        {
+          "name": "optional",
+          "type": "boolean",
+          "default": false,
+          "description": "Shows \"(Optional)\". Ignored when mandatory. Figma Show (Optional)."
+        },
+        {
+          "name": "helper",
+          "type": "string",
+          "description": "Helper text under the field."
+        },
+        {
+          "name": "error",
+          "type": "string",
+          "description": "Error text. Replaces helper, shows an icon, marks the field invalid."
+        },
+        {
+          "name": "count",
+          "type": "number",
+          "description": "Current character count."
+        },
+        {
+          "name": "charLimit",
+          "type": "number",
+          "description": "Shows count/limit. Figma Show Char Limit / Char Limit."
+        },
+        {
+          "name": "optionalText",
+          "type": "string",
+          "default": "(Optional)",
+          "description": "Translate this."
+        },
+        {
+          "name": "mandatoryLabel",
+          "type": "string",
+          "default": "required",
+          "description": "Screen-reader word for mandatory. Translate this."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Dims the label. The field is disabled on its own."
+        }
+      ],
+      "slots": [
+        {
+          "name": "default",
+          "description": "The field (GInput, GTextarea, GSearchbar)."
+        },
+        {
+          "name": "label",
+          "description": "Replaces the label text."
+        },
+        {
+          "name": "info",
+          "description": "Info icon after the label. Figma Show Info Icon."
+        },
+        {
+          "name": "helper",
+          "description": "Replaces the helper text."
+        }
+      ],
+      "events": [],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "label to field",
+          "property": "gap",
+          "token": "input.size-<size>.label-gap"
+        },
+        {
+          "part": "field to hint",
+          "property": "gap",
+          "token": "input.size-<size>.hint-gap"
+        },
+        {
+          "part": "hint icon",
+          "property": "size",
+          "token": "input.size-<size>.hint-icon-size"
+        },
+        {
+          "part": "item",
+          "property": "gap",
+          "token": "form-control.base.gap"
+        },
+        {
+          "part": "label",
+          "property": "colour",
+          "token": "text.label"
+        },
+        {
+          "part": "helper, counter, optional",
+          "property": "colour",
+          "token": "text.helper"
+        },
+        {
+          "part": "error, mandatory *, counter over limit",
+          "property": "colour",
+          "token": "text.error"
+        },
+        {
+          "part": "info icon",
+          "property": "colour",
+          "token": "icon.info"
+        },
+        {
+          "part": "error icon",
+          "property": "colour",
+          "token": "icon.error"
+        }
+      ],
+      "a11y": {
+        "role": "label[for] + described field",
+        "keyboard": [
+          "Click the label focuses the field",
+          "Click the item title toggles the control"
+        ],
+        "contrastPairs": [
+          "text.label, text.helper, text.error on background (existing pairs)"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": null
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "188:262"
+      },
+      "spec": "specs/form-control/spec.md"
+    },
+    {
+      "slug": "icon-button",
+      "title": "IconButton",
+      "status": "ready",
+      "description": "Square button that shows only an icon. Same variants, intents and states as Button.",
+      "names": {
+        "vue": "GIconButton",
+        "flutter": "GrowIconButton",
+        "react": "IconButton"
+      },
+      "css": ".g-icon-button",
+      "useInstead": [
+        {
+          "when": "The button has a visible text label",
+          "component": "Button"
+        }
+      ],
+      "props": [
+        {
+          "name": "ariaLabel",
+          "type": "string",
+          "required": true,
+          "description": "Accessible name. Required: there is no visible text."
+        },
+        {
+          "name": "variant",
+          "type": "enum",
+          "values": [
+            "solid",
+            "toned",
+            "outlined",
+            "ghost"
+          ],
+          "default": "solid",
+          "description": "Same as Button."
+        },
+        {
+          "name": "intent",
+          "type": "enum",
+          "values": [
+            "brand",
+            "neutral",
+            "danger",
+            "warning",
+            "success",
+            "info"
+          ],
+          "default": "brand",
+          "description": "Same as Button."
+        },
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "28",
+            "32",
+            "36",
+            "40",
+            "44",
+            "48",
+            "56",
+            "64"
+          ],
+          "default": "40",
+          "description": "Width and height in px. Figma Size."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Not interactive, dimmed."
+        },
+        {
+          "name": "loading",
+          "type": "boolean",
+          "default": false,
+          "description": "Spinner replaces the icon, blocks clicks, sets aria-busy."
+        },
+        {
+          "name": "type",
+          "type": "enum",
+          "values": [
+            "button",
+            "submit",
+            "reset"
+          ],
+          "default": "button",
+          "description": "Native button type (not in Figma)."
+        }
+      ],
+      "slots": [
+        {
+          "name": "default",
+          "description": "The icon. Figma icon (INSTANCE_SWAP). Sized by the component."
+        }
+      ],
+      "events": [
+        {
+          "name": "click",
+          "description": "Not emitted while disabled or loading."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "container",
+          "property": "width, height, padding, radius",
+          "token": "icon-button.size-<size>.{size,padding,radius}"
+        },
+        {
+          "part": "icon",
+          "property": "size",
+          "token": "icon-button.size-<size>.icon-size"
+        },
+        {
+          "part": "container",
+          "property": "colours per variant, intent and state",
+          "token": "same as Button (specs/button/spec.md)"
+        }
+      ],
+      "a11y": {
+        "role": "button (native <button>)",
+        "keyboard": [
+          "Enter and Space activate",
+          "Tab moves focus; disabled skipped, loading stays focusable"
+        ],
+        "contrastPairs": [
+          "same as Button: icon uses the Button text colour on the Button background"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": null
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "4073:1304"
+      },
+      "spec": "specs/icon-button/spec.md"
+    },
+    {
+      "slug": "inline-message",
+      "title": "Inline Message",
+      "status": "ready",
+      "description": "A short coloured message with an icon that sits next to what it is about, for example under a field (\"Email is already used\"). It has no box or background.",
+      "names": {
+        "vue": "GInlineMessage",
+        "flutter": "GrowInlineMessage",
+        "react": "InlineMessage"
+      },
+      "css": ".g-inline-message",
+      "useInstead": [
+        {
+          "when": "A message that disappears by itself",
+          "component": "Snackbar"
+        },
+        {
+          "when": "Helper or error text that belongs to one input",
+          "component": "Form Control (its own helper / error)"
+        }
+      ],
+      "props": [
+        {
+          "name": "intent",
+          "type": "info | success | warning | error",
+          "default": "info",
+          "description": "Figma State info / success / warning / error."
+        },
+        {
+          "name": "size",
+          "type": "s | m | l",
+          "default": "m",
+          "description": "Figma Size."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "description": "Figma Title Message."
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "description": "Figma Description (Show Description). The default slot can replace it."
+        },
+        {
+          "name": "role",
+          "type": "alert | status | none",
+          "description": "Default alert for error, status otherwise. Vue only; Flutter: live (bool)."
+        }
+      ],
+      "slots": [
+        {
+          "name": "icon",
+          "description": "Replaces the intent icon."
+        },
+        {
+          "name": "default",
+          "description": "Replaces description (for example text with a link)."
+        }
+      ],
+      "events": [],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "root",
+          "property": "gap, icon box, icon size, text gap",
+          "token": "inline-message.size-{s,m,l}.{gap,icon-box,icon-size,text-gap}"
+        },
+        {
+          "part": "colours",
+          "property": "title and icon",
+          "token": "text.{info,success,alert,error}, icon.{info,success,alert,error}; description text.secondary"
+        }
+      ],
+      "a11y": {
+        "role": "status (polite) or alert (assertive, errors); icon is decorative",
+        "keyboard": [],
+        "contrastPairs": [
+          "text.info / success / alert / error on surfaces (existing)",
+          "icon.* on surfaces (existing)",
+          "text.secondary on surfaces (existing)"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": "div with role status / alert"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "1701:1123"
+      },
+      "spec": "specs/inline-message/spec.md"
+    },
+    {
+      "slug": "input",
+      "title": "Input",
+      "status": "ready",
+      "description": "Single-line text field. Label, helper text and character count come from Form Control.",
+      "names": {
+        "vue": "GInput",
+        "flutter": "GrowInput",
+        "react": "Input"
+      },
+      "css": ".g-input",
+      "useInstead": [
+        {
+          "when": "The text spans several lines",
+          "component": "Textarea"
+        },
+        {
+          "when": "The user searches",
+          "component": "Searchbar"
+        },
+        {
+          "when": "Label, helper text, required marker, character limit",
+          "component": "FormControl (wraps the Input)"
+        }
+      ],
+      "props": [
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "s",
+            "m",
+            "l",
+            "xl"
+          ],
+          "default": "m",
+          "description": "Figma Size S / M / L / XL."
+        },
+        {
+          "name": "invalid",
+          "type": "boolean",
+          "default": false,
+          "description": "Error state (Figma error state). Sets aria-invalid."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Not interactive, dimmed."
+        },
+        {
+          "name": "readonly",
+          "type": "boolean",
+          "default": false,
+          "description": "Visible and focusable but not editable."
+        }
+      ],
+      "slots": [
+        {
+          "name": "icon-left",
+          "description": "Leading icon. Figma Show Icon."
+        },
+        {
+          "name": "icon-right",
+          "description": "Trailing icon."
+        },
+        {
+          "name": "units",
+          "description": "Short unit text after the value. Figma Show Units / Units."
+        }
+      ],
+      "events": [
+        {
+          "name": "update:modelValue",
+          "description": "v-model. Flutter: onChanged."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "container",
+          "property": "height, width, min-width, padding, radius",
+          "token": "input.size-<size>.{height,width,min-width,padding-y,padding-x,radius}"
+        },
+        {
+          "part": "container",
+          "state": "default",
+          "property": "background",
+          "token": "field.01"
+        },
+        {
+          "part": "container",
+          "state": "hover",
+          "property": "background",
+          "token": "field.01-hover"
+        },
+        {
+          "part": "container",
+          "property": "border",
+          "token": "border.strong, border-width.1"
+        },
+        {
+          "part": "container",
+          "state": "focus-within",
+          "property": "border, outline",
+          "token": "field.focused-blue"
+        },
+        {
+          "part": "container",
+          "state": "invalid",
+          "property": "background, border",
+          "token": "field.error, border.error"
+        },
+        {
+          "part": "container",
+          "state": "disabled",
+          "property": "background, border, text",
+          "token": "field.disabled, border.disabled, text.disabled"
+        },
+        {
+          "part": "text",
+          "property": "color / placeholder",
+          "token": "text.primary / text.placeholder"
+        }
+      ],
+      "a11y": {
+        "role": "textbox (native input / textarea)",
+        "keyboard": [
+          "Normal text editing",
+          "Tab focuses the field"
+        ],
+        "contrastPairs": [
+          "text.primary on field.01-hover, field.error (pass)",
+          "text.placeholder on field.01-hover (fails: Figma colour)",
+          "border.strong, border.error on field.01 / field.01-hover / field.error (fail: Figma colour); field.focused-blue, icon.primary, icon.secondary (pass)"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": null
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "3677:6724"
+      },
+      "spec": "specs/input/spec.md"
+    },
+    {
+      "slug": "metric-card",
+      "title": "Metric Card",
+      "status": "ready",
+      "description": "Shows one number with a title and an optional trend. The icon, info and graph slots cover the Figma variations.",
+      "names": {
+        "vue": "GMetricCard",
+        "flutter": "GrowMetricCard",
+        "react": "MetricCard"
+      },
+      "css": ".g-metric-card",
+      "useInstead": [
+        {
+          "when": "Text and actions about a topic",
+          "component": "Card"
+        }
+      ],
+      "props": [
+        {
+          "name": "title",
+          "type": "string",
+          "required": true,
+          "description": "Figma TItle."
+        },
+        {
+          "name": "value",
+          "type": "string | number",
+          "required": true,
+          "description": "Figma Value. Format it yourself (12,480, $4.2k)."
+        },
+        {
+          "name": "trend",
+          "type": "enum",
+          "values": [
+            "positive",
+            "negative"
+          ],
+          "description": "Figma Growth Indicator on + Type +ve / -ve. Omit to hide the indicator."
+        },
+        {
+          "name": "trendValue",
+          "type": "string",
+          "description": "Text in the indicator, e.g. 8.2%."
+        },
+        {
+          "name": "trendFilled",
+          "type": "boolean",
+          "default": true,
+          "description": "Figma HasFill."
+        },
+        {
+          "name": "trendIcon",
+          "type": "boolean",
+          "default": true,
+          "description": "Figma Icon (arrow) in the indicator."
+        },
+        {
+          "name": "trendLabel",
+          "type": "string",
+          "description": "Screen-reader word for the arrow. Default Increase / Decrease. Translate this."
+        }
+      ],
+      "slots": [
+        {
+          "name": "icon",
+          "description": "32px icon in a tinted box. Figma Variation=Icon."
+        },
+        {
+          "name": "info",
+          "description": "Info icon after the title. Figma Variation=Info."
+        },
+        {
+          "name": "graph",
+          "description": "Small chart on the right. Figma Variation=Graph."
+        }
+      ],
+      "events": [],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "card",
+          "property": "padding, gap, radius, border-width",
+          "token": "metric-card.base.*"
+        },
+        {
+          "part": "icon box",
+          "property": "padding, radius, icon size",
+          "token": "metric-card.icon-box.*"
+        },
+        {
+          "part": "indicator",
+          "property": "padding, gap, radius",
+          "token": "metric-card.indicator.*"
+        },
+        {
+          "part": "indicator",
+          "property": "colour",
+          "token": "text.success / text.error on support.success-background / support.error-background"
+        }
+      ],
+      "a11y": {
+        "role": "group of plain text",
+        "keyboard": [],
+        "contrastPairs": [
+          "text.success on support.success-background (existing, passes)"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": null
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "942:380"
+      },
+      "spec": "specs/metric-card/spec.md"
+    },
+    {
+      "slug": "otp",
+      "title": "OTP",
+      "status": "ready",
+      "description": "A row of single-character boxes for a one-time code (SMS, email, authenticator). Typing moves on by itself, pasting fills every box.",
+      "names": {
+        "vue": "GOtp",
+        "flutter": "GrowOtp (one hidden text field behind the boxes)",
+        "react": "Otp"
+      },
+      "css": ".g-otp",
+      "useInstead": [
+        {
+          "when": "A normal single line of text",
+          "component": "Input"
+        },
+        {
+          "when": "A password",
+          "component": "Input (type password)"
+        }
+      ],
+      "props": [
+        {
+          "name": "modelValue",
+          "type": "string",
+          "default": "",
+          "description": "The code so far, for example \"48\". Flutter: value + onChanged."
+        },
+        {
+          "name": "length",
+          "type": "number",
+          "default": 6,
+          "description": "Number of boxes."
+        },
+        {
+          "name": "type",
+          "type": "numeric | text",
+          "default": "numeric",
+          "description": "Digits only with a number keypad, or any characters. Flutter: numeric (bool)."
+        },
+        {
+          "name": "mask",
+          "type": "boolean",
+          "default": false,
+          "description": "Hide the typed characters."
+        },
+        {
+          "name": "size",
+          "type": "s | m | l | xl",
+          "default": "l",
+          "description": "Figma Size S / M / L / XL (same heights as Input)."
+        },
+        {
+          "name": "invalid",
+          "type": "boolean",
+          "default": false,
+          "description": "Error state."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Flutter: enabled."
+        },
+        {
+          "name": "label / description",
+          "type": "string",
+          "description": "Figma Title Label / Description above the boxes."
+        },
+        {
+          "name": "ariaLabel",
+          "type": "string",
+          "description": "Name of the group when there is no visible label."
+        },
+        {
+          "name": "cellLabel",
+          "type": "(index, length) => string",
+          "default": "Character 1 of 6",
+          "description": "Name of one box. Translate."
+        }
+      ],
+      "slots": [],
+      "events": [
+        {
+          "name": "update:modelValue",
+          "description": "The code changed."
+        },
+        {
+          "name": "complete",
+          "description": "Every box is filled; gives the code."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "row",
+          "property": "gap between boxes",
+          "token": "otp.base.gap"
+        },
+        {
+          "part": "root",
+          "property": "gap between label block and boxes",
+          "token": "otp.base.section-gap"
+        },
+        {
+          "part": "box",
+          "property": "size, radius, font, states",
+          "token": "input.size-* height and radius; field.* colours (same as Input)"
+        }
+      ],
+      "a11y": {
+        "role": "group named by the label; each box is a text input named \"Character n of N\"; the boxes have autocomplete one-time-code",
+        "keyboard": [
+          "Type to fill and move on",
+          "Backspace clears and moves back",
+          "Arrow keys move between boxes",
+          "Paste fills all boxes"
+        ],
+        "contrastPairs": [
+          "text and border pairs shared with Input (existing)"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "PinInputRoot, PinInputInput"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "3705:7929"
+      },
+      "spec": "specs/otp/spec.md"
+    },
+    {
+      "slug": "pagination",
+      "title": "Pagination",
+      "status": "ready",
+      "description": "Controls for moving through pages of a long list or table, with a summary of what is shown.",
+      "names": {
+        "vue": "GPagination",
+        "flutter": "GrowPagination",
+        "react": "Pagination"
+      },
+      "css": ".g-pagination",
+      "useInstead": [
+        {
+          "when": "Switching between a few views",
+          "component": "Tabs"
+        },
+        {
+          "when": "Steps of a process",
+          "component": "Stepper"
+        }
+      ],
+      "props": [
+        {
+          "name": "page",
+          "type": "number",
+          "default": 1,
+          "description": "Current page, starting at 1 (v-model:page). Flutter: page + onPageChanged."
+        },
+        {
+          "name": "total",
+          "type": "number",
+          "required": true,
+          "description": "Number of items in all pages. Figma Total Results."
+        },
+        {
+          "name": "pageSize",
+          "type": "number",
+          "default": 10,
+          "description": "Items per page. Figma Items Per Page."
+        },
+        {
+          "name": "variant",
+          "type": "numbers | entry | load-more",
+          "default": "numbers",
+          "description": "Figma Variant: Page Numbers, Page Entry, Load More. Flutter: GrowPaginationVariant."
+        },
+        {
+          "name": "siblingCount",
+          "type": "number",
+          "default": 1,
+          "description": "Page numbers shown each side of the current one."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Flutter: enabled."
+        },
+        {
+          "name": "formatSummary",
+          "type": "(range) => string",
+          "description": "Text on the left. Default 1–10 of 240. Flutter: summary string."
+        },
+        {
+          "name": "hideSummary",
+          "type": "boolean",
+          "default": false,
+          "description": "Hide the text on the left."
+        },
+        {
+          "name": "prevLabel, nextLabel, ellipsisLabel, pageLabel, entryLabel, ofLabel, loadMoreLabel",
+          "type": "string | function",
+          "description": "Translatable texts."
+        }
+      ],
+      "slots": [
+        {
+          "name": "page-size",
+          "description": "Items-per-page control next to the summary (Figma Items Per Page select). A Select component is not built yet."
+        }
+      ],
+      "events": [
+        {
+          "name": "update:page",
+          "description": "Page changed."
+        },
+        {
+          "name": "loadMore",
+          "description": "Load more clicked (load-more variant)."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "section",
+          "property": "padding, gap",
+          "token": "pagination.section.{padding-y,padding-x,gap}"
+        },
+        {
+          "part": "pages",
+          "property": "gap between arrows and numbers, between numbers",
+          "token": "pagination.pages.{gap,number-gap}"
+        },
+        {
+          "part": "buttons",
+          "property": "look",
+          "token": "Button / Icon Button tokens (outlined neutral arrows, ghost numbers, toned brand current page)"
+        },
+        {
+          "part": "text",
+          "property": "colour",
+          "token": "text.secondary"
+        }
+      ],
+      "a11y": {
+        "role": "nav-like group of buttons; current page has aria-current=\"page\" (Reka)",
+        "keyboard": [
+          "Tab through arrows and numbers",
+          "Enter / Space activate",
+          "Entry variant: type a number, Enter or leave the box to go"
+        ],
+        "contrastPairs": [
+          "text.secondary on background (existing); buttons reuse Button pairs"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "PaginationRoot, PaginationList, PaginationListItem, PaginationEllipsis, PaginationPrev, PaginationNext"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "1808:7816"
+      },
+      "spec": "specs/pagination/spec.md"
+    },
+    {
+      "slug": "radio",
+      "title": "Radio",
+      "status": "ready",
+      "description": "One option in a group where exactly one can be chosen. Use RadioGroup to hold the options.",
+      "names": {
+        "vue": "GRadio + GRadioGroup",
+        "flutter": "GrowRadio + GrowRadioGroup",
+        "react": "Radio + RadioGroup"
+      },
+      "css": ".g-radio",
+      "useInstead": [
+        {
+          "when": "Several choices can be selected",
+          "component": "Checkbox"
+        },
+        {
+          "when": "More than about 5 options",
+          "component": "Combobox"
+        }
+      ],
+      "props": [
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "20",
+            "24"
+          ],
+          "default": "24",
+          "description": "Figma Size 20 / 24 (box size in px)."
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "required": true,
+          "description": "Value of this option."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Not interactive, dimmed. Figma State=Disabled."
+        },
+        {
+          "name": "invalid",
+          "type": "boolean",
+          "default": false,
+          "description": "Error state."
+        }
+      ],
+      "slots": [],
+      "events": [],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "circle",
+          "property": "size, border-width",
+          "token": "checkbox.size-<20|24>.{size,border-width}"
+        },
+        {
+          "part": "circle",
+          "property": "radius",
+          "token": "radius.full"
+        },
+        {
+          "part": "box",
+          "state": "unchecked",
+          "property": "background, border",
+          "token": "field.01, border.strong"
+        },
+        {
+          "part": "box",
+          "state": "hover",
+          "property": "background",
+          "token": "field.01-hover"
+        },
+        {
+          "part": "box",
+          "state": "checked",
+          "property": "background, border",
+          "token": "background.brand-primary (hover: button.solid.primary-hover, pressed: button.solid.primary-active)"
+        },
+        {
+          "part": "mark",
+          "property": "colour",
+          "token": "icon.on-color"
+        },
+        {
+          "part": "box",
+          "state": "disabled",
+          "property": "background, border, mark",
+          "token": "field.disabled, border.disabled, icon.on-color-disabled (checked: button.solid.brand-disabled)"
+        },
+        {
+          "part": "box",
+          "state": "focus-visible",
+          "property": "outline",
+          "token": "focus.blue"
+        }
+      ],
+      "a11y": {
+        "role": "radio inside radiogroup (Reka RadioGroupItem)",
+        "keyboard": [
+          "Arrow keys move and select",
+          "Tab enters and leaves the group (roving focus)",
+          "Space selects"
+        ],
+        "contrastPairs": [
+          "same as Checkbox"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "RadioGroupRoot, RadioGroupItem, RadioGroupIndicator"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "188:391"
+      },
+      "spec": "specs/radio/spec.md"
+    },
+    {
+      "slug": "searchbar",
+      "title": "Searchbar",
+      "status": "ready",
+      "description": "Text field for search, with a search icon, a clear button and a slot for utilities (voice, filter).",
+      "names": {
+        "vue": "GSearchbar",
+        "flutter": "GrowSearchbar",
+        "react": "Searchbar"
+      },
+      "css": ".g-searchbar",
+      "useInstead": [
+        {
+          "when": "A plain value, not a search",
+          "component": "Input"
+        },
+        {
+          "when": "Choosing from a list of options",
+          "component": "Combobox"
+        }
+      ],
+      "props": [
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "s",
+            "m",
+            "l",
+            "xl"
+          ],
+          "default": "m",
+          "description": "Figma Size S / M / L / XL."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Not interactive, dimmed."
+        },
+        {
+          "name": "clearLabel",
+          "type": "string",
+          "default": "Clear search",
+          "description": "Accessible name of the clear button."
+        }
+      ],
+      "slots": [
+        {
+          "name": "icon-left",
+          "description": "Replaces the built-in search icon."
+        },
+        {
+          "name": "clear-icon",
+          "description": "Replaces the built-in clear icon. Figma Has Close."
+        },
+        {
+          "name": "utilities",
+          "description": "Extra buttons after the input. Figma Has Utilities / Has Mic / Has Filter."
+        }
+      ],
+      "events": [
+        {
+          "name": "update:modelValue",
+          "description": "v-model. Flutter: onChanged."
+        },
+        {
+          "name": "clear",
+          "description": "The clear button was pressed."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "container",
+          "property": "padding, radius, gap, icon-gap, icon-size",
+          "token": "searchbar.size-<size>.{padding-y,padding-x,radius,gap,icon-gap,icon-size}"
+        },
+        {
+          "part": "container",
+          "property": "width, min-width",
+          "token": "input.size-<size>.{width,min-width}"
+        },
+        {
+          "part": "container",
+          "state": "default",
+          "property": "background",
+          "token": "field.01"
+        },
+        {
+          "part": "container",
+          "state": "hover",
+          "property": "background",
+          "token": "field.01-hover"
+        },
+        {
+          "part": "container",
+          "property": "border",
+          "token": "border.strong, border-width.1"
+        },
+        {
+          "part": "container",
+          "state": "focus-within",
+          "property": "border, outline",
+          "token": "field.focused-blue"
+        },
+        {
+          "part": "container",
+          "state": "invalid",
+          "property": "background, border",
+          "token": "field.error, border.error"
+        },
+        {
+          "part": "container",
+          "state": "disabled",
+          "property": "background, border, text",
+          "token": "field.disabled, border.disabled, text.disabled"
+        },
+        {
+          "part": "text",
+          "property": "color / placeholder",
+          "token": "text.primary / text.placeholder"
+        }
+      ],
+      "a11y": {
+        "role": "search landmark + textbox (input type=search)",
+        "keyboard": [
+          "Normal text editing",
+          "Tab focuses the field",
+          "Clear button is reachable with Tab"
+        ],
+        "contrastPairs": [
+          "text.primary on field.01-hover, field.error (pass)",
+          "text.placeholder on field.01-hover (fails: Figma colour)",
+          "border.strong, border.error on field.01 / field.01-hover / field.error (fail: Figma colour); field.focused-blue, icon.primary, icon.secondary (pass)"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": null
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "3698:38669"
+      },
+      "spec": "specs/searchbar/spec.md"
+    },
+    {
+      "slug": "separator",
+      "title": "Separator",
+      "status": "ready",
+      "description": "A thin line that divides content, horizontal or vertical.",
+      "names": {
+        "vue": "GSeparator",
+        "flutter": "GrowSeparator",
+        "react": "Separator"
+      },
+      "css": ".g-separator",
+      "useInstead": [
+        {
+          "when": "You need space, not a line",
+          "component": "gap / padding tokens"
+        }
+      ],
+      "props": [
+        {
+          "name": "orientation",
+          "type": "enum",
+          "values": [
+            "horizontal",
+            "vertical"
+          ],
+          "default": "horizontal",
+          "description": "Figma Vert. / Horz."
+        },
+        {
+          "name": "strong",
+          "type": "boolean",
+          "default": false,
+          "description": "Uses separator.strong instead of separator.subtle."
+        },
+        {
+          "name": "decorative",
+          "type": "boolean",
+          "default": false,
+          "description": "Hides it from assistive technology (role none)."
+        }
+      ],
+      "slots": [],
+      "events": [],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "line",
+          "property": "thickness",
+          "token": "border-width.1"
+        },
+        {
+          "part": "line",
+          "state": "vertical",
+          "property": "height",
+          "token": "separator.vertical.length"
+        },
+        {
+          "part": "line",
+          "property": "colour",
+          "token": "separator.subtle / separator.strong"
+        }
+      ],
+      "a11y": {
+        "role": "separator (none when decorative)",
+        "keyboard": [],
+        "contrastPairs": [
+          "none: decorative divider, no text"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": null
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "668:4219"
+      },
+      "spec": "specs/separator/spec.md"
+    },
+    {
+      "slug": "side-nav",
+      "title": "Side Nav",
+      "status": "ready",
+      "description": "The main navigation down the side of an app: links with icons, grouped under headings, with optional sub-menus, and a button that shrinks it to an icon-only rail.",
+      "names": {
+        "vue": "GSideNav + GSideNavItem / SubItem / Heading / Separator",
+        "flutter": "GrowSideNav(entries: [GrowSideNavItem, GrowSideNavHeading, GrowSideNavSeparator])",
+        "react": "SideNav"
+      },
+      "css": ".g-side-nav",
+      "useInstead": [
+        {
+          "when": "Navigation across the top of the page",
+          "component": "Top Nav"
+        },
+        {
+          "when": "Switching views inside one page",
+          "component": "Tabs"
+        },
+        {
+          "when": "Showing the path to the current page",
+          "component": "Breadcrumb"
+        }
+      ],
+      "props": [
+        {
+          "name": "variant",
+          "type": "curve | sharp | tree",
+          "default": "curve",
+          "description": "Figma Version Curve Block / Sharp Block / Tree List."
+        },
+        {
+          "name": "collapsed",
+          "type": "boolean",
+          "default": false,
+          "description": "v-model:collapsed, the icon-only rail. Flutter: collapsed + onCollapsedChanged."
+        },
+        {
+          "name": "collapsible",
+          "type": "boolean",
+          "default": true,
+          "description": "Show the collapse button (Figma Sidebar Icons Expand / Collapse). Flutter: set onCollapsedChanged."
+        },
+        {
+          "name": "label",
+          "type": "string",
+          "default": "Main",
+          "description": "Name of the navigation landmark. Flutter: semanticLabel."
+        },
+        {
+          "name": "collapseLabel / expandLabel",
+          "type": "string",
+          "description": "Names of the toggle button. Translate."
+        }
+      ],
+      "slots": [
+        {
+          "name": "default",
+          "description": "Items, headings, separators."
+        },
+        {
+          "name": "header",
+          "description": "Logo or workspace switcher above the list."
+        },
+        {
+          "name": "footer",
+          "description": "Content beside the toggle at the bottom."
+        }
+      ],
+      "events": [
+        {
+          "name": "update:collapsed",
+          "description": "Collapsed or expanded."
+        },
+        {
+          "name": "update:open (item)",
+          "description": "A sub-menu opened or closed."
+        }
+      ],
+      "subcomponents": [
+        {
+          "name": "GSideNavItem",
+          "props": "label, href, selected, disabled, tag, shortcut, v-model:open; slots icon, default (sub-items)",
+          "note": "Figma Side Menu: Menu Title, Show Menu Tag (tag), Show Shortcut Key (shortcut), Icons (icon slot), Type Main Menu / With Sub-menu (default slot), State Selected / Disabled. Flutter: GrowSideNavItem(children: [GrowSideNavSubItem])."
+        },
+        {
+          "name": "GSideNavSubItem",
+          "props": "label, href, selected, disabled; slot icon",
+          "note": "Figma Submenu."
+        },
+        {
+          "name": "GSideNavHeading",
+          "props": "label, block",
+          "note": "Figma Menu Heading Style Plain / Block."
+        },
+        {
+          "name": "GSideNavSeparator",
+          "props": "none",
+          "note": "Figma Menu Separator."
+        }
+      ],
+      "tokens": [
+        {
+          "part": "root",
+          "property": "width, padding, gap",
+          "token": "side-nav.base.{width,padding-y,padding-x,group-gap}"
+        },
+        {
+          "part": "item",
+          "property": "padding, gap, radius, icon size",
+          "token": "side-nav.item.{padding,gap,radius,icon-size}; sharp: side-nav.item-sharp.{padding-y,padding-x}"
+        },
+        {
+          "part": "sub-item",
+          "property": "padding, gap, radius, icon size",
+          "token": "side-nav.subitem.*"
+        },
+        {
+          "part": "heading / separator / toggle",
+          "property": "padding, radius, icon size",
+          "token": "side-nav.heading.padding-y, side-nav.separator.padding-y, side-nav.toggle.{padding,radius,icon-size}"
+        },
+        {
+          "part": "colours",
+          "property": "states",
+          "token": "layer.01 bg, layer.01-hover / -active / -selected, text.secondary, text.brand-primary (selected), text.disabled, icon.secondary / icon.brand-primary, border.subtle, border.brand-solid (sharp bar)"
+        }
+      ],
+      "a11y": {
+        "role": "nav (named) with lists; the current page has aria-current=\"page\"; sub-menu button has aria-expanded; toggle has aria-expanded and a name",
+        "keyboard": [
+          "Tab through items",
+          "Enter follows a link or opens a sub-menu",
+          "Space activates buttons",
+          "Collapsed: each item keeps its name (aria-label) and a tooltip"
+        ],
+        "contrastPairs": [
+          "text.brand-primary on layer.01-selected (existing)",
+          "text.secondary on layer.01-hover and layer.02 (existing)",
+          "icon.secondary on layer.01-hover (existing)"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "nav > ul, CollapsibleRoot / Trigger / Content",
+        "notes": "scratch + reka-ui Collapsible for sub-menus; GTooltip for the collapsed rail"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "345:1953"
+      },
+      "spec": "specs/side-nav/spec.md"
+    },
+    {
+      "slug": "snackbar",
+      "title": "Snackbar",
+      "status": "ready",
+      "description": "A short message that appears over the page, then goes away by itself. It can offer one or two actions.",
+      "names": {
+        "vue": "GSnackbar + GSnackbarProvider",
+        "flutter": "GrowSnackbar + showGrowSnackbar()",
+        "react": "Snackbar"
+      },
+      "css": ".g-snackbar",
+      "useInstead": [
+        {
+          "when": "A message that stays in the page next to the content",
+          "component": "Inline Message"
+        },
+        {
+          "when": "The user must answer before going on",
+          "component": "Dialog"
+        }
+      ],
+      "props": [
+        {
+          "name": "open",
+          "type": "boolean",
+          "default": true,
+          "description": "v-model:open. Set false to hide."
+        },
+        {
+          "name": "intent",
+          "type": "info | success | warning | error",
+          "default": "info",
+          "description": "Figma State Info / Success / Alert / Error (Alert = warning, as in Badge)."
+        },
+        {
+          "name": "variant",
+          "type": "toned | solid | loader | side-stroke | solid-icon",
+          "default": "toned",
+          "description": "Figma Style Toned / Solid / Toned - Loader / Toned - Side Stroke / Toned - Solid Icon."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "description": "Figma Title Message (Has Title Message)."
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "description": "Figma Description (Show Description). The default slot can replace it."
+        },
+        {
+          "name": "duration",
+          "type": "number (ms)",
+          "default": "5000",
+          "description": "0 keeps it until closed. Provider sets the default; with 0 the loader bar stays full."
+        },
+        {
+          "name": "actionLabel / secondaryActionLabel",
+          "type": "string",
+          "description": "Figma Has primary-btn / Has secondary-btn."
+        },
+        {
+          "name": "closable",
+          "type": "boolean",
+          "default": true,
+          "description": "Figma Has close-btn."
+        },
+        {
+          "name": "closeLabel",
+          "type": "string",
+          "default": "Close",
+          "description": "Name of the close button. Translate."
+        },
+        {
+          "name": "politeness",
+          "type": "polite | assertive",
+          "description": "Default: assertive for error, polite otherwise."
+        }
+      ],
+      "slots": [
+        {
+          "name": "icon",
+          "description": "Replaces the intent icon."
+        },
+        {
+          "name": "default",
+          "description": "Replaces description."
+        }
+      ],
+      "events": [
+        {
+          "name": "update:open",
+          "description": "Shown or hidden (timeout, close, action)."
+        },
+        {
+          "name": "action",
+          "description": "Primary action clicked."
+        },
+        {
+          "name": "secondaryAction",
+          "description": "Secondary action clicked."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "root",
+          "property": "padding, gap, radius",
+          "token": "snackbar.base.{padding-y,padding-x,gap,radius}"
+        },
+        {
+          "part": "actions",
+          "property": "gaps, close icon",
+          "token": "snackbar.base.{actions-gap,button-gap,close-icon-size}"
+        },
+        {
+          "part": "side stroke",
+          "property": "left padding, start radius",
+          "token": "snackbar.side-stroke.{padding-left,radius-start}"
+        },
+        {
+          "part": "loader",
+          "property": "bar height",
+          "token": "snackbar.loader.bar-height"
+        },
+        {
+          "part": "colours",
+          "property": "toned / solid",
+          "token": "support.{error,alert,success,info}-{background,border}; chip.solid.*.bg-default; text.on-color; icon.*"
+        }
+      ],
+      "a11y": {
+        "role": "Reka region (aria-label \"Notifications (F8)\") with each toast announced through a live region; errors are assertive",
+        "keyboard": [
+          "F8 moves focus to the notifications",
+          "Tab reaches the actions and close",
+          "Esc closes the focused one",
+          "Swipe right dismisses on touch"
+        ],
+        "contrastPairs": [
+          "text.primary / secondary on support.*-background (new)",
+          "icon.* on support.*-background (new)",
+          "text.on-color on chip.solid.*.bg-default (new)"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "ToastProvider, ToastViewport, ToastRoot, ToastTitle, ToastDescription, ToastAction, ToastClose"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "1099:1911"
+      },
+      "spec": "specs/snackbar/spec.md"
+    },
+    {
+      "slug": "stepper",
+      "title": "Stepper",
+      "status": "ready",
+      "description": "Shows progress through a numbered process (sign-up, checkout) and lets people go back to earlier steps.",
+      "names": {
+        "vue": "GStepper + GStepperItem",
+        "flutter": "GrowStepper(steps: [GrowStep])",
+        "react": "Stepper + StepperItem"
+      },
+      "css": ".g-stepper",
+      "useInstead": [
+        {
+          "when": "Switching between peer views",
+          "component": "Tabs"
+        },
+        {
+          "when": "Many pages of results",
+          "component": "Pagination"
+        }
+      ],
+      "props": [
+        {
+          "name": "modelValue",
+          "type": "number",
+          "default": 1,
+          "description": "Current step, starting at 1 (v-model). Flutter: current + onChanged."
+        },
+        {
+          "name": "shape",
+          "type": "circled | squared",
+          "default": "circled",
+          "description": "Figma Type."
+        },
+        {
+          "name": "indicator",
+          "type": "number | icon | dot",
+          "default": "number",
+          "description": "Figma Model: Numbers, Icon, Blank (dot). FlowStax model not built."
+        },
+        {
+          "name": "linear",
+          "type": "boolean",
+          "default": true,
+          "description": "Only the next step can be chosen, not further ahead."
+        },
+        {
+          "name": "GStepperItem.step",
+          "type": "number",
+          "required": true,
+          "description": "Position, starting at 1. Flutter: order in GrowStepper.steps."
+        },
+        {
+          "name": "GStepperItem.title / description",
+          "type": "string",
+          "description": "Figma Heading-text / Supporting-text."
+        },
+        {
+          "name": "GStepperItem.disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Flutter: GrowStep.enabled."
+        }
+      ],
+      "slots": [
+        {
+          "name": "GStepperItem icon",
+          "description": "Icon in the indicator for the Icon model (not completed steps)."
+        },
+        {
+          "name": "GStepperItem title / description",
+          "description": "Replace the texts."
+        }
+      ],
+      "events": [
+        {
+          "name": "update:modelValue",
+          "description": "A step was chosen."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "indicator",
+          "property": "size, radius (circled), radius (squared)",
+          "token": "stepper.indicator.{size,radius}, stepper.indicator-squared.radius"
+        },
+        {
+          "part": "step",
+          "property": "padding, gap indicator to text",
+          "token": "stepper.step.{padding-x,gap}"
+        },
+        {
+          "part": "label",
+          "property": "padding, gap title to description",
+          "token": "stepper.label.{padding-x,gap}"
+        },
+        {
+          "part": "indicator",
+          "property": "colours by state",
+          "token": "completed: background.brand-primary + text.on-color; active: border.brand-solid + text.brand-primary; muted: border.strong + text.secondary"
+        },
+        {
+          "part": "line",
+          "property": "colour",
+          "token": "border.subtle (before a completed step: border.brand-solid)"
+        }
+      ],
+      "a11y": {
+        "role": "buttons with title and description as the name (Reka); the current step has data-state active",
+        "keyboard": [
+          "Tab to each reachable step",
+          "Enter / Space choose it",
+          "Arrow keys move between steps (Reka)"
+        ],
+        "contrastPairs": [
+          "text.on-color on background.brand-primary (added with Calendar)",
+          "text.brand-primary and border.brand-solid on layer.01 (existing)"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "StepperRoot, StepperItem, StepperTrigger, StepperIndicator, StepperTitle, StepperDescription, StepperSeparator"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "954:97"
+      },
+      "spec": "specs/stepper/spec.md"
+    },
+    {
+      "slug": "switch",
+      "title": "Switch",
+      "status": "ready",
+      "description": "Toggle for a setting that takes effect immediately.",
+      "names": {
+        "vue": "GSwitch",
+        "flutter": "GrowSwitch",
+        "react": "Switch"
+      },
+      "css": ".g-switch",
+      "useInstead": [
+        {
+          "when": "The choice is submitted later with a form",
+          "component": "Checkbox"
+        }
+      ],
+      "props": [
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "20",
+            "24"
+          ],
+          "default": "24",
+          "description": "Figma Size 20 / 24 (box size in px)."
+        },
+        {
+          "name": "modelValue",
+          "type": "boolean",
+          "default": false,
+          "description": "v-model."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Not interactive, dimmed. Figma State=Disabled."
+        },
+        {
+          "name": "required",
+          "type": "boolean",
+          "default": false,
+          "description": "Form validation."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "description": "Form field name."
+        }
+      ],
+      "slots": [],
+      "events": [
+        {
+          "name": "update:modelValue",
+          "description": "v-model. Flutter: onChanged(bool)."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "track",
+          "property": "width, height",
+          "token": "switch.size-<20|24>.{width,height}"
+        },
+        {
+          "part": "thumb",
+          "property": "size",
+          "token": "switch.size-<20|24>.thumb-size"
+        },
+        {
+          "part": "track",
+          "state": "off",
+          "property": "background",
+          "token": "border.strong"
+        },
+        {
+          "part": "track",
+          "state": "on",
+          "property": "background",
+          "token": "background.brand-primary (hover: button.solid.primary-hover)"
+        },
+        {
+          "part": "thumb",
+          "property": "background",
+          "token": "layer.01"
+        },
+        {
+          "part": "track",
+          "state": "disabled",
+          "property": "background",
+          "token": "border.disabled (on: button.solid.brand-disabled)"
+        }
+      ],
+      "a11y": {
+        "role": "switch (Reka SwitchRoot)",
+        "keyboard": [
+          "Space (and Enter) toggles",
+          "Tab focuses"
+        ],
+        "contrastPairs": [
+          "layer.01 (thumb) on border.strong (fails: Figma colour) and on background.brand-primary (passes in light, fails in dark brand)"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "SwitchRoot, SwitchThumb"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "188:391"
+      },
+      "spec": "specs/switch/spec.md"
+    },
+    {
+      "slug": "table",
+      "title": "Table",
+      "status": "ready",
+      "description": "Rows and columns of data, with sortable column headers and optional row selection. Core table only: paging is the Pagination component.",
+      "names": {
+        "vue": "GTable (TanStack Table)",
+        "flutter": "GrowTable (own sorting, no TanStack)",
+        "react": "Table (TanStack Table, later)"
+      },
+      "css": ".g-table",
+      "useInstead": [
+        {
+          "when": "A few label / value pairs",
+          "component": "Card or description list"
+        },
+        {
+          "when": "Layout, not data",
+          "component": "CSS grid"
+        }
+      ],
+      "props": [
+        {
+          "name": "data",
+          "type": "T[]",
+          "description": "The rows. Flutter: rows."
+        },
+        {
+          "name": "columns",
+          "type": "{ key, header, sortable?, align?, hideHeader? }[]",
+          "description": "Columns. Flutter: GrowTableColumn(key, header, cell, sortValue, alignEnd, hideHeader, flex)."
+        },
+        {
+          "name": "rowId",
+          "type": "keyof T | (row, index) => string",
+          "default": "row position",
+          "description": "Stable id of a row; used by selection. Use a real id when rows can move or change."
+        },
+        {
+          "name": "selectable",
+          "type": "boolean",
+          "default": false,
+          "description": "Adds the checkbox column and select-all (Figma header Checkbox)."
+        },
+        {
+          "name": "selection",
+          "type": "string[]",
+          "default": "[]",
+          "description": "v-model:selection, the ids of the selected rows. Flutter: selected + onSelectionChanged."
+        },
+        {
+          "name": "sorting",
+          "type": "{ key, desc } | null",
+          "default": "null",
+          "description": "v-model:sorting, one column at a time: ascending, descending, none. Flutter: sort + onSortChanged."
+        },
+        {
+          "name": "stroked",
+          "type": "boolean",
+          "default": true,
+          "description": "Lines between rows (Figma Stroked)."
+        },
+        {
+          "name": "clickable",
+          "type": "boolean",
+          "default": false,
+          "description": "Rows can be focused and pressed; emits rowClick. Flutter: onRowTap."
+        },
+        {
+          "name": "label",
+          "type": "string",
+          "description": "Name of the table. Flutter: semanticLabel."
+        },
+        {
+          "name": "selectAllLabel / selectRowLabel / sortLabel",
+          "type": "string / functions",
+          "description": "Names of the controls. Translate."
+        }
+      ],
+      "slots": [
+        {
+          "name": "cell-<key>",
+          "description": "Custom cell. Scope: { row, value, index }. Use `cell-actions` for the trailing actions cell (Figma row Type Actions)."
+        },
+        {
+          "name": "header-<key>",
+          "description": "Custom header content (for a leading icon)."
+        }
+      ],
+      "events": [
+        {
+          "name": "update:selection",
+          "description": "Selected ids changed."
+        },
+        {
+          "name": "update:sorting",
+          "description": "Sort changed."
+        },
+        {
+          "name": "rowClick",
+          "description": "A clickable row was clicked or Enter / Space pressed. (row, index)."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "row",
+          "property": "padding, gap, min height",
+          "token": "table.row.{padding-y,padding-x,gap,height}"
+        },
+        {
+          "part": "header",
+          "property": "padding, gap",
+          "token": "table.header.{padding-y,padding-x,gap}"
+        },
+        {
+          "part": "colours",
+          "property": "header, row states",
+          "token": "layer.02 header; layer.01 row, -hover, -selected, -active; border.subtle lines; text.secondary header; icon.secondary / icon.primary sort arrows"
+        }
+      ],
+      "a11y": {
+        "role": "table with column headers (scope col), aria-sort on sortable headers, aria-selected on selectable rows",
+        "keyboard": [
+          "Tab to a sort button, Enter / Space sorts",
+          "Tab to a checkbox, Space toggles",
+          "Clickable rows: Tab focuses the row, Enter / Space activates"
+        ],
+        "contrastPairs": [
+          "text.primary / secondary on layer.02 and layer.01-active (new)",
+          "icon.primary / secondary on layer.02 and layer.01-selected (new)",
+          "text.primary on layer.01-hover / -selected (existing)"
+        ]
+      },
+      "behaviour": {
+        "source": "tanstack-table",
+        "primitive": "table, useTable with rowSortingFeature, rowSelectionFeature",
+        "notes": "@tanstack/vue-table 9.3.1 (headless sorting and row selection) + own markup"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "876:2313"
+      },
+      "spec": "specs/table/spec.md"
+    },
+    {
+      "slug": "tabs",
+      "title": "Tabs",
+      "status": "ready",
+      "description": "Switches between views of the same content. Filled (toned, in a tray) or stroked (underline) style, with optional icon and badge per tab.",
+      "names": {
+        "vue": "GTabs + GTabsList + GTab + GTabsPanel",
+        "flutter": "GrowTabs(tabs: [GrowTab], panels: {})",
+        "react": "Tabs + TabsList + Tab + TabsPanel"
+      },
+      "css": ".g-tabs",
+      "useInstead": [
+        {
+          "when": "Steps in a fixed order",
+          "component": "Stepper"
+        },
+        {
+          "when": "Navigating to other pages",
+          "component": "Top Nav / Side Nav"
+        },
+        {
+          "when": "Show and hide one section",
+          "component": "Accordion / Collapsible"
+        }
+      ],
+      "props": [
+        {
+          "name": "modelValue",
+          "type": "string",
+          "description": "Value of the selected tab (v-model). Flutter: value + onChanged."
+        },
+        {
+          "name": "variant",
+          "type": "enum",
+          "values": [
+            "filled",
+            "stroked"
+          ],
+          "default": "filled",
+          "description": "Figma Tab Molecule State Toned / Filled Stroke."
+        },
+        {
+          "name": "shape",
+          "type": "enum",
+          "values": [
+            "cornered",
+            "rounded"
+          ],
+          "default": "cornered",
+          "description": "Filled only. Figma Tab.Type Cornered / Rounded."
+        },
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "s",
+            "m",
+            "l",
+            "xl"
+          ],
+          "default": "m",
+          "description": "Figma Size."
+        },
+        {
+          "name": "GTab.value",
+          "type": "string",
+          "required": true,
+          "description": "Identifies the tab and its panel."
+        },
+        {
+          "name": "GTab.disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Not selectable."
+        },
+        {
+          "name": "GTabsPanel.value",
+          "type": "string",
+          "required": true,
+          "description": "Tab it belongs to."
+        }
+      ],
+      "slots": [
+        {
+          "name": "GTab default",
+          "description": "Tab title. Figma Tab Title."
+        },
+        {
+          "name": "GTab icon",
+          "description": "Figma HasIcon."
+        },
+        {
+          "name": "GTab badge",
+          "description": "Figma HasBadge (use a Count Badge)."
+        }
+      ],
+      "events": [
+        {
+          "name": "update:modelValue",
+          "description": "Selected tab changed."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "filled tab",
+          "property": "padding, gap, radius, icon size",
+          "token": "tabs.filled-<s|m|l|xl>.*; rounded: tabs.filled-rounded.radius"
+        },
+        {
+          "part": "stroked tab",
+          "property": "padding, gap, icon size",
+          "token": "tabs.stroked-<s|m|l|xl>.*"
+        },
+        {
+          "part": "filled tray",
+          "property": "padding, gap, radius, border",
+          "token": "tabs.list.*, layer.02, border.subtle"
+        },
+        {
+          "part": "selected filled",
+          "property": "background, text",
+          "token": "layer.01, text.primary"
+        },
+        {
+          "part": "selected stroked",
+          "property": "underline, text",
+          "token": "border.brand-solid (border-width.2), text.brand-primary"
+        },
+        {
+          "part": "inactive",
+          "property": "text",
+          "token": "text.secondary (hover text.primary, disabled text.disabled)"
+        }
+      ],
+      "a11y": {
+        "role": "tablist, tab, tabpanel (Reka)",
+        "keyboard": [
+          "Arrow Left/Right move and select",
+          "Home / End first / last",
+          "Tab moves into the panel",
+          "Disabled tabs are skipped"
+        ],
+        "contrastPairs": [
+          "text.secondary / primary / brand-primary on layer.01 and layer.02",
+          "border.brand-solid on layer.01"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "TabsRoot, TabsList, TabsTrigger, TabsContent"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "3782:3219"
+      },
+      "spec": "specs/tabs/spec.md"
+    },
+    {
+      "slug": "textarea",
+      "title": "Textarea",
+      "status": "ready",
+      "description": "Multi-line text field. Grows vertically on user resize.",
+      "names": {
+        "vue": "GTextarea",
+        "flutter": "GrowTextarea",
+        "react": "Textarea"
+      },
+      "css": ".g-textarea",
+      "useInstead": [
+        {
+          "when": "One line is enough",
+          "component": "Input"
+        }
+      ],
+      "props": [
+        {
+          "name": "size",
+          "type": "enum",
+          "values": [
+            "s",
+            "m",
+            "l",
+            "xl"
+          ],
+          "default": "m",
+          "description": "Figma Size S / M / L / XL."
+        },
+        {
+          "name": "invalid",
+          "type": "boolean",
+          "default": false,
+          "description": "Error state (Figma error state). Sets aria-invalid."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Not interactive, dimmed."
+        },
+        {
+          "name": "readonly",
+          "type": "boolean",
+          "default": false,
+          "description": "Visible and focusable but not editable."
+        }
+      ],
+      "slots": [],
+      "events": [
+        {
+          "name": "update:modelValue",
+          "description": "v-model. Flutter: onChanged."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "container",
+          "property": "min-height, padding, radius",
+          "token": "textarea.size-<size>.{min-height,padding-y,padding-x,radius}"
+        },
+        {
+          "part": "container",
+          "property": "width, min-width",
+          "token": "input.size-<size>.{width,min-width}"
+        },
+        {
+          "part": "container",
+          "state": "default",
+          "property": "background",
+          "token": "field.01"
+        },
+        {
+          "part": "container",
+          "state": "hover",
+          "property": "background",
+          "token": "field.01-hover"
+        },
+        {
+          "part": "container",
+          "property": "border",
+          "token": "border.strong, border-width.1"
+        },
+        {
+          "part": "container",
+          "state": "focus-within",
+          "property": "border, outline",
+          "token": "field.focused-blue"
+        },
+        {
+          "part": "container",
+          "state": "invalid",
+          "property": "background, border",
+          "token": "field.error, border.error"
+        },
+        {
+          "part": "container",
+          "state": "disabled",
+          "property": "background, border, text",
+          "token": "field.disabled, border.disabled, text.disabled"
+        },
+        {
+          "part": "text",
+          "property": "color / placeholder",
+          "token": "text.primary / text.placeholder"
+        }
+      ],
+      "a11y": {
+        "role": "textbox (native input / textarea)",
+        "keyboard": [
+          "Normal text editing",
+          "Tab focuses the field"
+        ],
+        "contrastPairs": [
+          "text.primary on field.01-hover, field.error (pass)",
+          "text.placeholder on field.01-hover (fails: Figma colour)",
+          "border.strong, border.error on field.01 / field.01-hover / field.error (fail: Figma colour); field.focused-blue, icon.primary, icon.secondary (pass)"
+        ]
+      },
+      "behaviour": {
+        "source": "scratch",
+        "primitive": null
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "3677:6727"
+      },
+      "spec": "specs/textarea/spec.md"
+    },
+    {
+      "slug": "tooltip",
+      "title": "Tooltip",
+      "status": "ready",
+      "description": "Short, non-interactive help text that appears on hover or keyboard focus of the element it describes.",
+      "names": {
+        "vue": "GTooltip",
+        "flutter": "GrowTooltip",
+        "react": "Tooltip"
+      },
+      "css": ".g-tooltip",
+      "useInstead": [
+        {
+          "when": "The content has buttons, links or a close button",
+          "component": "Popover (not built yet; Figma Tooltip variants with Buttons / Link / Show Close)"
+        },
+        {
+          "when": "Information the user must read",
+          "component": "Inline message or helper text"
+        }
+      ],
+      "props": [
+        {
+          "name": "title",
+          "type": "string",
+          "description": "Figma Content Title."
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "description": "Figma Content Desc."
+        },
+        {
+          "name": "side",
+          "type": "enum",
+          "values": [
+            "top",
+            "bottom",
+            "left",
+            "right"
+          ],
+          "default": "top",
+          "description": "Figma Position."
+        },
+        {
+          "name": "align",
+          "type": "enum",
+          "values": [
+            "center",
+            "start",
+            "end"
+          ],
+          "default": "center",
+          "description": "Figma Alignment."
+        },
+        {
+          "name": "delay",
+          "type": "number",
+          "default": 300,
+          "description": "Milliseconds before it opens on hover. Flutter: Duration."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "default": false,
+          "description": "Never opens. Flutter: enabled."
+        },
+        {
+          "name": "open",
+          "type": "boolean",
+          "description": "Optional controlled state (v-model:open). Vue only."
+        }
+      ],
+      "slots": [
+        {
+          "name": "default",
+          "description": "The trigger. Must be one focusable element (a button)."
+        },
+        {
+          "name": "content",
+          "description": "Replaces title and description."
+        }
+      ],
+      "events": [
+        {
+          "name": "update:open",
+          "description": "Open state changed."
+        }
+      ],
+      "subcomponents": [],
+      "tokens": [
+        {
+          "part": "container",
+          "property": "padding, radius, max-width",
+          "token": "tooltip.base.{padding-y,padding-x,radius,max-width}"
+        },
+        {
+          "part": "container",
+          "property": "background",
+          "token": "layer.selected-inverted"
+        },
+        {
+          "part": "text, arrow",
+          "property": "colour",
+          "token": "layer.01 (text); arrow = background"
+        }
+      ],
+      "a11y": {
+        "role": "tooltip (Reka); trigger gets aria-describedby while open",
+        "keyboard": [
+          "Opens on focus, closes on blur",
+          "Esc closes",
+          "Not reachable by Tab itself"
+        ],
+        "contrastPairs": [
+          "layer.01 on layer.selected-inverted (passes)"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "TooltipProvider, TooltipRoot, TooltipTrigger, TooltipPortal, TooltipContent, TooltipArrow"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "1543:16260"
+      },
+      "spec": "specs/tooltip/spec.md"
+    },
+    {
+      "slug": "top-nav",
+      "title": "Top Nav",
+      "status": "ready",
+      "description": "The bar across the top of an app: logo or title on the left, a search in the middle, and the notification bell and the signed-in user on the right.",
+      "names": {
+        "vue": "GTopNav + GTopNavNotification / GTopNavUser / GTopNavMenuItem",
+        "flutter": "GrowTopNav + GrowTopNavNotification / GrowTopNavUser",
+        "react": "TopNav"
+      },
+      "css": ".g-top-nav",
+      "useInstead": [
+        {
+          "when": "Navigation down the side",
+          "component": "Side Nav"
+        },
+        {
+          "when": "A heading inside the page",
+          "component": "(a normal heading)"
+        }
+      ],
+      "props": [
+        {
+          "name": "label",
+          "type": "string",
+          "description": "Optional name of the header region."
+        }
+      ],
+      "slots": [
+        {
+          "name": "start",
+          "description": "Logo or page title."
+        },
+        {
+          "name": "search",
+          "description": "Usually a GSearchbar. Grows to the Figma width of 400px, then stops."
+        },
+        {
+          "name": "default",
+          "description": "Anything else in the middle."
+        },
+        {
+          "name": "actions",
+          "description": "Right side: notification and user."
+        }
+      ],
+      "events": [],
+      "subcomponents": [
+        {
+          "name": "GTopNavNotification",
+          "props": "active, label, activeLabel; slot default replaces the bell",
+          "note": "Figma Notification State Default / Active (Active = `active`, shows a dot). Click is a normal button click. No panel is built. Flutter: GrowTopNavNotification(active, onPressed)."
+        },
+        {
+          "name": "GTopNavUser",
+          "props": "name, detail, avatarSrc, initials, display avatar-name | name | avatar; slot menu",
+          "note": "Figma User Details Avatar & Name / Name Only / Avatar Only; Has Options = the `menu` slot (shows a chevron and opens a menu). Flutter: GrowTopNavUser(name, detail, avatar, display, menuItems)."
+        },
+        {
+          "name": "GTopNavMenuItem",
+          "props": "label, href, disabled; event select",
+          "note": "An item for the user menu."
+        }
+      ],
+      "tokens": [
+        {
+          "part": "bar",
+          "property": "min height, padding, gap, search width",
+          "token": "top-nav.base.{height,padding-y,padding-x,gap,items-gap,search-width}"
+        },
+        {
+          "part": "notification",
+          "property": "padding, radius, icon size",
+          "token": "top-nav.notification.{padding,radius,icon-size}"
+        },
+        {
+          "part": "user",
+          "property": "gap, height",
+          "token": "top-nav.user.{gap,height}"
+        },
+        {
+          "part": "colours",
+          "property": "bar, hover, dot",
+          "token": "layer.01 bar and border.subtle line; layer.01-hover / -active; icon.secondary; support.error dot"
+        }
+      ],
+      "a11y": {
+        "role": "header (banner when it is the page header); bell is a named button (name changes when there is something new); the user menu button is a menu button with a name",
+        "keyboard": [
+          "Tab through search, bell, user",
+          "Enter / Space / Arrow Down opens the user menu",
+          "Arrow keys move in the menu, Esc closes"
+        ],
+        "contrastPairs": [
+          "icon.secondary on layer.01 / layer.01-hover (existing)",
+          "text.primary / secondary on layer.01 (existing)"
+        ]
+      },
+      "behaviour": {
+        "source": "reka-ui",
+        "primitive": "header; DropdownMenuRoot / Trigger / Content / Item",
+        "notes": "scratch + reka-ui DropdownMenu for the user menu"
+      },
+      "figma": {
+        "file": "vXvACXdIkny3pptMBxRP4D",
+        "node": "3391:27780"
+      },
+      "spec": "specs/top-nav/spec.md"
+    }
+  ]
+}

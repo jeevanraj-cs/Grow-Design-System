@@ -1,0 +1,63 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4 # version from packageManager in package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22 # vitest 5 needs Node >= 22.12
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: npm run tokens:build
+      - run: npm run ai:check
+      - run: npm run test:scripts
+      - run: pnpm lint
+      - run: pnpm -r build
+      - run: pnpm -r test
+
+  contrast:
+    # Known failures come from Figma colour values (docs/figma-fix-list.md).
+    # Remove continue-on-error when the Figma colour fixes land.
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/check-contrast.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: contrast-report
+          path: reports/contrast-report.md
+
+  flutter:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/flutter
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test

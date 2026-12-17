@@ -24,6 +24,7 @@ This repo builds the Grow Design System: tokens, styles and components for **Vue
 - `apps/` — Storybook docs, Flutter gallery
 - `specs/` — component specs
 - `apps/library/` — component library (`npm run preview`)
+- `ai/` — generated machine-readable component and token manifest
 - `docs/` — plan, ADRs, Figma fix list, session log; `docs/guide/` user docs (rules, quickstart, colour, theming) shown in the library
 - `CHANGELOG.md`, `LICENSE.md` — user-facing changes (add to *Unreleased*), proprietary licence
 
@@ -32,6 +33,7 @@ This repo builds the Grow Design System: tokens, styles and components for **Vue
 - `npm run tokens:build` — CSS, JS/TS, JSON and Dart outputs (ADR 0009)
 - `npm run tokens:check` — WCAG 2.2 AA contrast check (writes `reports/contrast-report.md`)
 - `npm run tokens` — all three
+- `npm run ai` — validate `specs/*/meta.json` and rebuild `ai/components.json` + `ai/tokens.json` (generated, never edit; `ai/README.md` explains them for AI tools)
 - `npm run preview` — component library on http://localhost:4173 (foundations, every component with live preview, tokens, Figma props, spacing audit; product × theme switcher)
 
 ## Token names in code
